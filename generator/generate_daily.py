@@ -23,7 +23,7 @@ from zoneinfo import ZoneInfo
 from dotenv import load_dotenv
 from pydantic import BaseModel
 
-from . import prompts, validate
+from . import prompts, tts, validate
 from .prompts import Avoid, Slot
 from .schemas import (
     DETAIL_CATEGORY,
@@ -649,6 +649,24 @@ def log(message: str) -> None:
     print(message, flush=True)
 
 
+def generated_count(day: DailySet) -> int:
+    """예비 문제가 아닌, 새로 만든 문항 수."""
+    reading = day.reading_set
+    from_set = reading.questions if reading and not reading.reserve_id else []
+    return sum(not q.reserve_id for q in [*day.part5, *from_set, *day.conversation])
+
+
+def add_audio(day: DailySet, out_dir: Path) -> None:
+    """실제 음성은 저장소 루트의 audio/에, dry-run 음성은 .dry-run/audio/에 둔다."""
+    audio_dir = (ROOT if out_dir == DATA_DIR else out_dir) / "audio"
+    log(f"[{day.date}] 음성 생성")
+    total = len(tts.plan_clips(day))
+    failures = tts.synthesize_day(day, audio_dir)
+    log(f"음성: {total - len(failures)}/{total}개 생성")
+    for line in failures:
+        log(f"    실패 {line}")
+
+
 def print_report(day: DailySet, reports: dict[str, PartReport], client) -> None:
     log(f"\n== {day.date} (day_index {day.day_index}) ==")
     for name, r in reports.items():
@@ -669,11 +687,20 @@ def main(argv: Sequence[str] | None = None) -> int:
     parser.add_argument("--date", type=date.fromisoformat, default=None, help="YYYY-MM-DD (기본: 오늘 KST)")
     parser.add_argument("--dry-run", action="store_true", help=".dry-run/에만 저장")
     parser.add_argument("--force", action="store_true", help="이미 있는 날짜를 덮어쓴다")
+    parser.add_argument("--audio-only", action="store_true", help="이미 있는 날짜의 음성만 다시 만든다")
     args = parser.parse_args(argv)
 
     day = args.date or today_kst()
     out_dir = DRY_RUN_DIR if args.dry_run else DATA_DIR
     existing = load_day(out_dir / "history" / f"{day.isoformat()}.json")
+    if args.audio_only:
+        if not existing:
+            log(f"{day} 문제가 없어 음성을 만들 수 없다")
+            return 1
+        add_audio(existing, out_dir)
+        write_json(out_dir / "history" / f"{day}.json", existing.model_dump())
+        refresh_today(out_dir, existing)
+        return 0
     if existing and not args.force:
         log(f"{day} 문제가 이미 있어 건너뛴다. 다시 만들려면 --force")
         refresh_today(out_dir, existing)
@@ -698,6 +725,11 @@ def main(argv: Sequence[str] | None = None) -> int:
         log("만들어진 문항이 없어 저장하지 않는다")
         return 1
 
+    if existing and generated_count(result) < generated_count(existing):
+        log("새 결과에 예비 문제가 더 많아 기존 파일을 그대로 둔다(Gemini 한도나 오류를 확인할 것)")
+        return 1
+
+    add_audio(result, out_dir)
     remember_day(state, result)
     save_day(out_dir, result, state)
     if args.dry_run:
