@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>매일 영어 앱 미리보기</title>
+  <meta name="claude:search" content="토익 Part 5·7 문제와 생활 회화 의문문 퀴즈를 하루치씩 풀고, 해설·오답 소거 팁·단어와 원어민 음성을 확인하는 모바일 학습 앱의 미리보기입니다. 아래쪽 탭으로 오늘, 독해, 복습, 아이영어톡, 설정을 오갑니다." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap">
+  <style>
+    body{font-family:'Noto Sans KR',sans-serif;-webkit-tap-highlight-color:transparent}
+    html{scroll-padding-top:80px;color-scheme:light}
+    @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 pb-24">
+  <header class="sticky top-0 z-20 bg-white/95 backdrop-blur border-b border-slate-200 px-4 py-3">
+    <div class="max-w-xl mx-auto flex items-center justify-between gap-2">
+      <div>
+        <h1 class="font-bold text-base text-slate-900 leading-tight">매일 영어</h1>
+        <p id="hdrDate" class="text-[12px] text-indigo-600 font-medium">토익 독해 · 생활 회화 · 아이영어톡</p>
+      </div>
+      <button id="shareBtn" class="text-xs bg-indigo-50 text-indigo-700 font-semibold px-3 py-2 rounded-lg">앱 공유</button>
+    </div>
+  </header>
+
+  <main class="max-w-xl mx-auto px-4 pt-4 space-y-4">
+    <div class="bg-amber-50 border border-amber-200 text-amber-900 text-xs rounded-xl p-3 leading-relaxed">
+      <b>미리보기</b> · 하루치 샘플 문제(2026-12-14, Part 7 날)로 만든 화면입니다. <b>음성은 임시로 브라우저 기본 음성</b>이라 음질이 낮아요. 실제 앱은 문제는 Microsoft Neural 음성, 아이영어톡은 Google Cloud 음성으로 만든 MP3를 재생합니다. 아이영어톡은 샘플 응답이 나옵니다.
+    </div>
+
+    <!-- 오늘 -->
+    <section id="v-today" class="view space-y-4">
+      <div class="bg-white rounded-2xl border border-slate-200 p-4">
+        <div class="flex items-baseline justify-between">
+          <h2 class="font-bold text-slate-900">오늘의 문제</h2>
+          <span id="progText" class="text-sm font-semibold text-indigo-700"></span>
+        </div>
+        <div class="mt-2 h-2 bg-slate-100 rounded-full overflow-hidden"><div id="progBar" class="h-full bg-indigo-600 rounded-full transition-all" style="width:0"></div></div>
+        <p class="mt-2 text-xs text-slate-500">Part 5 4문제 → 독해 3문제 → 생활 회화 5문제</p>
+      </div>
+      <h3 class="text-sm font-bold text-slate-700">Part 5 · 문법·어휘</h3>
+      <div id="p5List" class="space-y-3"></div>
+      <a href="#reading" class="block bg-indigo-600 text-white rounded-2xl p-4">
+        <span class="text-xs font-semibold opacity-80">독해 · Part 7</span>
+        <span class="block font-bold mt-0.5">Your Reservation at Harbor View Hotel</span>
+        <span id="readStatus" class="block text-xs mt-1 opacity-90"></span>
+      </a>
+      <h3 class="text-sm font-bold text-slate-700">생활 회화 · 의문문 패턴</h3>
+      <div id="convList" class="space-y-3"></div>
+    </section>
+
+    <!-- 독해 -->
+    <section id="v-reading" class="view hidden space-y-4">
+      <article class="bg-white rounded-2xl border border-slate-200 p-4 space-y-3">
+        <div class="flex items-center justify-between gap-2">
+          <span id="rsPart" class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-indigo-50 text-indigo-700"></span>
+          <div class="flex gap-1.5">
+            <button id="passageListen" class="text-xs bg-slate-100 text-slate-700 px-3 py-1.5 rounded-lg font-medium">🔊 지문 듣기</button>
+            <button id="transToggle" class="text-xs bg-slate-100 text-slate-700 px-3 py-1.5 rounded-lg font-medium">해석 보기</button>
+          </div>
+        </div>
+        <h2 id="rsTitle" class="font-bold text-lg text-slate-900 leading-snug"></h2>
+        <div id="rsBody" class="space-y-3 text-[15px] leading-relaxed"></div>
+      </article>
+      <div id="rsQs" class="space-y-3"></div>
+    </section>
+
+    <!-- 복습 -->
+    <section id="v-review" class="view hidden space-y-4">
+      <div class="bg-white rounded-2xl border border-slate-200 p-4 space-y-2">
+        <h2 class="font-bold text-slate-900">날짜별 기록</h2>
+        <div id="dayList" class="space-y-2"></div>
+      </div>
+      <div class="bg-white rounded-2xl border border-slate-200 p-4 space-y-2">
+        <h2 class="font-bold text-slate-900">회화 패턴 모아보기</h2>
+        <div id="patList" class="flex flex-wrap gap-2"></div>
+      </div>
+      <div class="flex items-center justify-between">
+        <h2 class="font-bold text-slate-900">틀린 문제</h2>
+        <button id="retryWrong" class="text-xs bg-indigo-600 text-white font-semibold px-3 py-2 rounded-lg">틀린 문제 다시 풀기</button>
+      </div>
+      <div id="wrongList" class="space-y-3"></div>
+    </section>
+
+    <!-- 아이영어톡 -->
+    <section id="v-talk" class="view hidden space-y-4">
+      <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-4 space-y-3">
+        <div class="flex items-center justify-between">
+          <label for="talkInput" class="text-xs font-bold text-slate-500">아이에게 어떤 말을 하고 싶나요?</label>
+          <button id="micBtn" class="text-xs text-indigo-600 font-semibold bg-indigo-50 px-2.5 py-1 rounded-full">🎙️ 말로 입력</button>
+        </div>
+        <textarea id="talkInput" rows="2" maxlength="200" placeholder="예: 유튜브 20분만 보고 영어 숙제 먼저 하자"
+          class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-base focus:outline-none focus:ring-2 focus:ring-indigo-500 resize-none"></textarea>
+        <div id="quickBtns" class="flex gap-1.5 overflow-x-auto pb-1"></div>
+        <button id="talkGo" class="w-full bg-indigo-600 text-white font-bold py-3 rounded-xl text-sm">영어 표현 & 아이 답변 추천받기</button>
+        <p class="text-[11px] text-slate-500">아이 이름 등 개인 정보는 넣지 마세요 · 오늘 남은 횟수 <b id="talkLeft">30</b>회</p>
+      </div>
+      <div id="talkLoading" class="hidden py-8 text-center text-xs text-slate-500">아이 눈높이에 맞는 쉬운 영어를 고르고 있어요...</div>
+      <div id="talkResult" class="hidden space-y-5"></div>
+    </section>
+
+    <!-- 설정 -->
+    <section id="v-options" class="view hidden space-y-4">
+      <div class="bg-white rounded-2xl border border-slate-200 p-4 space-y-4">
+        <div>
+          <p class="text-sm font-bold text-slate-900 mb-2">재생 속도</p>
+          <div id="rateSeg" class="grid grid-cols-3 gap-2"></div>
+        </div>
+        <label class="flex items-center justify-between gap-3">
+          <span><span class="block text-sm font-bold text-slate-900">정답 고르면 자동 읽기</span><span class="text-xs text-slate-500">완성 문장을 바로 들려줘요</span></span>
+          <input id="autoRead" type="checkbox" class="w-6 h-6 accent-indigo-600">
+        </label>
+        <div>
+          <p class="text-sm font-bold text-slate-900 mb-2">글자 크기</p>
+          <div id="sizeSeg" class="grid grid-cols-2 gap-2"></div>
+        </div>
+      </div>
+      <div class="bg-white rounded-2xl border border-slate-200 p-4 space-y-2">
+        <p class="text-xs text-slate-500">풀이 기록은 이 기기에만 저장돼요. 아이폰은 홈 화면에 추가해서 쓰면 기록이 유지돼요.</p>
+        <button id="resetAll" class="text-xs text-rose-600 font-semibold">이 기기의 풀이 기록 지우기</button>
+      </div>
+    </section>
+  </main>
+
+  <nav class="fixed bottom-0 inset-x-0 z-30 bg-white border-t border-slate-200">
+    <div id="tabbar" class="max-w-xl mx-auto grid grid-cols-5 text-[11px] font-semibold"></div>
+  </nav>
+
+  <div id="dialog" class="fixed inset-0 z-50 hidden bg-slate-900/50 flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl max-w-sm w-full p-5 space-y-3">
+      <p id="dialogText" class="text-sm text-slate-700 leading-relaxed"></p>
+      <div class="flex gap-2"><button id="dialogOk" class="flex-1 bg-rose-600 text-white font-bold py-2.5 rounded-xl text-sm">지우기</button><button id="dialogNo" class="flex-1 bg-slate-100 text-slate-700 font-semibold py-2.5 rounded-xl text-sm">취소</button></div>
+    </div>
+  </div>
+  <div id="toast" class="fixed bottom-20 left-1/2 -translate-x-1/2 z-50 hidden bg-slate-900 text-white text-xs font-medium px-4 py-2.5 rounded-full shadow-lg max-w-[90vw] text-center"></div>
+<script>
+// 미리보기용 하루치 샘플 (PLAN.md 스키마 형식)
+const TODAY = {
+  schema_version: 1,
+  date: '2026-12-14',
+  day_index: 1,
+  part5: [
+    { id: 'p5_1', part: 'part5', category: '조동사',
+      question: 'All employees must ------- their ID badges at the front desk every morning.',
+      options: ['present', 'presents', 'presented', 'presenting'], answer_index: 0,
+      completed_sentence: 'All employees must present their ID badges at the front desk every morning.',
+      formula: '조동사(must) + R',
+      translation: '모든 직원은 매일 아침 안내 데스크에서 사원증을 제시해야 합니다.',
+      explanation: 'must 같은 조동사 뒤에는 주어와 상관없이 항상 동사원형(R)이 온다.',
+      wrong_tip: 'presents는 3인칭 단수 현재형이라 조동사 뒤에 올 수 없다.',
+      vocab: [{ word: 'badge', meaning: '사원증, 배지' }, { word: 'front desk', meaning: '안내 데스크' }] },
+    { id: 'p5_2', part: 'part5', category: '시제',
+      question: 'Ms. Park ------- the sales report to the manager yesterday afternoon.',
+      options: ['sends', 'sent', 'will send', 'has sent'], answer_index: 1,
+      completed_sentence: 'Ms. Park sent the sales report to the manager yesterday afternoon.',
+      formula: '과거 시점(yesterday) + 과거형(V-ed)',
+      translation: '박 씨는 어제 오후 매니저에게 매출 보고서를 보냈습니다.',
+      explanation: 'yesterday afternoon은 이미 끝난 과거 시점이므로 과거형 sent가 맞다.',
+      wrong_tip: 'has sent(현재완료)는 yesterday처럼 분명한 과거 시점과 함께 쓰지 않는다.',
+      vocab: [{ word: 'sales report', meaning: '매출 보고서' }, { word: 'manager', meaning: '관리자, 매니저' }] },
+    { id: 'p5_3', part: 'part5', category: '수일치',
+      question: 'The list of new products ------- available on our company website starting today.',
+      options: ['is', 'are', 'be', 'being'], answer_index: 0,
+      completed_sentence: 'The list of new products is available on our company website starting today.',
+      formula: '주어(The list) + of 명사 → 동사는 list에 맞춰 단수',
+      translation: '신제품 목록은 오늘부터 회사 웹사이트에서 볼 수 있습니다.',
+      explanation: '진짜 주어는 The list(단수)이고, of new products는 꾸며 주는 말이다. 그래서 단수 동사 is가 온다.',
+      wrong_tip: 'products 바로 뒤라 are가 끌리지만, of 뒤의 명사는 동사의 수를 정하지 않는다.',
+      vocab: [{ word: 'available', meaning: '이용할 수 있는' }, { word: 'product', meaning: '제품' }] },
+    { id: 'p5_4', part: 'part5', category: '어휘',
+      question: 'Please ------- the attached form and return it to us by Friday.',
+      options: ['complete', 'arrive', 'happen', 'agree'], answer_index: 0,
+      completed_sentence: 'Please complete the attached form and return it to us by Friday.',
+      formula: 'complete + 서류(form) = 서류를 작성하다',
+      translation: '첨부된 양식을 작성해서 금요일까지 보내 주세요.',
+      explanation: 'form(양식)과 함께 "작성하다"라는 뜻으로 가장 자주 쓰이는 동사는 complete다.',
+      wrong_tip: 'arrive와 happen은 목적어를 바로 받지 못하고, agree는 보통 agree to/with로 쓴다.',
+      vocab: [{ word: 'attached', meaning: '첨부된' }, { word: 'return', meaning: '돌려주다, 보내다' }] }
+  ],
+  reading_set: {
+    part: 'Part 7',
+    passage_title: 'Your Reservation at Harbor View Hotel',
+    voice: '영국 억양',
+    passage_paragraphs: [
+      'Dear Ms. Kim,',
+      'Thank you for choosing Harbor View Hotel. This e-mail confirms your reservation for a deluxe room from March 14 to March 16. The room includes free breakfast, which is served in the Sea Breeze Restaurant from 6:30 to 10:00 A.M. Check-in begins at 3:00 P.M., and check-out is at 11:00 A.M.',
+      'If you arrive before 3:00 P.M., you may leave your bags at the front desk. Free parking is available for all guests, and our airport shuttle runs every hour for $10 per person. To change or cancel your reservation, please call us at least 48 hours before your arrival date.',
+      'We look forward to welcoming you.',
+      'Sincerely,\nDaniel Lee, Guest Services Manager'
+    ],
+    passage_paragraphs_ko: [
+      '김 고객님께,',
+      'Harbor View 호텔을 선택해 주셔서 감사합니다. 이 메일은 3월 14일부터 16일까지 디럭스룸 예약을 확인해 드리는 메일입니다. 객실에는 무료 조식이 포함되어 있으며, 조식은 Sea Breeze 레스토랑에서 오전 6시 30분부터 10시까지 제공됩니다. 체크인은 오후 3시부터, 체크아웃은 오전 11시입니다.',
+      '오후 3시 전에 도착하시면 안내 데스크에 짐을 맡기실 수 있습니다. 모든 투숙객은 무료 주차를 이용하실 수 있고, 공항 셔틀은 1시간마다 1인당 10달러에 운행합니다. 예약을 변경하거나 취소하시려면 도착일 최소 48시간 전에 전화해 주십시오.',
+      '고객님을 맞이하기를 기대합니다.',
+      'Daniel Lee 드림, 고객 서비스 매니저'
+    ],
+    questions: [
+      { id: 'p7_1', part: 'part7', category: '목적·주제',
+        question: 'What is the purpose of the e-mail?',
+        options: ['To confirm a hotel booking', 'To advertise a new restaurant', 'To request a late payment', 'To announce a price change'], answer_index: 0,
+        completed_sentence: 'This e-mail confirms your reservation for a deluxe room.',
+        formula: '목적 문제 → 첫 1~2문장에서 찾기',
+        translation: '이 이메일의 목적은 무엇인가? → 호텔 예약을 확인하기 위해',
+        explanation: '두 번째 문장 "This e-mail confirms your reservation"이 목적을 그대로 말한다. reservation을 booking으로 바꿔 쓴 보기가 정답이다.',
+        wrong_tip: 'Sea Breeze 레스토랑은 조식 장소로 나올 뿐, 새 식당을 광고하는 글이 아니다.',
+        vocab: [{ word: 'confirm', meaning: '확인하다' }, { word: 'reservation', meaning: '예약 (= booking)' }] },
+      { id: 'p7_2', part: 'part7', category: '세부 정보',
+        question: 'Until what time is breakfast served?',
+        options: ['6:30 A.M.', '10:00 A.M.', '11:00 A.M.', '3:00 P.M.'], answer_index: 1,
+        completed_sentence: 'Breakfast is served from 6:30 to 10:00 A.M.',
+        formula: '세부 정보 → 질문의 핵심어(breakfast)를 본문에서 찾기',
+        translation: '조식은 몇 시까지 제공되는가? → 오전 10시',
+        explanation: 'breakfast가 나온 문장에서 "from 6:30 to 10:00 A.M."을 찾으면 끝나는 시간은 10시다.',
+        wrong_tip: '11:00 A.M.은 체크아웃 시간이다. 지문의 다른 숫자와 헷갈리지 않도록 주의한다.',
+        vocab: [{ word: 'serve', meaning: '(음식을) 제공하다' }, { word: 'until', meaning: '~까지' }] },
+      { id: 'p7_3', part: 'part7', category: '세부 정보',
+        question: 'What should Ms. Kim do to cancel her reservation?',
+        options: ['Send an e-mail to the manager', 'Call the hotel at least 48 hours ahead', 'Visit the front desk on March 14', 'Cancel it on the hotel website'], answer_index: 1,
+        completed_sentence: 'Please call us at least 48 hours before your arrival date.',
+        formula: '세부 정보 → 질문의 cancel을 본문에서 찾기',
+        translation: '김 씨가 예약을 취소하려면 무엇을 해야 하는가? → 최소 48시간 전에 호텔에 전화하기',
+        explanation: '"To change or cancel your reservation, please call us at least 48 hours before" 문장에 방법이 나온다.',
+        wrong_tip: '이 글 자체가 이메일이지만, 취소는 이메일이 아니라 전화로 하라고 했다.',
+        vocab: [{ word: 'cancel', meaning: '취소하다' }, { word: 'at least', meaning: '최소한' }] }
+    ]
+  },
+  conversation: [
+    { id: 'c_1', part: 'conv', pattern_id: 1, theme: '가족', category: 'Do you want me to + R',
+      situation_ko: '아이가 무거운 가방을 낑낑대며 들고 있을 때, 들어 줄지 물어보기',
+      question: 'Do you want me to ------- your bag?',
+      options: ['carry', 'carrying', 'carried', 'to carry'], answer_index: 0,
+      completed_sentence: 'Do you want me to carry your bag?',
+      sample_reply: "Yes, please. It's so heavy!",
+      formula: 'Do you want me to + R? (내가 ~해 줄까?)',
+      translation: '가방 들어 줄까?',
+      explanation: 'want me to 뒤에는 동사원형(R)이 온다. "내가 ~하기를 원해?" = "~해 줄까?"',
+      wrong_tip: 'to carry를 고르면 to가 두 번(to to carry) 들어가게 된다.',
+      vocab: [{ word: 'carry', meaning: '들다, 나르다' }, { word: 'heavy', meaning: '무거운' }] },
+    { id: 'c_2', part: 'conv', pattern_id: 4, theme: '가족', category: 'Have you ever + p.p.',
+      situation_ko: '주말 아쿠아리움 나들이 전에, 진짜 돌고래를 본 적 있는지 묻기',
+      question: 'Have you ever ------- a real dolphin?',
+      options: ['see', 'saw', 'seen', 'seeing'], answer_index: 2,
+      completed_sentence: 'Have you ever seen a real dolphin?',
+      sample_reply: 'No, never! Can we see one this weekend?',
+      formula: 'Have you ever + p.p.? (~해 본 적 있어?)',
+      translation: '진짜 돌고래 본 적 있어?',
+      explanation: '경험을 물을 때는 have + 과거분사(p.p.). see의 p.p.는 seen이다.',
+      wrong_tip: 'saw는 과거형이라 have 뒤에 올 수 없다.',
+      vocab: [{ word: 'ever', meaning: '(살면서) 한 번이라도' }, { word: 'weekend', meaning: '주말' }] },
+    { id: 'c_3', part: 'conv', pattern_id: 11, theme: '여행', category: 'How long does it take to + R',
+      situation_ko: '호텔 프런트에서 공항까지 가는 데 얼마나 걸리는지 묻기',
+      question: 'How long does it take to ------- to the airport?',
+      options: ['get', 'gets', 'got', 'getting'], answer_index: 0,
+      completed_sentence: 'How long does it take to get to the airport?',
+      sample_reply: 'It takes about thirty minutes by taxi.',
+      formula: 'How long does it take to + R? (~하는 데 얼마나 걸려?)',
+      translation: '공항까지 가는 데 얼마나 걸리나요?',
+      explanation: 'take to 뒤에는 동사원형. get to + 장소 = ~에 도착하다.',
+      wrong_tip: 'gets는 주어 뒤의 동사 형태라 to 뒤에 올 수 없다.',
+      vocab: [{ word: 'get to', meaning: '~에 도착하다' }, { word: 'about', meaning: '약, 대략' }] },
+    { id: 'c_4', part: 'conv', pattern_id: 2, theme: '직장', category: 'How come + S + V',
+      situation_ko: '평소보다 훨씬 일찍 출근한 동료에게 이유 묻기',
+      question: 'How come ------- so early today?',
+      options: ['you came', 'did you come', 'you come', 'came you'], answer_index: 0,
+      completed_sentence: 'How come you came so early today?',
+      sample_reply: 'I have a meeting at eight.',
+      formula: 'How come + S + V? (어째서 ~인 거야?)',
+      translation: '오늘 어째서 이렇게 일찍 왔어?',
+      explanation: 'How come 뒤에는 의문문 어순이 아니라 평서문 어순(주어 + 동사)이 온다.',
+      wrong_tip: 'did you come은 Why 뒤에 쓰는 어순이다. Why did you come ~? = How come you came ~?',
+      vocab: [{ word: 'early', meaning: '일찍' }, { word: 'meeting', meaning: '회의' }] },
+    { id: 'c_5', part: 'conv', pattern_id: 5, theme: '직장', category: 'Do you know + Wh- + S + V',
+      situation_ko: '처음 가는 사무실에서 동료에게 회의실 위치 묻기',
+      question: 'Do you know -------?',
+      options: ['where the meeting room is', 'where is the meeting room', 'where the meeting room', 'the meeting room where is'], answer_index: 0,
+      completed_sentence: 'Do you know where the meeting room is?',
+      sample_reply: "Sure, it's on the third floor.",
+      formula: 'Do you know + 의문사 + S + V? (~인지 알아?)',
+      translation: '회의실이 어디 있는지 알아?',
+      explanation: '간접의문문은 의문사 뒤에 주어 + 동사 순서. where + the meeting room + is.',
+      wrong_tip: 'where is the meeting room은 혼자 쓰는 의문문 어순이라 Do you know 뒤에는 쓰지 않는다.',
+      vocab: [{ word: 'meeting room', meaning: '회의실' }, { word: 'floor', meaning: '층' }] }
+  ]
+};
+
+// 미리보기 전용: 실제 Gemini 대신 샘플 응답을 보여준다.
+const DEMO_SAMPLES = [
+  {
+    match: ['유튜브', '숙제'],
+    data: {
+      situation_summary: '유튜브는 20분만 보고, 영어 숙제를 먼저 하자고 말하고 싶어요.',
+      parent_expressions: [
+        { tone: '다정한 톤', english: "Let's do your English homework first, okay?", korean: '영어 숙제 먼저 하자, 알았지?', pronunciation_tip: "Let's는 '렛츠'로 짧게, okay는 끝을 올려서 물어보듯 말해요." },
+        { tone: '짧고 명확한 톤', english: 'Homework first. Then twenty minutes of YouTube.', korean: '숙제 먼저. 그다음 유튜브 20분.', pronunciation_tip: 'first의 t는 거의 들리지 않게 "퍼스" 정도로 말해요.' },
+        { tone: '재미있는 톤', english: 'Beat the homework, win the YouTube!', korean: '숙제를 이기면 유튜브를 얻는다!', pronunciation_tip: 'Beat와 win에 힘을 주면 게임처럼 들려요.' }
+      ],
+      key_words: [
+        { word: 'homework', meaning: '숙제', is_ngsl_721: false },
+        { word: 'first', meaning: '먼저', is_ngsl_721: true },
+        { word: 'then', meaning: '그다음에', is_ngsl_721: true },
+        { word: 'minute', meaning: '분', is_ngsl_721: true }
+      ],
+      child_responses: [
+        { type: '긍정적 반응', child_english: 'Okay! I can do it fast.', child_korean: '알았어! 빨리 할 수 있어.', parent_reply_en: 'Great! Show me when you finish.', parent_reply_ko: '좋아! 다 하면 보여 줘.' },
+        { type: '망설임·협상', child_english: 'Can I watch just five minutes first?', child_korean: '먼저 5분만 보면 안 돼?', parent_reply_en: 'No, homework first. Then you get twenty.', parent_reply_ko: '안 돼, 숙제 먼저. 그럼 20분 볼 수 있어.' },
+        { type: '엉뚱·호기심', child_english: 'Does YouTube have homework too?', child_korean: '유튜브도 숙제가 있어?', parent_reply_en: 'Ha! No, but you do.', parent_reply_ko: '하하! 유튜브는 없지만 너는 있지.' }
+      ]
+    }
+  },
+  {
+    match: ['장난감', '손', '밥'],
+    data: {
+      situation_summary: '장난감을 정리하고, 손을 씻고, 밥을 먹자고 말하고 싶어요.',
+      parent_expressions: [
+        { tone: '다정한 톤', english: "Let's clean up your toys and wash our hands.", korean: '장난감 정리하고 손 씻자.', pronunciation_tip: 'clean up은 붙여서 "클리넙"처럼 이어 말해요.' },
+        { tone: '짧고 명확한 톤', english: 'Toys away. Wash hands. Time to eat.', korean: '장난감 치우고. 손 씻고. 밥 먹을 시간.', pronunciation_tip: '세 마디를 끊어서 또박또박 말하면 아이가 순서를 기억해요.' },
+        { tone: '재미있는 톤', english: 'Can the toys go to bed before dinner?', korean: '저녁 먹기 전에 장난감도 잘 수 있을까?', pronunciation_tip: 'go to bed의 to는 약하게 "고루베드"처럼 말해요.' }
+      ],
+      key_words: [
+        { word: 'clean up', meaning: '정리하다', is_ngsl_721: false },
+        { word: 'wash', meaning: '씻다', is_ngsl_721: false },
+        { word: 'hand', meaning: '손', is_ngsl_721: true },
+        { word: 'eat', meaning: '먹다', is_ngsl_721: true }
+      ],
+      child_responses: [
+        { type: '긍정적 반응', child_english: "Okay, I'm cleaning up now!", child_korean: '알았어, 지금 정리하고 있어!', parent_reply_en: 'Thank you! You are a big helper.', parent_reply_ko: '고마워! 정말 잘 도와주는구나.' },
+        { type: '망설임·협상', child_english: 'Can I clean up after dinner?', child_korean: '밥 먹고 정리하면 안 돼?', parent_reply_en: "Let's do it together. It's quick.", parent_reply_ko: '같이 하자. 금방 끝나.' },
+        { type: '엉뚱·호기심', child_english: 'Do toys eat dinner too?', child_korean: '장난감도 저녁 먹어?', parent_reply_en: 'Maybe! But first, they need to sleep.', parent_reply_ko: '그럴지도! 그런데 먼저 자야 해.' }
+      ]
+    }
+  },
+  {
+    match: ['양치', '잘 시간', '책'],
+    data: {
+      situation_summary: '양치하고 잘 시간이라고 말하고, 책 한 권만 읽자고 제안하고 싶어요.',
+      parent_expressions: [
+        { tone: '다정한 톤', english: "It's time to brush your teeth, sweetie.", korean: '양치할 시간이야, 우리 아기.', pronunciation_tip: 'teeth의 th는 혀끝을 이 사이에 살짝 대고 말해요.' },
+        { tone: '짧고 명확한 톤', english: 'Brush teeth. One book. Then sleep.', korean: '양치. 책 한 권. 그리고 잠.', pronunciation_tip: 'One book은 "원 북"으로 천천히, 숫자를 강조해요.' },
+        { tone: '재미있는 톤', english: 'Teeth are sleepy. Brush them goodnight!', korean: '이가 졸리대. 잘 자라고 닦아 주자!', pronunciation_tip: 'sleepy는 끝을 늘여 졸린 목소리로 말해 보세요.' }
+      ],
+      key_words: [
+        { word: 'brush teeth', meaning: '양치하다', is_ngsl_721: false },
+        { word: 'time', meaning: '시간', is_ngsl_721: true },
+        { word: 'book', meaning: '책', is_ngsl_721: true },
+        { word: 'sleep', meaning: '자다', is_ngsl_721: true }
+      ],
+      child_responses: [
+        { type: '긍정적 반응', child_english: 'Okay! Can you read the dino book?', child_korean: '알았어! 공룡 책 읽어 줄래?', parent_reply_en: 'Sure. Brush first, then dinosaurs.', parent_reply_ko: '좋아. 먼저 양치, 그다음 공룡.' },
+        { type: '망설임·협상', child_english: 'Two books, please?', child_korean: '두 권만, 응?', parent_reply_en: "One book tonight. Two books tomorrow.", parent_reply_ko: '오늘은 한 권. 내일 두 권.' },
+        { type: '엉뚱·호기심', child_english: 'Why do teeth need to sleep?', child_korean: '이는 왜 자야 해?', parent_reply_en: 'So they can be strong tomorrow!', parent_reply_ko: '그래야 내일 튼튼하지!' }
+      ]
+    }
+  },
+  {
+    match: ['학교', '재미'],
+    data: {
+      situation_summary: '오늘 학교에서 무엇이 가장 재미있었는지 물어보고 싶어요.',
+      parent_expressions: [
+        { tone: '다정한 톤', english: 'What was the most fun at school today?', korean: '오늘 학교에서 뭐가 제일 재미있었어?', pronunciation_tip: 'most fun을 이어서 "모스펀"처럼 말하고 끝을 내려요.' },
+        { tone: '짧고 명확한 톤', english: 'Tell me one fun thing today.', korean: '오늘 재미있었던 거 하나 말해 줘.', pronunciation_tip: 'one과 fun에 힘을 주면 리듬이 살아요.' },
+        { tone: '재미있는 톤', english: 'Was school super fun or super boring?', korean: '학교 엄청 재밌었어, 엄청 지루했어?', pronunciation_tip: 'super를 두 번 과장해서 말하면 아이가 웃어요.' }
+      ],
+      key_words: [
+        { word: 'school', meaning: '학교', is_ngsl_721: true },
+        { word: 'fun', meaning: '재미있는', is_ngsl_721: true },
+        { word: 'today', meaning: '오늘', is_ngsl_721: true },
+        { word: 'boring', meaning: '지루한', is_ngsl_721: false }
+      ],
+      child_responses: [
+        { type: '긍정적 반응', child_english: 'We played tag at lunch!', child_korean: '점심시간에 술래잡기했어!', parent_reply_en: 'Wow! Who was it first?', parent_reply_ko: '와! 처음에 누가 술래였어?' },
+        { type: '망설임·협상', child_english: "I don't know. Nothing.", child_korean: '몰라. 아무것도 없었어.', parent_reply_en: 'Hmm, what did you eat for lunch?', parent_reply_ko: '음, 점심은 뭐 먹었어?' },
+        { type: '엉뚱·호기심', child_english: 'Did you go to school too?', child_korean: '엄마도 학교 갔어?', parent_reply_en: 'Long ago! I liked art the most.', parent_reply_ko: '아주 옛날에! 엄마는 미술이 제일 좋았어.' }
+      ]
+    }
+  }
+];
+
+function pickDemoSample(text) {
+  let best = DEMO_SAMPLES[0], score = -1;
+  for (const s of DEMO_SAMPLES) {
+    const n = s.match.filter(k => text.includes(k)).length;
+    if (n > score) { score = n; best = s; }
+  }
+  return { sample: best, matched: score > 0 };
+}
+
+</script>
+<script>
+{
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+
+// ---- 저장 (실패해도 메모리로 동작)
+const KEY = 'ed_state_v1';
+let st = { answers: {}, rate: 1, auto: true, big: false };
+try { const v = JSON.parse(localStorage.getItem(KEY) || 'null'); if (v) st = Object.assign(st, v); } catch (e) {}
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(st)); } catch (e) {} };
+
+// ---- 음성 (실제 앱: MP3 우선, 없으면 이 함수)
+let voice = null;
+const pickVoice = () => {
+  if (!('speechSynthesis' in window)) return;
+  const vs = speechSynthesis.getVoices();
+  voice = vs.find(v => v.lang.startsWith('en') && /Natural|Online|Neural/.test(v.name)) || vs.find(v => v.lang === 'en-US' && /Samantha|Google/.test(v.name)) || vs.find(v => v.lang.startsWith('en-US')) || vs.find(v => v.lang.startsWith('en')) || null;
+};
+if ('speechSynthesis' in window) { pickVoice(); speechSynthesis.onvoiceschanged = pickVoice; }
+function speak(text, rate) {
+  if (!('speechSynthesis' in window)) { toast('이 브라우저는 음성 듣기를 지원하지 않아요.'); return; }
+  speechSynthesis.cancel();
+  setTimeout(() => {
+    const u = new SpeechSynthesisUtterance(text);
+    u.lang = 'en-US'; if (voice) u.voice = voice; u.rate = rate || st.rate;
+    speechSynthesis.speak(u);
+  }, 40);
+}
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-speak]');
+  if (b) speak(b.getAttribute('data-speak'), parseFloat(b.getAttribute('data-rate') || '0') || st.rate);
+});
+
+function toast(msg) {
+  const t = $('toast'); t.textContent = msg; t.classList.remove('hidden');
+  clearTimeout(toast.t); toast.t = setTimeout(() => t.classList.add('hidden'), 2600);
+}
+
+// ---- 문제 카드
+const ALLQ = [...TODAY.part5, ...TODAY.reading_set.questions, ...TODAY.conversation];
+const byId = Object.fromEntries(ALLQ.map(q => [q.id, q]));
+const isWrong = q => q.id in st.answers && st.answers[q.id] !== q.answer_index;
+const blankify = s => esc(s).replace('-------', '<span class="inline-block min-w-[3.5em] border-b-2 border-indigo-400 mx-0.5">&nbsp;</span>');
+const spk = (text, label, cls) => `<button type="button" data-speak="${esc(text)}" class="${cls || 'text-xs bg-slate-100 text-slate-700 px-2.5 py-1 rounded-lg font-medium'}">${label}</button>`;
+const THEME_CLS = { '가족': 'bg-rose-50 text-rose-700', '여행': 'bg-sky-50 text-sky-700', '직장': 'bg-amber-50 text-amber-800' };
+
+function card(q, n) {
+  const done = q.id in st.answers, pick = st.answers[q.id];
+  const tag = q.part === 'conv'
+    ? `<span class="text-[11px] font-bold px-2 py-0.5 rounded-full ${THEME_CLS[q.theme] || ''}">${esc(q.theme)}</span><span class="text-[11px] font-semibold text-slate-500">패턴 ${q.pattern_id}</span>`
+    : `<span class="text-[11px] font-bold px-2 py-0.5 rounded-full bg-indigo-50 text-indigo-700">${esc(q.category)}</span>`;
+  const opts = q.options.map((o, i) => {
+    let c = 'border-slate-200 bg-white';
+    if (done && i === q.answer_index) c = 'border-emerald-500 bg-emerald-50 text-emerald-900 font-semibold';
+    else if (done && i === pick) c = 'border-rose-400 bg-rose-50 text-rose-800 line-through';
+    else if (done) c = 'border-slate-200 bg-white text-slate-400';
+    return `<button type="button" data-q="${esc(q.id)}" data-i="${i}" ${done ? 'disabled' : ''} class="w-full text-left border-2 ${c} rounded-xl px-3.5 py-3 text-[15px]"><span class="text-slate-400 mr-1.5">(${'ABCD'[i]})</span>${esc(o)}</button>`;
+  }).join('');
+  const verdict = done ? (pick === q.answer_index
+    ? '<span class="text-emerald-700 font-bold">정답이에요</span>'
+    : `<span class="text-rose-700 font-bold">오답 · 정답은 (${'ABCD'[q.answer_index]})</span>`) : '';
+  const detail = done ? `
+    <div class="space-y-2.5 pt-1">
+      <div class="text-sm">${verdict}</div>
+      <div class="bg-indigo-600 text-white rounded-xl px-3.5 py-2.5 text-sm font-bold">${esc(q.formula)}</div>
+      <div class="flex items-start justify-between gap-2">
+        <div><p class="text-[15px] font-semibold text-slate-900">${esc(q.completed_sentence)}</p><p class="text-xs text-slate-600 mt-0.5">${esc(q.translation)}</p></div>
+        ${spk(q.completed_sentence, '🔊')}
+      </div>
+      ${q.sample_reply ? `<div class="bg-slate-50 rounded-xl p-3 flex items-start justify-between gap-2"><div><p class="text-[11px] font-bold text-sky-700">↳ 이렇게 대답할 수 있어요</p><p class="text-sm font-semibold text-slate-800">${esc(q.sample_reply)}</p></div>${spk(q.sample_reply, '🔊')}</div>` : ''}
+      <p class="text-sm leading-relaxed"><b class="text-slate-900">해설</b> ${esc(q.explanation)}</p>
+      <p class="text-sm leading-relaxed bg-amber-50 text-amber-900 rounded-lg px-3 py-2"><b>오답 소거</b> ${esc(q.wrong_tip)}</p>
+      <div class="flex flex-wrap gap-2">${q.vocab.map(v => `<button type="button" data-speak="${esc(v.word)}" data-rate="0.9" class="text-xs bg-white border border-slate-200 rounded-lg px-2.5 py-1.5"><b>${esc(v.word)}</b> <span class="text-slate-600">${esc(v.meaning)}</span></button>`).join('')}</div>
+    </div>` : '';
+  return `<div class="bg-white rounded-2xl border border-slate-200 p-4 space-y-3" id="card-${esc(q.id)}">
+    <div class="flex items-center gap-2"><span class="text-xs font-bold text-slate-400">${n}</span>${tag}</div>
+    ${q.situation_ko ? `<p class="text-sm text-slate-600 bg-slate-50 rounded-lg px-3 py-2">${esc(q.situation_ko)}</p>` : ''}
+    <p class="text-[16px] font-semibold text-slate-900 leading-relaxed">${blankify(q.question)}</p>
+    <div class="space-y-2">${opts}</div>${detail}</div>`;
+}
+
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-q]');
+  if (!b || b.disabled) return;
+  const q = byId[b.getAttribute('data-q')];
+  st.answers[q.id] = +b.getAttribute('data-i'); save();
+  if (st.auto) speak(q.completed_sentence); // 터치 핸들러 안에서 재생 (iOS)
+  renderAll();
+});
+
+// ---- 화면들
+function renderToday() {
+  const done = ALLQ.filter(q => q.id in st.answers).length;
+  $('progText').textContent = `${done} / ${ALLQ.length}`;
+  $('progBar').style.width = (done / ALLQ.length * 100) + '%';
+  $('p5List').innerHTML = TODAY.part5.map((q, i) => card(q, `Q${i + 1}`)).join('');
+  $('convList').innerHTML = TODAY.conversation.map((q, i) => card(q, `회화 ${i + 1}`)).join('');
+  const rq = TODAY.reading_set.questions, rd = rq.filter(q => q.id in st.answers).length;
+  $('readStatus').textContent = rd === rq.length ? `완료 · ${rq.filter(q => !isWrong(q)).length}/${rq.length} 정답` : `${rd}/${rq.length} 풀었어요 · 눌러서 풀기 →`;
+}
+let showKo = false;
+function renderReading() {
+  const r = TODAY.reading_set;
+  $('rsPart').textContent = `${r.part} · ${r.voice}`;
+  $('rsTitle').textContent = r.passage_title;
+  $('rsBody').innerHTML = r.passage_paragraphs.map((p, i) => `<div><p class="whitespace-pre-line">${esc(p)}</p>${showKo ? `<p class="mt-1 text-sm text-slate-500 border-l-2 border-indigo-200 pl-2.5">${esc(r.passage_paragraphs_ko[i])}</p>` : ''}</div>`).join('');
+  $('transToggle').textContent = showKo ? '해석 숨기기' : '해석 보기';
+  $('rsQs').innerHTML = r.questions.map((q, i) => card(q, `Q${i + 1}`)).join('');
+}
+function renderReview() {
+  const ok = ALLQ.filter(q => q.id in st.answers && !isWrong(q)).length, done = ALLQ.filter(q => q.id in st.answers).length;
+  $('dayList').innerHTML = `<a href="#today" class="flex items-center justify-between border border-slate-200 rounded-xl px-3.5 py-3"><span><b class="text-slate-900">12월 14일 (월)</b> <span class="text-xs text-slate-500 ml-1">Part 5 · Part 7 · 회화</span></span><span class="text-sm font-semibold ${done ? 'text-indigo-700' : 'text-slate-400'}">${done ? `${ok}/${done} 정답` : '안 풂'}</span></a>
+    <p class="text-xs text-slate-400">실제 앱에서는 매일 하루씩 쌓여요.</p>`;
+  $('patList').innerHTML = TODAY.conversation.map(q => `<a href="#card-${esc(q.id)}" data-jump="${esc(q.id)}" class="text-xs border border-slate-200 rounded-lg px-2.5 py-1.5 ${isWrong(q) ? 'bg-rose-50 border-rose-200' : 'bg-white'}"><b>${q.pattern_id}</b> ${esc(q.category)}</a>`).join('');
+  const wrong = ALLQ.filter(isWrong);
+  $('retryWrong').classList.toggle('hidden', !wrong.length);
+  $('wrongList').innerHTML = wrong.length ? wrong.map((q, i) => card(q, `오답 ${i + 1}`)).join('')
+    : '<p class="text-sm text-slate-500 bg-white border border-dashed border-slate-300 rounded-2xl p-6 text-center">아직 틀린 문제가 없어요. 오늘 탭에서 풀어 보세요.</p>';
+}
+function renderOptions() {
+  $('rateSeg').innerHTML = [0.75, 1, 1.2].map(r => `<button data-rate-set="${r}" class="py-2.5 rounded-xl text-sm font-semibold ${st.rate === r ? 'bg-indigo-600 text-white' : 'bg-slate-100 text-slate-700'}">${r}x</button>`).join('');
+  $('sizeSeg').innerHTML = [['보통', false], ['크게', true]].map(([l, v]) => `<button data-size-set="${v}" class="py-2.5 rounded-xl text-sm font-semibold ${st.big === v ? 'bg-indigo-600 text-white' : 'bg-slate-100 text-slate-700'}">${l}</button>`).join('');
+  $('autoRead').checked = st.auto;
+}
+function renderAll() {
+  document.documentElement.style.fontSize = st.big ? '18px' : '16px';
+  renderToday(); renderReading(); renderReview(); renderOptions();
+}
+
+// ---- 탭
+const TABS = [['today', '오늘', '📝'], ['reading', '독해', '📖'], ['review', '복습', '🔁'], ['talk', '아이영어톡', '💬'], ['options', '설정', '⚙️']];
+$('tabbar').innerHTML = TABS.map(([k, l, ic]) => `<a href="#${k}" data-tab="${k}" class="flex flex-col items-center gap-0.5 py-2.5 text-slate-500"><span class="text-lg leading-none">${ic}</span>${l}</a>`).join('');
+function route() {
+  const k = (location.hash || '#today').slice(1);
+  const tab = TABS.some(t => t[0] === k) ? k : 'today';
+  document.querySelectorAll('.view').forEach(v => v.classList.toggle('hidden', v.id !== 'v-' + tab));
+  document.querySelectorAll('[data-tab]').forEach(a => { const on = a.dataset.tab === tab; a.classList.toggle('text-indigo-700', on); a.classList.toggle('text-slate-500', !on); });
+  if (TABS.some(t => t[0] === k)) window.scrollTo(0, 0);
+}
+window.addEventListener('hashchange', route);
+
+// ---- 이벤트
+$('transToggle').onclick = () => { showKo = !showKo; renderReading(); };
+$('passageListen').onclick = () => speak(TODAY.reading_set.passage_paragraphs.join(' ').replace(/\n/g, ' '));
+$('retryWrong').onclick = () => { ALLQ.filter(isWrong).forEach(q => delete st.answers[q.id]); save(); renderAll(); location.hash = '#today'; toast('틀린 문제를 다시 풀 수 있게 비웠어요.'); };
+$('autoRead').onchange = e => { st.auto = e.target.checked; save(); };
+document.addEventListener('click', e => {
+  const r = e.target.closest('[data-rate-set]'); if (r) { st.rate = +r.dataset.rateSet; save(); renderOptions(); speak('This is the new speed.'); }
+  const s = e.target.closest('[data-size-set]'); if (s) { st.big = s.dataset.sizeSet === 'true'; save(); renderAll(); }
+  const j = e.target.closest('[data-jump]'); if (j) { e.preventDefault(); location.hash = '#today'; setTimeout(() => document.getElementById('card-' + j.dataset.jump)?.scrollIntoView({ block: 'center' }), 50); }
+});
+$('resetAll').onclick = () => { $('dialogText').textContent = '이 기기에 저장된 풀이 기록을 모두 지울까요? 되돌릴 수 없어요.'; $('dialog').classList.remove('hidden'); };
+$('dialogNo').onclick = () => $('dialog').classList.add('hidden');
+$('dialogOk').onclick = () => { st.answers = {}; save(); renderAll(); $('dialog').classList.add('hidden'); toast('기록을 지웠어요.'); };
+$('shareBtn').onclick = async () => {
+  const url = 'https://아이디.github.io/english-daily/';
+  try { await navigator.clipboard.writeText(url); toast('앱 주소를 복사했어요. 받은 사람도 바로 쓸 수 있어요.'); }
+  catch (e) { toast('실제 앱에서는 이 버튼이 앱 주소를 복사(또는 공유 창)해요.'); }
+};
+
+// ---- 아이영어톡 (미리보기: 샘플 응답. 실제 앱: Supabase 함수 호출)
+const QUICK = [['📺 유튜브 약속', '유튜브 20분만 보고 영어 숙제 먼저 하자'], ['🍽️ 식사·정리', '장난감 정리하고 손 씻고 밥 먹자'], ['🌙 양치·취침', '이제 양치하고 잘 시간이야. 책 한 권만 읽을까?'], ['🎒 하교 후 대화', '오늘 학교에서 뭐가 제일 재미있었어?']];
+$('quickBtns').innerHTML = QUICK.map(([l, t], i) => `<button data-quick="${i}" class="shrink-0 text-xs bg-slate-100 text-slate-700 px-3 py-2 rounded-full">${l}</button>`).join('');
+let left = 30;
+function talk() {
+  const text = $('talkInput').value.trim();
+  if (!text) { toast('아이에게 하고 싶은 말을 입력해 주세요.'); return; }
+  $('talkGo').disabled = true; $('talkLoading').classList.remove('hidden'); $('talkResult').classList.add('hidden');
+  const { sample, matched } = pickDemoSample(text);
+  setTimeout(() => {
+    renderTalk(sample.data);
+    left = Math.max(0, left - 1); $('talkLeft').textContent = left;
+    if (!matched) toast('미리보기라 입력과 가장 가까운 샘플을 보여줘요.');
+    $('talkGo').disabled = false; $('talkLoading').classList.add('hidden');
+  }, 900);
+}
+function renderTalk(d) {
+  $('talkResult').innerHTML = `
+    <div class="bg-indigo-50/70 border border-indigo-100 rounded-xl px-3.5 py-2.5 text-xs text-indigo-900 font-medium">📌 ${esc(d.situation_summary)}</div>
+    <section class="space-y-2.5"><h2 class="text-sm font-bold text-slate-800">🗣️ 이렇게 말해 보세요 (3가지 톤)</h2>
+      ${d.parent_expressions.map(p => `<div class="bg-white rounded-2xl border border-slate-200 p-4 space-y-2">
+        <div class="flex items-center justify-between"><span class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-indigo-50 text-indigo-700">${esc(p.tone)}</span>
+        <div class="flex gap-1.5"><button data-speak="${esc(p.english)}" data-rate="1" class="text-xs bg-slate-100 text-slate-700 px-2.5 py-1 rounded-lg">🔊 1.0x</button><button data-speak="${esc(p.english)}" data-rate="0.8" class="text-xs bg-slate-100 text-slate-700 px-2.5 py-1 rounded-lg">🐢 0.8x</button></div></div>
+        <p class="text-base font-bold text-slate-900">${esc(p.english)}</p><p class="text-xs text-slate-600">${esc(p.korean)}</p>
+        <p class="text-[12px] text-amber-800 bg-amber-50 rounded-lg px-2.5 py-1.5">💡 ${esc(p.pronunciation_tip)}</p></div>`).join('')}</section>
+    <section class="bg-white rounded-2xl border border-slate-200 p-4 space-y-2.5"><div class="flex items-center justify-between"><h2 class="text-sm font-bold text-slate-800">📚 핵심 어휘</h2><span class="text-[11px] text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded-full font-semibold">NGSL 721 포함 표시</span></div>
+      <div class="flex flex-wrap gap-2">${d.key_words.map(w => `<button data-speak="${esc(w.word)}" data-rate="0.9" class="flex items-center gap-1.5 bg-slate-50 border border-slate-200 rounded-xl px-3 py-1.5"><span class="text-xs font-bold text-slate-900">🔊 ${esc(w.word)}</span><span class="text-xs text-slate-600">${esc(w.meaning)}</span>${w.is_ngsl_721 ? '<span class="text-[10px] font-bold bg-emerald-100 text-emerald-800 px-1.5 py-0.5 rounded">721</span>' : ''}</button>`).join('')}</div></section>
+    <section class="space-y-2.5"><h2 class="text-sm font-bold text-slate-800">🧒 아이는 이렇게 대답할 수 있어요</h2>
+      ${d.child_responses.map(c => `<div class="bg-white rounded-2xl border border-slate-200 p-4 space-y-3">
+        <div class="space-y-1.5"><div class="flex items-center justify-between"><span class="text-[11px] font-bold text-sky-700 bg-sky-50 px-2.5 py-0.5 rounded-full">${esc(c.type)}</span><button data-speak="${esc(c.child_english)}" data-rate="0.95" class="text-xs bg-slate-100 text-slate-700 px-2.5 py-1 rounded-lg">🔊 아이 발음</button></div>
+        <p class="text-sm font-bold text-slate-900">"${esc(c.child_english)}"</p><p class="text-xs text-slate-500">${esc(c.child_korean)}</p></div>
+        <div class="bg-slate-50 rounded-xl p-3 border border-slate-100 space-y-1"><div class="flex items-center justify-between"><span class="text-[11px] font-bold text-indigo-600">↳ 부모 후속 반응</span><button data-speak="${esc(c.parent_reply_en)}" data-rate="0.95" class="text-[11px] text-indigo-700 font-semibold px-2 py-0.5">🔊 듣기</button></div>
+        <p class="text-xs font-bold text-slate-800">${esc(c.parent_reply_en)}</p><p class="text-[11px] text-slate-500">${esc(c.parent_reply_ko)}</p></div></div>`).join('')}</section>`;
+  $('talkResult').classList.remove('hidden');
+}
+document.addEventListener('click', e => { const q = e.target.closest('[data-quick]'); if (q) { $('talkInput').value = QUICK[+q.dataset.quick][1]; talk(); } });
+$('talkGo').onclick = talk;
+$('micBtn').onclick = () => toast('말로 입력은 실제 앱(아이폰 Safari·갤럭시 Chrome)에서 동작해요.');
+
+$('hdrDate').textContent = '12월 14일 (월) · 오늘 12문제';
+renderAll(); route();
+}
+
+</script>
+</body>
+</html>

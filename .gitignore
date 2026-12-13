@@ -1,0 +1,19 @@
+# 비밀값 (절대 커밋 금지)
+.env
+.env.*
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# 생성된 음성 (main에 커밋하지 않음)
+audio/
+
+# --dry-run 결과 (확인용, 커밋하지 않음)
+.dry-run/
+
+# OS
+.DS_Store
+Thumbs.db
