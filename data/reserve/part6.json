@@ -1,0 +1,143 @@
+[
+  {
+    "id": "reserve_p6_1",
+    "part": "part6",
+    "doc_type": "사내 공지",
+    "topic": "weekend elevator maintenance",
+    "passage_title": "Notice: Elevator Maintenance",
+    "passage_text": "The main elevators in our building will be closed for maintenance on Saturday, March 14. The work [[1]] at 8 A.M. and finish by 4 P.M.\n\n[[2]] the elevators are out of service, please use the stairs near the east entrance. If you need to move heavy items, the freight elevator behind the loading dock will be available. [[3]] Requests should be sent by Thursday afternoon so that the staff can prepare a schedule.\n\nThe maintenance team will also test the emergency alarms around noon. The noise may be loud, but there is no need to leave the building. We [[4]] for any inconvenience and thank you for your patience. If you have any questions, please call extension 204.",
+    "passage_paragraphs_ko": [
+      "우리 건물의 주 엘리베이터는 3월 14일 토요일에 정비를 위해 운행을 중단합니다. 작업은 오전 8시에 시작해 오후 4시까지 끝날 예정입니다.",
+      "엘리베이터가 운행하지 않는 동안에는 동쪽 출입구 근처의 계단을 이용해 주세요. 무거운 물건을 옮겨야 한다면 하역장 뒤의 화물용 엘리베이터를 쓸 수 있습니다. 시설 관리실을 통해 미리 예약해야 합니다. 직원이 일정을 준비할 수 있도록 목요일 오후까지 신청해 주세요.",
+      "정비팀은 정오쯤 비상 경보도 시험할 예정입니다. 소리가 클 수 있지만 건물 밖으로 나갈 필요는 없습니다. 불편을 드려 죄송하며 양해해 주셔서 감사합니다. 궁금한 점이 있으면 내선 204번으로 전화해 주세요."
+    ],
+    "passage_audio": null,
+    "voice": null,
+    "questions": [
+      {
+        "id": "reserve_p6_1_1",
+        "part": "part6",
+        "question": "The work ------- at 8 A.M. and finish by 4 P.M.",
+        "options": [
+          "began",
+          "will begin",
+          "has begun",
+          "beginning"
+        ],
+        "answer_index": 1,
+        "completed_sentence": "The work will begin at 8 A.M. and finish by 4 P.M.",
+        "formula": "미래 계획 → will + R",
+        "category": "시제",
+        "translation": "작업은 오전 8시에 시작해 오후 4시까지 끝날 예정입니다.",
+        "explanation": "앞 문장의 will be closed로 보아 아직 시작하지 않은 작업이고, will이 뒤의 finish에도 함께 걸린다.",
+        "wrong_tip": "began은 이미 끝난 과거의 일을 나타내며 뒤의 동사원형 finish와도 이어지지 않는다.",
+        "vocab": [
+          {
+            "word": "maintenance",
+            "meaning": "정비, 유지 보수"
+          },
+          {
+            "word": "finish",
+            "meaning": "끝나다"
+          }
+        ],
+        "audio": null,
+        "blank_no": 1
+      },
+      {
+        "id": "reserve_p6_1_2",
+        "part": "part6",
+        "question": "------- the elevators are out of service, please use the stairs near the east entrance.",
+        "options": [
+          "During",
+          "Despite",
+          "Without",
+          "While"
+        ],
+        "answer_index": 3,
+        "completed_sentence": "While the elevators are out of service, please use the stairs near the east entrance.",
+        "formula": "While + S + V(~하는 동안)",
+        "category": "전치사/접속사",
+        "translation": "엘리베이터가 운행하지 않는 동안에는 동쪽 출입구 근처의 계단을 이용해 주세요.",
+        "explanation": "뒤에 주어와 동사가 있는 절이 오므로 접속사 While을 쓴다.",
+        "wrong_tip": "During도 '~ 동안'이라는 뜻이지만 전치사라서 뒤에 명사만 올 수 있다.",
+        "vocab": [
+          {
+            "word": "out of service",
+            "meaning": "운행하지 않는"
+          },
+          {
+            "word": "entrance",
+            "meaning": "출입구"
+          }
+        ],
+        "audio": null,
+        "blank_no": 2
+      },
+      {
+        "id": "reserve_p6_1_3",
+        "part": "part6",
+        "question": "-------",
+        "options": [
+          "You must reserve it in advance through the facilities office.",
+          "The stairs were repainted last year.",
+          "Lunch will be served in the cafeteria.",
+          "All of the elevators are now working normally."
+        ],
+        "answer_index": 0,
+        "completed_sentence": "You must reserve it in advance through the facilities office.",
+        "formula": "앞의 freight elevator = it, 뒤의 Requests와 연결",
+        "category": "문장 고르기",
+        "translation": "시설 관리실을 통해 미리 예약해야 합니다.",
+        "explanation": "it은 앞 문장의 화물용 엘리베이터를 가리키고, 예약해야 한다는 말이 뒤 문장의 Requests(신청)로 이어진다.",
+        "wrong_tip": "All of the elevators are now working normally.는 운행을 중단한다는 공지 내용과 어긋난다.",
+        "vocab": [
+          {
+            "word": "in advance",
+            "meaning": "미리"
+          },
+          {
+            "word": "facility",
+            "meaning": "시설"
+          }
+        ],
+        "audio": null,
+        "blank_no": 3
+      },
+      {
+        "id": "reserve_p6_1_4",
+        "part": "part6",
+        "question": "We ------- for any inconvenience and thank you for your patience.",
+        "options": [
+          "compete",
+          "search",
+          "apologize",
+          "vote"
+        ],
+        "answer_index": 2,
+        "completed_sentence": "We apologize for any inconvenience and thank you for your patience.",
+        "formula": "apologize for + 명사(~에 대해 사과하다)",
+        "category": "어휘",
+        "translation": "불편을 드려 죄송하며 양해해 주셔서 감사합니다.",
+        "explanation": "뒤의 inconvenience(불편)와 어울려 '불편에 대해 사과하다'라는 뜻이 되는 것은 apologize다.",
+        "wrong_tip": "search for는 '~을 찾다'라는 뜻이라 불편을 찾는다는 어색한 말이 된다.",
+        "vocab": [
+          {
+            "word": "apologize",
+            "meaning": "사과하다"
+          },
+          {
+            "word": "inconvenience",
+            "meaning": "불편"
+          },
+          {
+            "word": "patience",
+            "meaning": "인내, 양해"
+          }
+        ],
+        "audio": null,
+        "blank_no": 4
+      }
+    ]
+  }
+]

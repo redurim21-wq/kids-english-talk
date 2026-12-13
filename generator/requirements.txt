@@ -1,0 +1,6 @@
+google-genai==3.9.0
+httpx2==2.18.1
+pydantic==2.14.4
+python-dotenv==1.2.4
+tzdata==2026.6
+pytest==9.2.0

@@ -1,0 +1,192 @@
+[
+  {
+    "id": "reserve_p5_1",
+    "part": "part5",
+    "question": "The new software can ------- large files without slowing down other office computers.",
+    "options": [
+      "processing",
+      "process",
+      "processed",
+      "processes"
+    ],
+    "answer_index": 1,
+    "completed_sentence": "The new software can process large files without slowing down other office computers.",
+    "formula": "조동사(can) + R",
+    "category": "조동사",
+    "translation": "새 소프트웨어는 사무실의 다른 컴퓨터를 느리게 하지 않고 큰 파일을 처리할 수 있습니다.",
+    "explanation": "조동사 can 뒤에는 동사원형이 온다.",
+    "wrong_tip": "processes는 3인칭 단수 현재형이라 조동사 뒤에 올 수 없다.",
+    "vocab": [
+      {
+        "word": "process",
+        "meaning": "처리하다"
+      },
+      {
+        "word": "slow down",
+        "meaning": "느리게 하다"
+      }
+    ],
+    "audio": null
+  },
+  {
+    "id": "reserve_p5_2",
+    "part": "part5",
+    "question": "Ms. Carter ------- the quarterly sales report to all department managers yesterday afternoon.",
+    "options": [
+      "sends",
+      "has sent",
+      "sent",
+      "will send"
+    ],
+    "answer_index": 2,
+    "completed_sentence": "Ms. Carter sent the quarterly sales report to all department managers yesterday afternoon.",
+    "formula": "과거 시점(yesterday) → 과거 시제",
+    "category": "시제",
+    "translation": "카터 씨는 어제 오후 모든 부서장에게 분기 매출 보고서를 보냈습니다.",
+    "explanation": "yesterday afternoon은 끝난 과거 시점이므로 과거 시제를 쓴다.",
+    "wrong_tip": "has sent 같은 현재완료는 yesterday처럼 분명한 과거 시점과 함께 쓸 수 없다.",
+    "vocab": [
+      {
+        "word": "quarterly",
+        "meaning": "분기의"
+      },
+      {
+        "word": "department",
+        "meaning": "부서"
+      }
+    ],
+    "audio": null
+  },
+  {
+    "id": "reserve_p5_3",
+    "part": "part5",
+    "question": "The list of approved suppliers ------- updated every month by the purchasing team.",
+    "options": [
+      "are",
+      "were",
+      "have",
+      "is"
+    ],
+    "answer_index": 3,
+    "completed_sentence": "The list of approved suppliers is updated every month by the purchasing team.",
+    "formula": "단수 주어(The list) + is",
+    "category": "수일치",
+    "translation": "승인된 공급업체 목록은 매달 구매팀이 업데이트합니다.",
+    "explanation": "주어는 suppliers가 아니라 단수인 The list이므로 단수 동사를 쓴다.",
+    "wrong_tip": "are는 바로 앞의 suppliers에 맞춘 복수 동사라서 단수 주어 The list와 맞지 않는다.",
+    "vocab": [
+      {
+        "word": "approve",
+        "meaning": "승인하다"
+      },
+      {
+        "word": "supplier",
+        "meaning": "공급업체"
+      },
+      {
+        "word": "purchase",
+        "meaning": "구매하다"
+      }
+    ],
+    "audio": null
+  },
+  {
+    "id": "reserve_p5_4",
+    "part": "part5",
+    "question": "The outdoor concert was canceled ------- heavy rain was expected throughout the entire weekend.",
+    "options": [
+      "because",
+      "because of",
+      "despite",
+      "during"
+    ],
+    "answer_index": 0,
+    "completed_sentence": "The outdoor concert was canceled because heavy rain was expected throughout the entire weekend.",
+    "formula": "because + S + V",
+    "category": "전치사/접속사",
+    "translation": "주말 내내 폭우가 예상되어 야외 콘서트가 취소되었습니다.",
+    "explanation": "뒤에 주어(heavy rain)와 동사(was)가 있는 절이 오므로 접속사가 필요하다.",
+    "wrong_tip": "because of는 뜻은 같지만 전치사라서 뒤에 절이 아니라 명사만 올 수 있다.",
+    "vocab": [
+      {
+        "word": "cancel",
+        "meaning": "취소하다"
+      },
+      {
+        "word": "expect",
+        "meaning": "예상하다"
+      },
+      {
+        "word": "entire",
+        "meaning": "전체의"
+      }
+    ],
+    "audio": null
+  },
+  {
+    "id": "reserve_p5_5",
+    "part": "part5",
+    "question": "The technician ------- repaired our copy machine will return next Monday for another inspection.",
+    "options": [
+      "which",
+      "whose",
+      "who",
+      "whom"
+    ],
+    "answer_index": 2,
+    "completed_sentence": "The technician who repaired our copy machine will return next Monday for another inspection.",
+    "formula": "사람 명사 + who + V",
+    "category": "관계사",
+    "translation": "우리 복사기를 수리한 기술자가 다음 주 월요일에 추가 점검을 위해 다시 올 예정입니다.",
+    "explanation": "선행사 The technician이 사람이고 뒤에 동사가 바로 오므로 주격 관계대명사 who를 쓴다.",
+    "wrong_tip": "which는 사물을 가리키는 관계대명사라서 사람인 technician을 받을 수 없다.",
+    "vocab": [
+      {
+        "word": "technician",
+        "meaning": "기술자"
+      },
+      {
+        "word": "repair",
+        "meaning": "수리하다"
+      },
+      {
+        "word": "inspection",
+        "meaning": "점검"
+      }
+    ],
+    "audio": null
+  },
+  {
+    "id": "reserve_p5_6",
+    "part": "part5",
+    "question": "Please ------- your seat online at least two days before the training session begins.",
+    "options": [
+      "arrive",
+      "reserve",
+      "expire",
+      "inform"
+    ],
+    "answer_index": 1,
+    "completed_sentence": "Please reserve your seat online at least two days before the training session begins.",
+    "formula": "reserve + 명사(~을 예약하다)",
+    "category": "어휘",
+    "translation": "교육이 시작되기 최소 이틀 전에 온라인으로 좌석을 예약해 주세요.",
+    "explanation": "seat을 목적어로 받아 '좌석을 예약하다'라는 뜻이 되는 것은 reserve다.",
+    "wrong_tip": "inform은 '~에게 알리다'라는 뜻이라 사람이 목적어로 와야 한다.",
+    "vocab": [
+      {
+        "word": "reserve",
+        "meaning": "예약하다"
+      },
+      {
+        "word": "at least",
+        "meaning": "최소한"
+      },
+      {
+        "word": "training session",
+        "meaning": "교육"
+      }
+    ],
+    "audio": null
+  }
+]

@@ -1,0 +1,376 @@
+[
+  {
+    "id": "reserve_cv_1",
+    "part": "conversation",
+    "question": "Do you want me to ------- dinner tonight?",
+    "options": [
+      "cooking",
+      "cook",
+      "cooked",
+      "cooks"
+    ],
+    "answer_index": 1,
+    "completed_sentence": "Do you want me to cook dinner tonight?",
+    "formula": "Do you want me to + R",
+    "category": "Do you want me to + R",
+    "translation": "오늘 저녁은 내가 만들까요?",
+    "explanation": "Do you want me to 뒤에는 동사원형이 온다.",
+    "wrong_tip": "cooking은 to부정사 자리에 올 수 없다.",
+    "vocab": [
+      {
+        "word": "cook",
+        "meaning": "요리하다"
+      },
+      {
+        "word": "tired",
+        "meaning": "피곤한"
+      }
+    ],
+    "audio": null,
+    "pattern_id": 1,
+    "theme": "family",
+    "situation_ko": "피곤해 보이는 배우자에게 저녁을 대신 만들겠다고 제안하는 상황",
+    "sample_reply": "Yes, please. I'm too tired to stand in the kitchen.",
+    "sample_reply_audio": null
+  },
+  {
+    "id": "reserve_cv_2",
+    "part": "conversation",
+    "question": "How come ------- so early yesterday?",
+    "options": [
+      "did you leave",
+      "you leaving",
+      "you left",
+      "were you leave"
+    ],
+    "answer_index": 2,
+    "completed_sentence": "How come you left so early yesterday?",
+    "formula": "How come + S + V",
+    "category": "How come + S + V",
+    "translation": "어제 왜 그렇게 일찍 갔어요?",
+    "explanation": "How come 뒤에는 의문문 어순이 아니라 주어 + 동사 순서가 온다.",
+    "wrong_tip": "did you leave는 Why 뒤에 쓰는 의문문 어순이라 How come 뒤에는 올 수 없다.",
+    "vocab": [
+      {
+        "word": "leave",
+        "meaning": "떠나다, 퇴근하다"
+      },
+      {
+        "word": "appointment",
+        "meaning": "예약, 약속"
+      }
+    ],
+    "audio": null,
+    "pattern_id": 2,
+    "theme": "work",
+    "situation_ko": "어제 일찍 퇴근한 동료에게 이유를 묻는 상황",
+    "sample_reply": "I had a dentist appointment at four.",
+    "sample_reply_audio": null
+  },
+  {
+    "id": "reserve_cv_3",
+    "part": "conversation",
+    "question": "When did you ------- the hotel room?",
+    "options": [
+      "booked",
+      "booking",
+      "books",
+      "book"
+    ],
+    "answer_index": 3,
+    "completed_sentence": "When did you book the hotel room?",
+    "formula": "When did you + R",
+    "category": "When did you + R",
+    "translation": "호텔 방은 언제 예약했어요?",
+    "explanation": "did가 이미 과거를 나타내므로 뒤에는 동사원형이 온다.",
+    "wrong_tip": "booked를 쓰면 did와 함께 과거를 두 번 표시하게 되어 틀리다.",
+    "vocab": [
+      {
+        "word": "book",
+        "meaning": "예약하다"
+      },
+      {
+        "word": "ago",
+        "meaning": "~ 전에"
+      }
+    ],
+    "audio": null,
+    "pattern_id": 3,
+    "theme": "travel",
+    "situation_ko": "함께 여행 가는 친구에게 호텔을 언제 예약했는지 묻는 상황",
+    "sample_reply": "I booked it about two weeks ago.",
+    "sample_reply_audio": null
+  },
+  {
+    "id": "reserve_cv_4",
+    "part": "conversation",
+    "question": "Have you ever ------- to Jeju Island?",
+    "options": [
+      "been",
+      "be",
+      "being",
+      "was"
+    ],
+    "answer_index": 0,
+    "completed_sentence": "Have you ever been to Jeju Island?",
+    "formula": "Have you ever + p.p.",
+    "category": "Have you ever + p.p.",
+    "translation": "제주도에 가 본 적 있어요?",
+    "explanation": "Have you ever 뒤에는 과거분사(p.p.)가 와서 경험을 묻는다.",
+    "wrong_tip": "was는 과거형이라 have와 함께 현재완료를 만들 수 없다.",
+    "vocab": [
+      {
+        "word": "ever",
+        "meaning": "한 번이라도"
+      },
+      {
+        "word": "island",
+        "meaning": "섬"
+      }
+    ],
+    "audio": null,
+    "pattern_id": 4,
+    "theme": "travel",
+    "situation_ko": "휴가지를 고르면서 친구에게 제주도에 가 본 적이 있는지 묻는 상황",
+    "sample_reply": "Yes, I went there with my family last summer.",
+    "sample_reply_audio": null
+  },
+  {
+    "id": "reserve_cv_5",
+    "part": "conversation",
+    "question": "Do you know where ------- the extra printer paper?",
+    "options": [
+      "do they keep",
+      "they keep",
+      "they keeping",
+      "keep they"
+    ],
+    "answer_index": 1,
+    "completed_sentence": "Do you know where they keep the extra printer paper?",
+    "formula": "Do you know + Wh- + S + V",
+    "category": "Do you know + Wh- + S + V",
+    "translation": "여분의 프린터 용지를 어디에 두는지 아세요?",
+    "explanation": "Do you know 뒤의 의문사절은 주어 + 동사 순서로 쓴다.",
+    "wrong_tip": "do they keep은 직접 물을 때 쓰는 의문문 어순이라 Do you know 뒤에는 올 수 없다.",
+    "vocab": [
+      {
+        "word": "extra",
+        "meaning": "여분의"
+      },
+      {
+        "word": "cabinet",
+        "meaning": "수납장"
+      }
+    ],
+    "audio": null,
+    "pattern_id": 5,
+    "theme": "work",
+    "situation_ko": "복사 용지가 떨어져서 동료에게 여분이 있는 곳을 묻는 상황",
+    "sample_reply": "It's in the cabinet next to the copier.",
+    "sample_reply_audio": null
+  },
+  {
+    "id": "reserve_cv_6",
+    "part": "conversation",
+    "question": "Do you want to ------- a movie after dinner?",
+    "options": [
+      "watching",
+      "watched",
+      "watch",
+      "watches"
+    ],
+    "answer_index": 2,
+    "completed_sentence": "Do you want to watch a movie after dinner?",
+    "formula": "Do you want to + R",
+    "category": "Do you want to + R",
+    "translation": "저녁 먹고 영화 볼래요?",
+    "explanation": "Do you want to 뒤에는 동사원형이 온다.",
+    "wrong_tip": "watching은 want to 뒤에 올 수 없다.",
+    "vocab": [
+      {
+        "word": "watch",
+        "meaning": "보다"
+      },
+      {
+        "word": "funny",
+        "meaning": "재미있는"
+      }
+    ],
+    "audio": null,
+    "pattern_id": 6,
+    "theme": "family",
+    "situation_ko": "저녁을 먹으며 가족에게 영화를 보자고 제안하는 상황",
+    "sample_reply": "Sure. Let's find something funny.",
+    "sample_reply_audio": null
+  },
+  {
+    "id": "reserve_cv_7",
+    "part": "conversation",
+    "question": "Are you gonna ------- the team lunch tomorrow?",
+    "options": [
+      "join",
+      "joining",
+      "joined",
+      "to join"
+    ],
+    "answer_index": 0,
+    "completed_sentence": "Are you gonna join the team lunch tomorrow?",
+    "formula": "Are you gonna + R",
+    "category": "Are you gonna + R",
+    "translation": "내일 팀 점심에 함께할 거예요?",
+    "explanation": "gonna는 going to의 구어체이고 뒤에는 동사원형이 온다.",
+    "wrong_tip": "gonna에 이미 to가 들어 있으므로 to join을 쓰면 to가 두 번 나온다.",
+    "vocab": [
+      {
+        "word": "join",
+        "meaning": "함께하다"
+      },
+      {
+        "word": "client",
+        "meaning": "고객"
+      }
+    ],
+    "audio": null,
+    "pattern_id": 7,
+    "theme": "work",
+    "situation_ko": "동료에게 내일 팀 점심에 올 것인지 묻는 상황",
+    "sample_reply": "I'd love to, but I have a client meeting at noon.",
+    "sample_reply_audio": null
+  },
+  {
+    "id": "reserve_cv_8",
+    "part": "conversation",
+    "question": "How ------- your flight to Singapore last night?",
+    "options": [
+      "did",
+      "were",
+      "is",
+      "was"
+    ],
+    "answer_index": 3,
+    "completed_sentence": "How was your flight to Singapore last night?",
+    "formula": "How was(were) + 명사",
+    "category": "How was(were) + 명사",
+    "translation": "어젯밤 싱가포르행 비행은 어땠어요?",
+    "explanation": "flight는 단수이고 last night는 과거이므로 was를 쓴다.",
+    "wrong_tip": "were는 복수 주어와 쓰는 동사라 단수인 your flight와 맞지 않는다.",
+    "vocab": [
+      {
+        "word": "flight",
+        "meaning": "비행, 항공편"
+      },
+      {
+        "word": "smooth",
+        "meaning": "순조로운"
+      }
+    ],
+    "audio": null,
+    "pattern_id": 8,
+    "theme": "travel",
+    "situation_ko": "어젯밤 싱가포르에 도착한 친구에게 비행이 어땠는지 묻는 상황",
+    "sample_reply": "It was smooth, and I slept most of the way.",
+    "sample_reply_audio": null
+  },
+  {
+    "id": "reserve_cv_9",
+    "part": "conversation",
+    "question": "Did you ------- the front door this morning?",
+    "options": [
+      "locked",
+      "lock",
+      "locking",
+      "locks"
+    ],
+    "answer_index": 1,
+    "completed_sentence": "Did you lock the front door this morning?",
+    "formula": "Did you + R",
+    "category": "Did you + R",
+    "translation": "오늘 아침에 현관문 잠갔어요?",
+    "explanation": "Did you 뒤에는 동사원형이 온다.",
+    "wrong_tip": "locked를 쓰면 Did와 함께 과거를 두 번 표시하게 되어 틀리다.",
+    "vocab": [
+      {
+        "word": "lock",
+        "meaning": "잠그다"
+      },
+      {
+        "word": "front door",
+        "meaning": "현관문"
+      }
+    ],
+    "audio": null,
+    "pattern_id": 9,
+    "theme": "family",
+    "situation_ko": "외출 중에 배우자에게 현관문을 잠갔는지 확인하는 상황",
+    "sample_reply": "Yes, I checked it twice before we left.",
+    "sample_reply_audio": null
+  },
+  {
+    "id": "reserve_cv_10",
+    "part": "conversation",
+    "question": "Are you still ------- on the budget report?",
+    "options": [
+      "work",
+      "worked",
+      "working",
+      "works"
+    ],
+    "answer_index": 2,
+    "completed_sentence": "Are you still working on the budget report?",
+    "formula": "Are you still + V-ing·형용사",
+    "category": "Are you still + V-ing·형용사",
+    "translation": "아직 예산 보고서 작업 중이에요?",
+    "explanation": "Are you still 뒤에 동사의 -ing형이 오면 '아직 ~하는 중이에요?'라는 뜻이 된다.",
+    "wrong_tip": "work는 be동사 are 바로 뒤에 올 수 없는 동사원형이다.",
+    "vocab": [
+      {
+        "word": "budget",
+        "meaning": "예산"
+      },
+      {
+        "word": "almost",
+        "meaning": "거의"
+      }
+    ],
+    "audio": null,
+    "pattern_id": 10,
+    "theme": "work",
+    "situation_ko": "늦게까지 남아 있는 동료에게 아직 보고서 작업 중인지 묻는 상황",
+    "sample_reply": "Yes, but I'm almost done.",
+    "sample_reply_audio": null
+  },
+  {
+    "id": "reserve_cv_11",
+    "part": "conversation",
+    "question": "How long does it take to ------- to the airport by subway?",
+    "options": [
+      "get",
+      "getting",
+      "got",
+      "gets"
+    ],
+    "answer_index": 0,
+    "completed_sentence": "How long does it take to get to the airport by subway?",
+    "formula": "How long does it take to + R",
+    "category": "How long does it take to + R",
+    "translation": "지하철로 공항까지 가는 데 얼마나 걸려요?",
+    "explanation": "How long does it take to 뒤에는 동사원형이 온다.",
+    "wrong_tip": "getting은 to부정사 자리에 올 수 없다.",
+    "vocab": [
+      {
+        "word": "take",
+        "meaning": "(시간이) 걸리다"
+      },
+      {
+        "word": "get to",
+        "meaning": "~에 도착하다"
+      }
+    ],
+    "audio": null,
+    "pattern_id": 11,
+    "theme": "travel",
+    "situation_ko": "호텔 직원에게 공항까지 지하철로 걸리는 시간을 묻는 상황",
+    "sample_reply": "It takes about forty minutes from here.",
+    "sample_reply_audio": null
+  }
+]
