@@ -135,6 +135,31 @@ def test_slang_needs_standard_form():
     assert "표준형" in joined(v.check_conversation(q, "family", [7]))
 
 
+@pytest.mark.parametrize(
+    ("pattern_id", "question", "options", "focus"),
+    [
+        (1, "Do you want me to ------- the kids up?", ["pick", "drop", "wake", "hang"], "표현"),
+        (3, "When did you ------- the room?", ["book", "books", "booked", "booking"], "형태"),
+        (8, "How was the ------- this morning?", ["meeting", "meet", "met", "meets"], "형태"),
+        (2, "------- you left so early?", ["How come", "Why did", "What time", "How long"], "질문 틀"),
+        (2, "How come ------- so early?", ["you left", "did you leave", "you leaving", "left you"], "질문 틀"),
+        (5, "Do you know where ------- the paper?", ["they keep", "do they keep", "keep they", "they keeping"], "질문 틀"),
+        (8, "How ------- your flight?", ["was", "were", "did", "is"], "질문 틀"),
+        (11, "How ------- does it take to get there?", ["long", "far", "many", "often"], "질문 틀"),
+    ],
+)
+def test_focus(pattern_id, question, options, focus):
+    q = conversation(
+        pattern_id=pattern_id, question=question, options=options, answer_index=0,
+        completed_sentence=question.replace("-------", options[0]),
+    )
+    assert v.has_pattern(pattern_id, q.completed_sentence)
+    assert v.check_focus(q, focus) == []
+    assert v.check_focus(q, "표현" if focus == "질문 틀" else "질문 틀") != []
+    if focus == "형태":
+        assert "변화형" in joined(v.check_focus(q, "표현"))
+
+
 def solved(**changes) -> SolveResult:
     data = {"no": 1, "reason": "근거", "answer_index": 0, "only_one_correct": True}
     return SolveResult.model_validate(data | changes)

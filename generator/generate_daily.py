@@ -14,7 +14,7 @@ import re
 import sys
 import time
 from collections.abc import Callable, Sequence
-from dataclasses import dataclass, field
+from dataclasses import dataclass, field, replace
 from datetime import date, datetime, timedelta
 from pathlib import Path
 from typing import TypeVar
@@ -27,6 +27,7 @@ from . import prompts, tts, validate
 from .prompts import Avoid, Slot
 from .schemas import (
     DETAIL_CATEGORY,
+    FOCUSES,
     GRAMMAR_CATEGORIES,
     PATTERNS,
     PURPOSE_CATEGORY,
@@ -57,6 +58,9 @@ MAX_CALLS = 20  # 하루 Gemini 호출 상한. 무료 등급 한도(프로젝트
 MIN_CALL_INTERVAL = 6.0  # 초. 무료 등급의 분당 호출 제한을 피한다.
 API_TRIES = 3  # 일시적인 API 오류에 대한 시도 횟수
 API_TIMEOUT_MS = 240_000
+# 초. 이 시간이 지나면 새로 부르지 않고 예비 문제로 채운다. 마지막 호출(4분)과 음성·배포까지
+# 워크플로우 제한 시간(20분) 안에 끝나야 그날 문제가 통째로 빠지지 않는다.
+TIME_BUDGET = 600
 
 DOC_TYPES = {
     "part6": ["사내 공지", "고객 안내 이메일", "일정 변경 통보"],
@@ -108,12 +112,18 @@ def reading_slots(index: int) -> list[Slot]:
 
 
 def conversation_slots(index: int, required: Sequence[int]) -> list[Slot]:
-    """가족 2 + 여행·직장 3(날마다 번갈아 2:1). 필수 패턴 3개가 주제마다 하나씩 간다."""
+    """가족 2 + 여행·직장 3(날마다 번갈아 2:1). 필수 패턴 3개가 주제마다 하나씩 간다.
+
+    묻는 방식 3가지는 2:2:1로 나누고, 하나만 나오는 방식은 날마다 바뀐다.
+    """
     extra = "travel" if index % 2 == 0 else "work"
     free = tuple(p for p in PATTERNS if p not in required)
     themes = ["family", "travel", "work", "family", extra]
     patterns = [(p,) for p in required] + [free, free]
-    return [Slot(no, theme=t, patterns=p) for no, (t, p) in enumerate(zip(themes, patterns), 1)]
+    return [
+        Slot(no, theme=t, patterns=p, focus=FOCUSES[(index + no) % len(FOCUSES)])
+        for no, (t, p) in enumerate(zip(themes, patterns), 1)
+    ]
 
 
 # ---------------------------------------------------------------- state.json
@@ -160,7 +170,10 @@ def remember_day(state: dict, day: DailySet) -> None:
 
     reading = day.reading_set
     questions = [*day.part5, *(reading.questions if reading else []), *day.conversation]
-    state["recent_words"][day.date] = sorted({v.word.lower() for q in questions for v in q.vocab})
+    words = {v.word.lower() for q in questions for v in q.vocab}
+    # despite처럼 같은 전치사·접속사가 날마다 정답이 되지 않게 함께 기억한다.
+    words |= {q.options[q.answer_index].lower() for q in questions if q.category == "전치사/접속사"}
+    state["recent_words"][day.date] = sorted(words)
     if reading:
         state["recent_topics"][day.date] = reading.topic
     for item in [*questions, *([reading] if reading else [])]:
@@ -247,6 +260,7 @@ class GeminiClient:
         self.max_calls = max_calls
         self.calls: dict[str, int] = {}
         self._last_call = 0.0
+        self._deadline = time.monotonic() + TIME_BUDGET
 
     @property
     def total_calls(self) -> int:
@@ -290,6 +304,8 @@ class GeminiClient:
     def _before_call(self, kind: str) -> None:
         if self.total_calls >= self.max_calls:
             raise GeminiUnavailable(f"하루 호출 상한 {self.max_calls}회에 도달했다")
+        if time.monotonic() > self._deadline:
+            raise GeminiUnavailable(f"생성 제한 시간 {TIME_BUDGET // 60}분이 지났다")
         wait = self._last_call + MIN_CALL_INTERVAL - time.monotonic()
         if wait > 0:
             time.sleep(wait)
@@ -430,7 +446,7 @@ def generate_items(
 
 def narrow_patterns(slot: Slot, done: dict[int, QuestionDraft]) -> Slot:
     used = {q.pattern_id for q in done.values() if isinstance(q, ConversationDraft)}
-    return Slot(slot.no, theme=slot.theme, patterns=tuple(p for p in slot.patterns if p not in used))
+    return replace(slot, patterns=tuple(p for p in slot.patterns if p not in used))
 
 
 # ---------------------------------------------------------------- 독해 세트
@@ -610,7 +626,8 @@ def build_day(client, day: date, state: dict) -> tuple[DailySet, dict[str, PartR
         client, slots_c,
         lambda s, fb: prompts.conversation_prompt(s, avoid, fb),
         ConversationBatch,
-        lambda q, s: validate.check_conversation(q, s.theme, s.patterns),
+        lambda q, s: validate.check_conversation(q, s.theme, s.patterns)
+        or validate.check_focus(q, s.focus),
         report, f"{date_str}-cv", narrow_patterns,
     )
     pool_c = load_reserve("conversation", ConversationQuestion)

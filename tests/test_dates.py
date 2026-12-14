@@ -5,7 +5,7 @@ from datetime import date, datetime, timedelta, timezone
 import pytest
 
 from generator import generate_daily as g
-from generator.schemas import GRAMMAR_CATEGORIES, PATTERNS
+from generator.schemas import FOCUSES, GRAMMAR_CATEGORIES, PATTERNS
 
 
 def test_day_index_starts_at_zero_and_counts_days():
@@ -60,6 +60,12 @@ def test_conversation_theme_counts(index):
     themes = [s.theme for s in g.conversation_slots(index, [1, 2, 3])]
     assert themes.count("family") == 2
     assert sorted([themes.count("travel"), themes.count("work")]) == [1, 2]
+
+
+@pytest.mark.parametrize("index", range(6))
+def test_conversation_focus_is_balanced(index):
+    focuses = [s.focus for s in g.conversation_slots(index, [1, 2, 3])]
+    assert sorted(focuses.count(f) for f in FOCUSES) == [1, 2, 2]
 
 
 def test_required_patterns_prefers_low_count_then_oldest():

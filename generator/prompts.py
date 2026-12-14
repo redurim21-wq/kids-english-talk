@@ -7,6 +7,9 @@ from dataclasses import dataclass, field
 from .schemas import (
     BLANK,
     DETAIL_CATEGORY,
+    FOCUS_FORM,
+    FOCUS_FRAME,
+    FOCUS_WORD,
     PATTERNS,
     PURPOSE_CATEGORY,
     SENTENCE_CATEGORY,
@@ -26,6 +29,7 @@ class Slot:
     category: str = ""
     theme: str = ""
     patterns: tuple[int, ...] = ()
+    focus: str = ""
 
 
 @dataclass
@@ -121,6 +125,16 @@ _CATEGORY_GUIDE = """[문법 범주]
 - 관계사: 선행사와 격에 맞는 관계대명사·관계부사
 """
 
+_FOCUS_GUIDE = f"""[묻는 방식] 문항마다 위에 적힌 방식을 지킨다.
+- '{FOCUS_WORD}': 상황에 맞는 동사·구동사·명사를 고른다. 보기 4개는 뜻이 서로 다른 단어이고 문법 형태는 모두 같다.
+  같은 단어의 변화형(cook/cooked)을 보기에 섞지 않는다. 예: Do you want me to ------- the kids up? → pick / drop / wake / hang
+- '{FOCUS_FORM}': 패턴 뒤에 오는 말의 형태를 고른다. 보기 4개는 한 단어의 변화형이다. 실제로 있는 형태만 쓴다.
+- '{FOCUS_FRAME}': 패턴을 이루는 말 자체를 빈칸으로 만든다. 빈칸 앞뒤만 남기면 패턴이 보이지 않아야 한다.
+  예: ------- you left so early? → How come / Why did / What time / How long
+  "How come"과 "Do you know + Wh-"는 그 뒤의 '주어 + 동사' 어순을 통째로 물어도 된다.
+  오답은 뒤에 오는 말과 문법이 맞지 않거나 상황과 분명히 어긋나야 한다.
+"""
+
 
 def _json(data: object) -> str:
     return json.dumps(data, ensure_ascii=False, indent=1)
@@ -176,7 +190,7 @@ def conversation_prompt(
     slots: Sequence[Slot], avoid: Avoid, feedback: Mapping[int, Sequence[str]]
 ) -> str:
     wanted = "\n".join(
-        f"- no {s.no}: theme '{s.theme}'({THEME_KO[s.theme]}), pattern_id "
+        f"- no {s.no}: theme '{s.theme}'({THEME_KO[s.theme]}), 묻는 방식 '{s.focus}', pattern_id "
         + (
             f"{s.patterns[0]} ({PATTERNS[s.patterns[0]]})"
             if len(s.patterns) == 1
@@ -189,13 +203,14 @@ def conversation_prompt(
 {wanted}
 
 - 문항마다 pattern_id를 다르게 하고, completed_sentence는 그 패턴의 의문문을 그대로 써야 한다.
-- 빈칸은 패턴의 핵심(패턴 안의 단어나 바로 뒤의 동사·명사 형태)을 묻게 낸다.
+- 저녁 식사, 영화, 보고서처럼 뻔한 소재만 쓰지 말고 문항마다 장면과 동사를 다르게 한다.
 - situation_ko: 누가 누구에게 어떤 상황에서 하는 말인지 한국어 한 문장. 이 상황만 보고도 정답이 하나로 정해져야 한다.
 - sample_reply: 질문에 대한 자연스러운 영어 대답 1~2문장.
 - 문장은 6~14단어의 짧은 구어체로 쓴다. gonna, wanna, gotta를 쓰면 explanation에 표준형(going to, want to, have to)을 함께 적는다.
 - "How come" 뒤는 의문문 어순이 아니라 S + V다. "Do you know + Wh-" 뒤도 S + V다.
 - category에는 패턴 이름을 쓴다.
 
+{_FOCUS_GUIDE}
 [좋은 예시]
 {_json(_CONVERSATION_EXAMPLE)}
 

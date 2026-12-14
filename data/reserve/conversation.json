@@ -2,35 +2,35 @@
   {
     "id": "reserve_cv_1",
     "part": "conversation",
-    "question": "Do you want me to ------- dinner tonight?",
+    "question": "Do you want me to ------- the table before dinner?",
     "options": [
-      "cooking",
+      "pour",
+      "set",
       "cook",
-      "cooked",
-      "cooks"
+      "fold"
     ],
     "answer_index": 1,
-    "completed_sentence": "Do you want me to cook dinner tonight?",
+    "completed_sentence": "Do you want me to set the table before dinner?",
     "formula": "Do you want me to + R",
     "category": "Do you want me to + R",
-    "translation": "오늘 저녁은 내가 만들까요?",
-    "explanation": "Do you want me to 뒤에는 동사원형이 온다.",
-    "wrong_tip": "cooking은 to부정사 자리에 올 수 없다.",
+    "translation": "저녁 먹기 전에 내가 상을 차릴까요?",
+    "explanation": "식탁에 그릇과 수저를 놓는다는 뜻은 set the table로 표현한다.",
+    "wrong_tip": "cook은 음식을 요리한다는 뜻이라 the table과 함께 쓸 수 없다.",
     "vocab": [
       {
-        "word": "cook",
-        "meaning": "요리하다"
+        "word": "set the table",
+        "meaning": "상을 차리다"
       },
       {
-        "word": "tired",
-        "meaning": "피곤한"
+        "word": "almost",
+        "meaning": "거의"
       }
     ],
     "audio": null,
     "pattern_id": 1,
     "theme": "family",
-    "situation_ko": "피곤해 보이는 배우자에게 저녁을 대신 만들겠다고 제안하는 상황",
-    "sample_reply": "Yes, please. I'm too tired to stand in the kitchen.",
+    "situation_ko": "저녁을 요리하는 배우자에게 그릇과 수저를 대신 놓겠다고 제안하는 상황",
+    "sample_reply": "Yes, please. The food is almost ready.",
     "sample_reply_audio": null
   },
   {
@@ -72,9 +72,9 @@
     "part": "conversation",
     "question": "When did you ------- the hotel room?",
     "options": [
-      "booked",
-      "booking",
-      "books",
+      "catch",
+      "borrow",
+      "pack",
       "book"
     ],
     "answer_index": 3,
@@ -82,8 +82,8 @@
     "formula": "When did you + R",
     "category": "When did you + R",
     "translation": "호텔 방은 언제 예약했어요?",
-    "explanation": "did가 이미 과거를 나타내므로 뒤에는 동사원형이 온다.",
-    "wrong_tip": "booked를 쓰면 did와 함께 과거를 두 번 표시하게 되어 틀리다.",
+    "explanation": "호텔 방을 예약한다는 뜻의 동사는 book이다.",
+    "wrong_tip": "borrow는 물건을 빌렸다가 돌려준다는 뜻이라 호텔 방에는 쓰지 않는다.",
     "vocab": [
       {
         "word": "book",
@@ -174,18 +174,18 @@
     "part": "conversation",
     "question": "Do you want to ------- a movie after dinner?",
     "options": [
-      "watching",
-      "watched",
+      "listen",
+      "read",
       "watch",
-      "watches"
+      "cook"
     ],
     "answer_index": 2,
     "completed_sentence": "Do you want to watch a movie after dinner?",
     "formula": "Do you want to + R",
     "category": "Do you want to + R",
     "translation": "저녁 먹고 영화 볼래요?",
-    "explanation": "Do you want to 뒤에는 동사원형이 온다.",
-    "wrong_tip": "watching은 want to 뒤에 올 수 없다.",
+    "explanation": "영화를 본다는 뜻은 watch a movie로 표현한다.",
+    "wrong_tip": "listen은 소리를 듣는다는 뜻이고 뒤에 to가 필요하다.",
     "vocab": [
       {
         "word": "watch",
@@ -345,17 +345,17 @@
     "question": "How long does it take to ------- to the airport by subway?",
     "options": [
       "get",
-      "getting",
-      "got",
-      "gets"
+      "arrive",
+      "reach",
+      "visit"
     ],
     "answer_index": 0,
     "completed_sentence": "How long does it take to get to the airport by subway?",
     "formula": "How long does it take to + R",
     "category": "How long does it take to + R",
     "translation": "지하철로 공항까지 가는 데 얼마나 걸려요?",
-    "explanation": "How long does it take to 뒤에는 동사원형이 온다.",
-    "wrong_tip": "getting은 to부정사 자리에 올 수 없다.",
+    "explanation": "뒤의 to와 함께 '~에 도착하다'라는 뜻이 되는 동사는 get이다.",
+    "wrong_tip": "reach는 to 없이 바로 장소가 오는 동사다.",
     "vocab": [
       {
         "word": "take",

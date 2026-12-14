@@ -78,6 +78,12 @@ class FakeClient:
         return SolveBatch.model_validate({"results": results})
 
 
+@pytest.fixture(autouse=True)
+def any_focus(monkeypatch):
+    """예비 문제를 생성 결과로 쓰므로 묻는 방식은 따지지 않는다(test_validate.py에서 검사)."""
+    monkeypatch.setattr(g.validate, "check_focus", lambda q, focus: [])
+
+
 EVEN, ODD = g.START_DATE, g.START_DATE + timedelta(days=1)
 
 
@@ -136,6 +142,17 @@ def test_quota_exhausted_stops_calling_and_uses_reserve():
     result, _ = g.build_day(client, ODD, g.empty_state())
     assert client.total_calls == 3
     assert len(result.part5) == 4 and len(result.conversation) == 5
+
+
+def test_client_stops_after_call_limit_or_time_budget(monkeypatch):
+    monkeypatch.setattr(g, "MIN_CALL_INTERVAL", 0)
+    client = g.GeminiClient("key", "model", max_calls=1)
+    client._before_call("생성")
+    with pytest.raises(g.GeminiUnavailable, match="상한"):
+        client._before_call("생성")
+    monkeypatch.setattr(g, "TIME_BUDGET", -1)
+    with pytest.raises(g.GeminiUnavailable, match="시간"):
+        g.GeminiClient("key", "model")._before_call("생성")
 
 
 def test_options_are_shuffled_but_answer_follows():

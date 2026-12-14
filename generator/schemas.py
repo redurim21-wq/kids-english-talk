@@ -33,6 +33,10 @@ PATTERNS = {
     11: "How long does it take to + R",
 }
 
+# 회화 문항이 묻는 방식. 동사 형태 고르기로만 쏠리지 않게 문항마다 하나씩 배정한다.
+FOCUS_WORD, FOCUS_FORM, FOCUS_FRAME = "표현", "형태", "질문 틀"
+FOCUSES = [FOCUS_WORD, FOCUS_FORM, FOCUS_FRAME]
+
 Theme = Literal["family", "travel", "work"]
 Part = Literal["part5", "part6", "part7", "conversation"]
 

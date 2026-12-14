@@ -11,6 +11,8 @@ from collections.abc import Sequence
 from .schemas import (
     BLANK,
     DETAIL_CATEGORY,
+    FOCUS_FRAME,
+    FOCUS_WORD,
     GRAMMAR_CATEGORIES,
     PATTERNS,
     PURPOSE_CATEGORY,
@@ -162,6 +164,38 @@ def check_conversation(
         if re.search(rf"\b{slang}\b", english) and not re.search(standard, notes):
             errors.append(f"구어체 {slang}의 표준형을 explanation에 함께 적어야 한다")
     return errors
+
+
+def _blanks_frame(q: ConversationDraft) -> bool:
+    """빈칸이 패턴을 이루는 말 자체를 가렸는가."""
+    if not has_pattern(q.pattern_id, q.question.replace(BLANK, "x")):
+        return True
+    # 어순을 묻는 두 패턴은 바로 뒤의 '주어 + 동사'도 패턴의 일부다.
+    before = normalize(q.question.split(BLANK)[0])
+    ending = {2: r"how come$", 5: r"do you know \w+$"}.get(q.pattern_id)
+    return bool(ending and re.search(ending, before))
+
+
+def _same_word(a: str, b: str) -> bool:
+    """cook/cooked처럼 한 단어의 변화형으로 보이는가. 불규칙 변화는 잡지 못한다."""
+    a, b = sorted((normalize(a), normalize(b)), key=len)
+    stem = a[:-1] if len(a) > 3 and a[-1] in "ey" else a
+    return b.startswith(stem) and len(b) - len(stem) <= 4
+
+
+def check_focus(q: ConversationDraft, focus: str) -> list[str]:
+    """배정한 '묻는 방식'대로 냈는지 본다."""
+    if _blanks_frame(q) != (focus == FOCUS_FRAME):
+        return [
+            f"묻는 방식이 '{FOCUS_FRAME}'이니 패턴을 이루는 말 자체를 빈칸으로 만들어야 한다"
+            if focus == FOCUS_FRAME
+            else f"묻는 방식이 '{focus}'이니 패턴은 그대로 보여 주고 그 뒤의 말을 빈칸으로 만들어야 한다"
+        ]
+    if focus == FOCUS_WORD and any(
+        _same_word(a, b) for i, a in enumerate(q.options) for b in q.options[i + 1:]
+    ):
+        return ["묻는 방식이 '표현'이니 같은 단어의 변화형 말고 뜻이 다른 단어 4개를 보기로 써야 한다"]
+    return []
 
 
 # ---------------------------------------------------------------- 독해 세트 검사
