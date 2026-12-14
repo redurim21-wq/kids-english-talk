@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "days": [
+    {
+      "date": "2026-12-14",
+      "day_index": 0,
+      "part5": 4,
+      "reading_part": "part6",
+      "reading": 4,
+      "conversation": 5
+    }
+  ]
+}
