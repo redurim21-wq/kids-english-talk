@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>매일 영어</title>
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
+  <link rel="icon" type="image/png" sizes="32x32" href="./icons/favicon-32.png" />
+  <meta name="theme-color" content="#4f46e5" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="매일 영어" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap" />
+  <style>
+    body { font-family: 'Noto Sans KR', sans-serif; -webkit-tap-highlight-color: transparent; padding-bottom: calc(6rem + env(safe-area-inset-bottom)); }
+    html { scroll-padding-top: 80px; color-scheme: light; }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { scrollbar-width: none; }
+    /* MP3가 없고 영어 목소리도 없는 기기에서는 눌러도 소리가 나지 않으므로 숨긴다 */
+    .no-voice .needs-voice { display: none; }
+    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800">
+  <header class="sticky top-0 z-20 bg-white/95 backdrop-blur border-b border-slate-200 px-4 py-3">
+    <div class="max-w-[720px] mx-auto flex items-center justify-between gap-2">
+      <div>
+        <h1 class="font-bold text-base text-slate-900 leading-tight">매일 영어</h1>
+        <p id="hdrDate" class="text-xs text-indigo-600 font-medium">토익 독해 · 생활 회화 · 아이영어톡</p>
+      </div>
+      <button id="shareBtn" type="button" class="text-xs bg-indigo-50 text-indigo-700 font-semibold px-3 py-2 rounded-lg">앱 공유</button>
+    </div>
+  </header>
+
+  <main class="max-w-[720px] mx-auto px-4 pt-4">
+    <!-- 오늘 -->
+    <section id="v-quiz" class="view space-y-4">
+      <div id="dayNotice" class="hidden bg-amber-50 border border-amber-200 text-amber-900 text-xs rounded-xl p-3 leading-relaxed"></div>
+      <div id="quizBody" class="hidden space-y-4">
+        <div class="bg-white rounded-2xl border border-slate-200 p-4">
+          <div class="flex items-baseline justify-between">
+            <h2 id="dayTitle" class="font-bold text-slate-900">오늘의 문제</h2>
+            <span id="progText" class="text-sm font-semibold text-indigo-700"></span>
+          </div>
+          <div class="mt-2 h-2 bg-slate-100 rounded-full overflow-hidden"><div id="progBar" class="h-full bg-indigo-600 rounded-full transition-all" style="width:0"></div></div>
+          <p id="progPlan" class="mt-2 text-xs text-slate-500"></p>
+        </div>
+        <h3 class="text-sm font-bold text-slate-700">Part 5 · 문법·어휘</h3>
+        <div id="p5List" class="space-y-3"></div>
+        <a id="readLink" href="#reading" class="hidden block bg-indigo-600 text-white rounded-2xl p-4">
+          <span id="readPart" class="text-xs font-semibold opacity-80"></span>
+          <span id="readTitle" class="block font-bold mt-0.5"></span>
+          <span id="readStatus" class="block text-xs mt-1 opacity-90"></span>
+        </a>
+        <h3 class="text-sm font-bold text-slate-700">생활 회화 · 의문문 패턴</h3>
+        <div id="convList" class="space-y-3"></div>
+      </div>
+    </section>
+
+    <!-- 독해 -->
+    <section id="v-reading" class="view hidden">
+      <p id="rsEmpty" class="hidden text-sm text-slate-500 bg-white border border-dashed border-slate-300 rounded-2xl p-6 text-center">이 날짜에는 독해 지문이 없어요.</p>
+      <div id="rsWrap" class="hidden space-y-4 md:space-y-0 md:grid md:grid-cols-2 md:gap-4 md:items-start">
+        <article class="bg-white rounded-2xl border border-slate-200 p-4 space-y-3 md:sticky md:top-20 md:max-h-[calc(100vh-11rem)] md:overflow-y-auto">
+          <span id="rsPart" class="inline-block text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-indigo-50 text-indigo-700"></span>
+          <h2 id="rsTitle" class="font-bold text-lg text-slate-900 leading-snug"></h2>
+          <div class="flex gap-1.5">
+            <span id="passageListen"></span>
+            <button id="transToggle" type="button" class="text-xs bg-slate-100 text-slate-700 px-3 py-1.5 rounded-lg font-medium">해석 보기</button>
+          </div>
+          <div id="rsBody" class="space-y-3 text-[15px] leading-relaxed"></div>
+        </article>
+        <div id="rsQs" class="space-y-3"></div>
+      </div>
+    </section>
+
+    <!-- 복습 -->
+    <section id="v-review" class="view hidden space-y-4">
+      <div class="bg-white rounded-2xl border border-slate-200 p-4 space-y-2">
+        <h2 class="font-bold text-slate-900">날짜별 기록</h2>
+        <div id="dayList" class="space-y-2 max-h-72 overflow-y-auto"></div>
+      </div>
+      <div class="bg-white rounded-2xl border border-slate-200 p-4 space-y-2">
+        <h2 class="font-bold text-slate-900">회화 패턴 모아보기 <span class="text-xs font-medium text-slate-500">최근 30일</span></h2>
+        <div id="patList" class="flex flex-wrap gap-2"></div>
+        <div id="patCards" class="space-y-3"></div>
+      </div>
+      <div class="flex items-center justify-between">
+        <h2 class="font-bold text-slate-900">틀린 문제 <span id="wrongCount" class="text-sm text-rose-600"></span></h2>
+        <button id="retryWrong" type="button" class="hidden text-xs bg-indigo-600 text-white font-semibold px-3 py-2 rounded-lg">틀린 문제 다시 풀기</button>
+      </div>
+      <div id="wrongList" class="space-y-3"></div>
+    </section>
+
+    <!-- 아이영어톡 -->
+    <section id="v-talk" class="view hidden space-y-4">
+      <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-4 space-y-3">
+        <div class="flex items-center justify-between">
+          <label for="situationInput" class="text-xs font-bold text-slate-500">아이에게 어떤 말을 하고 싶나요?</label>
+          <button id="micBtn" type="button" class="text-xs flex items-center gap-1 text-indigo-600 font-semibold bg-indigo-50 px-2.5 py-1 rounded-lg"><span>🎙️</span> <span id="micLabel">말로 입력</span></button>
+        </div>
+        <textarea id="situationInput" rows="2" maxlength="200" placeholder="예: 유튜브 20분만 보고 영어 숙제 먼저 하자"
+          class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-base focus:outline-none focus:ring-2 focus:ring-indigo-500 resize-none"></textarea>
+        <div class="space-y-2">
+          <p class="text-xs font-bold text-slate-500">자주 쓰는 상황에서 골라 보세요</p>
+          <div id="sceneTabs" class="flex gap-1.5 overflow-x-auto no-scrollbar pb-1"></div>
+          <div id="sceneList" class="space-y-1.5"></div>
+        </div>
+        <div class="flex items-center gap-2">
+          <span class="text-xs font-bold text-slate-500 shrink-0">대화 수준</span>
+          <div id="levelSeg" class="flex-1 grid grid-cols-2 bg-slate-100 rounded-xl p-1 gap-1"></div>
+        </div>
+        <p id="levelHint" class="text-[11px] text-slate-500 -mt-1"></p>
+        <button id="generateBtn" type="button" class="w-full bg-indigo-600 text-white font-bold py-3 rounded-xl shadow-sm active:scale-[0.99] transition disabled:opacity-60">✨ 영어 표현 & 아이 답변 추천받기</button>
+        <p class="text-[11px] text-slate-500">아이 이름 등 개인 정보는 넣지 마세요<span id="talkLeft"></span></p>
+      </div>
+
+      <div id="loadingBox" class="hidden py-8 text-center space-y-2">
+        <div class="inline-block w-7 h-7 border-4 border-indigo-200 border-t-indigo-600 rounded-full animate-spin"></div>
+        <p class="text-xs text-slate-500 font-medium">아이 눈높이에 맞는 쉬운 영어를 고르고 있어요… <span id="loadingTimer">0.0초</span></p>
+        <button id="stopBtn" type="button" class="text-[11px] text-slate-500 underline">중지하기</button>
+      </div>
+      <div id="errorBox" role="alert" class="hidden bg-rose-50 border border-rose-200 text-rose-700 text-xs rounded-xl p-3.5 leading-relaxed whitespace-pre-line"></div>
+
+      <div id="resultArea" class="hidden space-y-5">
+        <p id="statusLine" class="text-[11px] text-slate-500"></p>
+        <div class="bg-indigo-50/70 border border-indigo-100 rounded-xl px-3.5 py-2.5 text-xs text-indigo-900 font-medium">📌 <span id="situationSummary"></span></div>
+        <section class="space-y-2.5">
+          <h2 class="text-sm font-bold text-slate-800">🗣️ 이렇게 말해 보세요 (3가지 톤)</h2>
+          <div id="parentCards" class="space-y-2.5"></div>
+        </section>
+        <section class="bg-white rounded-2xl border border-slate-200 p-4 space-y-2.5">
+          <div class="flex items-center justify-between">
+            <h2 class="text-sm font-bold text-slate-800">📚 핵심 어휘</h2>
+            <span class="text-[11px] text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded-full font-semibold">NGSL 721 포함 표시</span>
+          </div>
+          <div id="wordChips" class="flex flex-wrap gap-2"></div>
+        </section>
+        <section class="space-y-2.5">
+          <h2 class="text-sm font-bold text-slate-800">🧒 아이는 이렇게 대답할 수 있어요</h2>
+          <div id="childCards" class="space-y-3"></div>
+        </section>
+        <button id="talkReset" type="button" class="w-full bg-white border border-slate-300 text-slate-700 font-semibold py-3 rounded-xl active:bg-slate-50">↺ 지우고 새 상황 입력하기</button>
+      </div>
+    </section>
+
+    <!-- 설정 -->
+    <section id="v-settings" class="view hidden space-y-4">
+      <div class="bg-white rounded-2xl border border-slate-200 p-4 space-y-4">
+        <div>
+          <p class="text-sm font-bold text-slate-900 mb-2">재생 속도</p>
+          <div id="rateSeg" class="grid grid-cols-3 gap-2"></div>
+        </div>
+        <label class="flex items-center justify-between gap-3">
+          <span><span class="block text-sm font-bold text-slate-900">답을 고르면 자동 읽기</span><span class="text-xs text-slate-500">완성 문장을 바로 들려줘요</span></span>
+          <input id="autoRead" type="checkbox" class="w-6 h-6 accent-indigo-600" />
+        </label>
+        <div>
+          <p class="text-sm font-bold text-slate-900 mb-2">글자 크기</p>
+          <div id="sizeSeg" class="grid grid-cols-2 gap-2"></div>
+        </div>
+      </div>
+      <div class="bg-white rounded-2xl border border-slate-200 p-4 space-y-3">
+        <p class="text-xs text-slate-500">풀이 기록은 이 기기에만 저장돼요. 아이폰은 홈 화면에 추가해서 쓰면 기록이 유지돼요.</p>
+        <button id="clearAnswers" type="button" class="block text-xs text-rose-600 font-semibold">이 기기의 풀이 기록 지우기</button>
+        <button id="clearTalk" type="button" class="block text-xs text-slate-600 font-semibold">저장된 아이영어톡 추천 결과 지우기</button>
+      </div>
+    </section>
+  </main>
+
+  <nav class="fixed bottom-0 inset-x-0 z-30 bg-white border-t border-slate-200" style="padding-bottom: env(safe-area-inset-bottom)">
+    <div id="tabbar" class="max-w-[720px] mx-auto grid grid-cols-5 text-[11px] font-semibold"></div>
+  </nav>
+
+  <dialog id="dialog" class="rounded-2xl max-w-sm w-[calc(100%-2rem)] p-5 backdrop:bg-slate-900/50">
+    <p id="dialogText" class="text-sm text-slate-700 leading-relaxed mb-3"></p>
+    <form method="dialog" class="flex gap-2">
+      <button value="ok" class="flex-1 bg-rose-600 text-white font-bold py-2.5 rounded-xl text-sm">지우기</button>
+      <button value="" autofocus class="flex-1 bg-slate-100 text-slate-700 font-semibold py-2.5 rounded-xl text-sm">취소</button>
+    </form>
+  </dialog>
+  <div id="toast" role="status" class="hidden fixed bottom-24 left-1/2 -translate-x-1/2 z-50 bg-slate-900 text-white text-xs font-medium px-4 py-2.5 rounded-xl shadow-lg max-w-[90vw] text-center"></div>
+  <audio id="player" preload="auto"></audio>
+
+  <script src="./config.js"></script>
+  <script src="./app.js"></script>
+  <script src="./quiz.js"></script>
+  <script src="./talk.js"></script>
+</body>
+</html>

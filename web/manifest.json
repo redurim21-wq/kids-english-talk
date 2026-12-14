@@ -1,0 +1,15 @@
+{
+  "name": "매일 영어 · 토익 독해와 생활 회화",
+  "short_name": "매일 영어",
+  "description": "매일 새로 올라오는 토익 독해와 생활 회화 퀴즈, 그리고 아이영어톡",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#4f46e5",
+  "orientation": "portrait",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
