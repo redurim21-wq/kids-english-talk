@@ -1,7 +1,7 @@
 """음성 배정과 실패 처리. 네트워크 대신 가짜 합성 함수를 쓴다."""
 
 import json
-from datetime import date
+from datetime import date, timedelta
 
 import pytest
 
@@ -101,6 +101,23 @@ def test_sentences_are_mostly_american(index):
     pairs = [tts.sentence_voice(index, p, 5) for p in range(5)]
     assert sum(v.startswith("en-US") for v, _ in pairs) == 4
     assert all(v != reply and v[:5] == reply[:5] for v, reply in pairs)
+
+
+def test_heal_audio_only_touches_days_with_missing_files(tmp_path, monkeypatch):
+    day = make_day()
+    g.save_day(tmp_path, day, g.empty_state())
+    healed = []
+    monkeypatch.setattr(g, "add_audio", lambda d, out: healed.append(d.date))
+    when = date.fromisoformat(day.date)
+    g.heal_audio(tmp_path, tmp_path, when)
+    assert healed == [day.date]
+    folder = tmp_path / "audio" / day.date
+    folder.mkdir(parents=True)
+    for clip in g.tts.plan_clips(day):
+        (folder / f"{clip.name}.mp3").touch()
+    g.heal_audio(tmp_path, tmp_path, when)
+    g.heal_audio(tmp_path, tmp_path / "gone", when + timedelta(days=30))
+    assert healed == [day.date]
 
 
 def test_force_keeps_better_existing_day(tmp_path, monkeypatch):

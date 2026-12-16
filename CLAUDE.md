@@ -32,8 +32,9 @@ tests/       pytest
 - **기존 파일**: 루트의 기존 `index.html`은 전환 때 `legacy/`로 옮긴다. 아이콘 PNG(`apple-touch-icon.png`, `favicon-32.png`, `icon-192.png`, `icon-512.png`)는 새 앱에서 재사용한다.
 
 - **날짜**: 항상 `zoneinfo("Asia/Seoul")` 기준. `day_index = (오늘 - START_DATE).days`. 짝수면 Part 6, 홀수면 Part 7. `START_DATE`는 설정값.
-- **예약 실행**: cron `17 20 * * *` (UTC, = KST 05:17) + `workflow_dispatch`(date, force 입력).
-- **Gemini**: `google-genai` SDK. 응답은 Pydantic 모델을 `response_schema`로 지정해 JSON 강제. 모델명은 환경변수 `GEMINI_MODEL`(코드에 하드코딩 금지).
+- **예약 실행**: 하루 네 번(KST 05:17, 11:23, 14:37, 17:41) + `workflow_dispatch`(date, force 입력) + main의 `web/`·`generator/` 변경 푸시. GitHub 예약은 몇 시간씩 늦으므로 **다음 날 문제를 미리** 만든다(오늘 것이 없으면 오늘 먼저). 내일 것에 예비 문제가 있으면 그 파트만 다시 만든다.
+- **보여 줄 날짜**: 앱이 `index.json`에서 한국 날짜 기준 오늘까지의 최신 문제를 고른다. 앞날 문제는 화면에 내보내지 않는다.
+- **Gemini**: `google-genai` SDK. 응답은 Pydantic 모델을 `response_schema`로 지정해 JSON 강제. 모델명은 환경변수 `GEMINI_MODEL`, 붐비거나 한도를 다 쓰면 `GEMINI_FALLBACK_MODEL`(쉼표로 여러 개)을 번갈아 쓴다(코드에 하드코딩 금지).
 - **비밀값**: `GEMINI_API_KEY`는 로컬 `.env`(반드시 `.gitignore`) 또는 Actions Secrets에서만 읽는다. 키를 출력·로그·커밋하지 않는다.
 - **실패 처리**: 파트별로 독립 생성. 문항은 최대 3회 재시도 후 `data/reserve/`에서 채운다. TTS 실패는 해당 `audio`를 `null`로 두고 계속 진행한다(전체 중단 금지).
 - **중복 실행**: 해당 날짜 파일이 있으면 건너뛴다. `--force`일 때만 덮어쓴다.

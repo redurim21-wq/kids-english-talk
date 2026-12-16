@@ -184,12 +184,86 @@ def test_save_and_force_do_not_double_count(tmp_path):
 
 def test_today_json_only_written_for_today(tmp_path, monkeypatch):
     result, _ = g.build_day(FakeClient(), ODD, g.empty_state())
-    monkeypatch.setattr(g, "today_kst", lambda: EVEN)
-    g.refresh_today(tmp_path, result)
+    monkeypatch.setattr(g, "today_kst", lambda: ODD - timedelta(days=1))
+    g.save_day(tmp_path, result, g.empty_state())
     assert not (tmp_path / "today.json").exists()
-    monkeypatch.setattr(g, "today_kst", lambda: ODD)
-    g.refresh_today(tmp_path, result)
-    assert (tmp_path / "today.json").exists()
+    # 만드는 중에 자정이 지나도(오늘 = 대상 다음 날) 가장 최근 문제로 바뀐다.
+    monkeypatch.setattr(g, "today_kst", lambda: ODD + timedelta(days=1))
+    g.refresh_today(tmp_path)
+    assert g.read_json(tmp_path / "today.json")["date"] == ODD.isoformat()
+
+
+def test_next_target_is_today_then_tomorrow(tmp_path):
+    tomorrow = EVEN + timedelta(days=1)
+    assert g.next_target(tmp_path, EVEN) == EVEN
+    today_set, _ = g.build_day(FakeClient(fail=g.GeminiUnavailable("x")), EVEN, g.empty_state())
+    g.save_day(tmp_path, today_set, g.empty_state())
+    assert g.next_target(tmp_path, EVEN) == tomorrow  # 오늘 것은 예비 문제라도 바꾸지 않는다
+    spare, _ = g.build_day(FakeClient(fail=g.GeminiUnavailable("x")), tomorrow, g.empty_state())
+    g.save_day(tmp_path, spare, g.empty_state())
+    assert g.next_target(tmp_path, EVEN) == tomorrow
+    full, _ = g.build_day(FakeClient(), tomorrow, g.empty_state())
+    g.save_day(tmp_path, full, g.empty_state())
+    assert g.next_target(tmp_path, EVEN) is None
+
+
+def test_only_unfinished_parts_are_rebuilt():
+    half, _ = g.build_day(FakeClient(), ODD, g.empty_state())
+    half.conversation[0].reserve_id = "r"
+    half.part5[0].translation = half.reading_set.topic = "남겨야 할 것"
+    client = FakeClient()
+    result, _ = g.build_day(client, ODD, g.empty_state(), half)
+    assert result.part5 == half.part5 and result.reading_set == half.reading_set
+    assert g.is_complete(result) and client.total_calls == 2
+
+
+def api_error(code, message="busy"):
+    from google.genai import errors
+    return errors.APIError(code, {"error": {"code": code, "status": "S", "message": message}})
+
+
+def client_with(monkeypatch, failures, fallback="spare, third"):
+    """failures: 모델 이름 → 앞에서부터 낼 오류 목록"""
+    from types import SimpleNamespace
+    monkeypatch.setattr(g, "MIN_CALL_INTERVAL", 0)
+    monkeypatch.setattr(g.time, "sleep", lambda _: None)
+    client, used = g.GeminiClient("key", "main", fallback), []
+
+    def generate_content(*, model, contents, config):
+        used.append(model)
+        if failures.get(model):
+            raise failures[model].pop(0)
+        return SimpleNamespace(parsed=SolveBatch(results=[]))
+
+    client._client = SimpleNamespace(models=SimpleNamespace(generate_content=generate_content))
+    return client, used
+
+
+def solve(client):
+    return client.generate("p", SolveBatch, kind="교차 풀이", temperature=0)
+
+
+def test_busy_models_take_turns(monkeypatch):
+    client, used = client_with(monkeypatch, {
+        "main": [api_error(503)], "spare": [api_error(504)], "third": [api_error(503)],
+    })
+    solve(client)
+    solve(client)
+    assert used == ["main", "spare", "third", "main", "main"]
+
+
+@pytest.mark.parametrize("error", [api_error(404), api_error(429, "PerDay")])
+def test_unusable_model_is_dropped(monkeypatch, error):
+    client, used = client_with(monkeypatch, {"main": [error]}, "spare")
+    solve(client)
+    assert used == ["main", "spare"] and client.models == ["spare"]
+
+
+def test_gives_up_when_every_model_stays_busy(monkeypatch):
+    client, used = client_with(monkeypatch, {"main": [api_error(503)] * 9, "spare": [api_error(503)] * 9}, "spare")
+    with pytest.raises(g.GeminiCallFailed):
+        solve(client)
+    assert len(used) == 6
 
 
 def test_patterns_rotate_within_four_days():

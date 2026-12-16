@@ -54,11 +54,11 @@ KST = ZoneInfo("Asia/Seoul")
 START_DATE = date(2026, 12, 14)  # day_index 0. 서비스 시작 뒤에는 바꾸지 않는다.
 MAX_RETRIES = 3  # 첫 시도 뒤 다시 만드는 횟수
 RECENT_DAYS = 14
-MAX_CALLS = 20  # 하루 Gemini 호출 상한. 무료 등급 한도(프로젝트·모델당 하루 20회)와 같다.
+MAX_CALLS = 20  # 모델마다 한 번 실행할 때의 호출 상한. 무료 등급 한도(프로젝트·모델당 하루 20회)와 같다.
 MIN_CALL_INTERVAL = 6.0  # 초. 무료 등급의 분당 호출 제한을 피한다.
-API_TRIES = 3  # 일시적인 API 오류에 대한 시도 횟수
-API_TIMEOUT_MS = 240_000
-# 초. 이 시간이 지나면 새로 부르지 않고 예비 문제로 채운다. 마지막 호출(4분)과 음성·배포까지
+API_TRIES = 3  # 일시적인 API 오류에 대한 모델별 시도 횟수
+API_TIMEOUT_MS = 150_000
+# 초. 이 시간이 지나면 새로 부르지 않고 예비 문제로 채운다. 마지막 호출과 음성·배포까지
 # 워크플로우 제한 시간(20분) 안에 끝나야 그날 문제가 통째로 빠지지 않는다.
 TIME_BUDGET = 600
 
@@ -207,10 +207,31 @@ def load_day(path: Path) -> DailySet | None:
     return DailySet.model_validate(data) if data else None
 
 
-def refresh_today(out_dir: Path, day: DailySet) -> None:
-    """지난 날짜나 앞날을 만들 때 오늘 문제가 바뀌지 않도록 오늘 것만 today.json에 쓴다."""
-    if day.date == today_kst().isoformat():
-        write_json(out_dir / "today.json", day.model_dump())
+def refresh_today(out_dir: Path) -> None:
+    """오늘까지의 문제 중 가장 최근 것을 today.json에 쓴다. 미리 만든 앞날 문제는 건너뛴다."""
+    today = today_kst().isoformat()
+    ready = [p for p in (out_dir / "history").glob("*.json") if p.stem <= today]
+    if ready:
+        write_json(out_dir / "today.json", read_json(max(ready)))
+
+
+def is_complete(day: DailySet) -> bool:
+    """빠진 문항도 예비 문제도 없는가."""
+    reading = {"part6": 4, "part7": 3}[reading_part(day.day_index)]
+    return generated_count(day) >= 4 + reading + 5
+
+
+def next_target(out_dir: Path, today: date) -> date | None:
+    """날짜를 주지 않았을 때 만들 날. 오늘 → 내일 순서이고, 둘 다 온전하면 None이다.
+
+    내일 것에 예비 문제가 섞였으면 공개 전이므로 다시 만들어 본다. 오늘 것은 이미 풀고
+    있을 수 있어 바꾸지 않는다.
+    """
+    if not load_day(out_dir / "history" / f"{today}.json"):
+        return today
+    tomorrow = today + timedelta(days=1)
+    existing = load_day(out_dir / "history" / f"{tomorrow}.json")
+    return None if existing and is_complete(existing) else tomorrow
 
 
 def save_day(out_dir: Path, day: DailySet, state: dict) -> None:
@@ -229,7 +250,7 @@ def save_day(out_dir: Path, day: DailySet, state: dict) -> None:
     index["days"] = sorted(days, key=lambda d: d["date"], reverse=True)
     write_json(out_dir / "index.json", index)
     write_json(out_dir / "state.json", state)
-    refresh_today(out_dir, day)
+    refresh_today(out_dir)
 
 
 # ---------------------------------------------------------------- Gemini
@@ -244,7 +265,12 @@ class GeminiCallFailed(Exception):
 
 
 class GeminiClient:
-    def __init__(self, api_key: str, model: str, max_calls: int = MAX_CALLS):
+    """model이 붐비면 fallback(쉼표로 여러 개)의 다음 모델로 넘어가고, 한 바퀴 돌면 잠시 쉰다.
+
+    한도를 다 썼거나 없는 모델은 이번 실행에서 뺀다.
+    """
+
+    def __init__(self, api_key: str, model: str, fallback: str = "", max_calls: int = MAX_CALLS):
         from google import genai
         from google.genai import types
 
@@ -256,7 +282,9 @@ class GeminiClient:
                 retry_options=types.HttpRetryOptions(attempts=1),
             ),
         )
-        self.model = model
+        names = [model, *(name.strip() for name in fallback.split(","))]
+        self.models = list(dict.fromkeys(name for name in names if name))  # 맨 앞이 지금 쓰는 모델
+        self._model_calls: dict[str, int] = {}
         self.max_calls = max_calls
         self.calls: dict[str, int] = {}
         self._last_call = 0.0
@@ -275,34 +303,44 @@ class GeminiClient:
             response_mime_type="application/json",
             response_schema=schema,
         )
-        for attempt in range(1, API_TRIES + 1):
+        tries = API_TRIES * len(self.models)
+        for attempt in range(1, tries + 1):
             self._before_call(kind)
+            model = self.models[0]
             try:
                 response = self._client.models.generate_content(
-                    model=self.model, contents=prompt, config=config
+                    model=model, contents=prompt, config=config
                 )
             except errors.APIError as exc:
                 # 어떤 한도(분당·일일)에 걸렸는지 로그에서 바로 보이게 한다.
                 quota = re.findall(r"'quota(?:Id|Value)': '([^']*)'", str(exc))
                 detail = " ".join([f"{exc.code} {exc.status}", *quota])
                 retryable = exc.code == 429 or exc.code >= 500
-                if not retryable or (exc.code == 429 and "PerDay" in str(exc)):
+                daily = exc.code == 429 and "PerDay" in str(exc)
+                if (daily or exc.code == 404) and len(self.models) > 1:
+                    log(f"  {model} 제외({detail})")
+                    self.models.pop(0)
+                    continue
+                if not retryable or daily:
                     raise GeminiUnavailable(f"{detail}: {str(exc.message)[:200]}") from exc
-                delay = _retry_delay(str(exc)) or 15 * attempt
+                delay = _retry_delay(str(exc)) or 15
             except httpx2.TransportError as exc:
-                detail, delay = type(exc).__name__, 10 * attempt
+                detail, delay = type(exc).__name__, 15
             else:
                 if isinstance(response.parsed, schema):
                     return response.parsed
                 reason = response.candidates[0].finish_reason if response.candidates else "응답 없음"
                 raise GeminiCallFailed(f"응답을 해석하지 못했다({reason})")
-            log(f"  Gemini 오류({detail}) {attempt}/{API_TRIES}")
-            if attempt < API_TRIES:
+            log(f"  {model} 오류({detail}) {attempt}/{tries}")
+            self.models.append(self.models.pop(0))
+            if attempt < tries and attempt % len(self.models) == 0:
                 time.sleep(delay)
         raise GeminiCallFailed(detail)
 
     def _before_call(self, kind: str) -> None:
-        if self.total_calls >= self.max_calls:
+        while self._model_calls.get(self.models[0], 0) >= self.max_calls and len(self.models) > 1:
+            self.models.pop(0)
+        if self._model_calls.get(self.models[0], 0) >= self.max_calls:
             raise GeminiUnavailable(f"하루 호출 상한 {self.max_calls}회에 도달했다")
         if time.monotonic() > self._deadline:
             raise GeminiUnavailable(f"생성 제한 시간 {TIME_BUDGET // 60}분이 지났다")
@@ -310,6 +348,7 @@ class GeminiClient:
         if wait > 0:
             time.sleep(wait)
         self._last_call = time.monotonic()
+        self._model_calls[self.models[0]] = self._model_calls.get(self.models[0], 0) + 1
         self.calls[kind] = self.calls.get(kind, 0) + 1
 
 
@@ -552,19 +591,32 @@ def load_reserve(name: str, model: type[T]) -> list[T]:
 # ---------------------------------------------------------------- 하루치 조립
 
 
-def build_day(client, day: date, state: dict) -> tuple[DailySet, dict[str, PartReport]]:
+def finished(items: Sequence[Question], count: int) -> list:
+    """빠진 문항도 예비 문제도 없으면 그대로, 아니면 빈 목록."""
+    return list(items) if len(items) == count and not any(q.reserve_id for q in items) else []
+
+
+def build_day(
+    client, day: date, state: dict, existing: DailySet | None = None
+) -> tuple[DailySet, dict[str, PartReport]]:
+    """existing을 주면 그중 온전한 파트는 남기고 나머지 파트만 새로 만든다."""
     index = day_index(day)
     date_str = day.isoformat()
     part = reading_part(index)
     avoid = recent(state, day)
     taken: set[str] = set()
     reports = {name: PartReport() for name in ("part5", part, "conversation")}
+    kept5 = finished(existing.part5, 4) if existing else []
+    kept_c = finished(existing.conversation, 5) if existing else []
+    kept_reading = existing.reading_set if existing else None
+    if kept_reading and kept_reading.reserve_id:
+        kept_reading = None
 
     # Part 5
     slots5 = part5_slots(index)
     report = reports["part5"]
     log(f"[{date_str}] part5 생성")
-    drafts = generate_items(
+    drafts = {} if kept5 else generate_items(
         client, slots5,
         lambda s, fb: prompts.part5_prompt(s, avoid, fb),
         QuestionBatch,
@@ -572,8 +624,8 @@ def build_day(client, day: date, state: dict) -> tuple[DailySet, dict[str, PartR
         report, f"{date_str}-p5",
     )
     pool5 = load_reserve("part5", Question)
-    part5 = []
-    for slot in slots5:
+    part5 = kept5
+    for slot in [] if kept5 else slots5:
         new_id = f"{date_str}_p5_{slot.no}"
         if slot.no in drafts:
             part5.append(Question(id=new_id, part="part5", **drafts[slot.no].model_dump(exclude={"no"})))
@@ -589,11 +641,13 @@ def build_day(client, day: date, state: dict) -> tuple[DailySet, dict[str, PartR
     slots = reading_slots(index)
     prefix = {"part6": "p6", "part7": "p7"}[part]
     log(f"[{date_str}] {part} 생성")
-    draft = generate_reading(
+    draft = None if kept_reading else generate_reading(
         client, part, doc_type(index), slots, avoid, report, f"{date_str}-{prefix}"
     )
-    reading: ReadingSet | None = None
-    if draft:
+    reading: ReadingSet | None = kept_reading
+    if kept_reading:
+        pass
+    elif draft:
         reading = ReadingSet(
             part=part,
             doc_type=doc_type(index),
@@ -622,7 +676,7 @@ def build_day(client, day: date, state: dict) -> tuple[DailySet, dict[str, PartR
     report = reports["conversation"]
     slots_c = conversation_slots(index, required_patterns(state))
     log(f"[{date_str}] conversation 생성")
-    drafts = generate_items(
+    drafts = {} if kept_c else generate_items(
         client, slots_c,
         lambda s, fb: prompts.conversation_prompt(s, avoid, fb),
         ConversationBatch,
@@ -638,6 +692,7 @@ def build_day(client, day: date, state: dict) -> tuple[DailySet, dict[str, PartR
         )
         for no, d in drafts.items()
     }
+    filled |= dict(enumerate(kept_c, 1))
     for slot in slots_c:
         if slot.no in filled:
             continue
@@ -684,6 +739,21 @@ def add_audio(day: DailySet, out_dir: Path) -> None:
         log(f"    실패 {line}")
 
 
+def heal_audio(data_dir: Path, audio_root: Path, today: date, limit: int = 3) -> None:
+    """최근 30일 중 음성 파일이 빠진 날짜를 최신순으로 limit개까지 다시 만든다(캐시가 사라진 경우 등)."""
+    oldest = (today - timedelta(days=29)).isoformat()
+    for path in sorted((data_dir / "history").glob("*.json"), reverse=True):
+        if limit == 0 or path.stem < oldest:
+            return
+        day = load_day(path)
+        folder = audio_root / "audio" / day.date
+        if all((folder / f"{clip.name}.mp3").exists() for clip in tts.plan_clips(day)):
+            continue
+        add_audio(day, data_dir)
+        write_json(path, day.model_dump())
+        limit -= 1
+
+
 def print_report(day: DailySet, reports: dict[str, PartReport], client) -> None:
     log(f"\n== {day.date} (day_index {day.day_index}) ==")
     for name, r in reports.items():
@@ -701,14 +771,26 @@ def main(argv: Sequence[str] | None = None) -> int:
         if hasattr(stream, "reconfigure"):
             stream.reconfigure(encoding="utf-8")
     parser = argparse.ArgumentParser(description="하루치 영어 문제 생성")
-    parser.add_argument("--date", type=date.fromisoformat, default=None, help="YYYY-MM-DD (기본: 오늘 KST)")
+    parser.add_argument("--date", type=date.fromisoformat, default=None, help="YYYY-MM-DD (기본: 오늘이 없으면 오늘, 있으면 내일)")
     parser.add_argument("--dry-run", action="store_true", help=".dry-run/에만 저장")
     parser.add_argument("--force", action="store_true", help="이미 있는 날짜를 덮어쓴다")
     parser.add_argument("--audio-only", action="store_true", help="이미 있는 날짜의 음성만 다시 만든다")
     args = parser.parse_args(argv)
+    code = run(args)
+    if code == 0 and not args.date and not args.dry_run:
+        heal_audio(DATA_DIR, ROOT, today_kst())
+        refresh_today(DATA_DIR)
+    return code
 
-    day = args.date or today_kst()
+
+def run(args: argparse.Namespace) -> int:
     out_dir = DRY_RUN_DIR if args.dry_run else DATA_DIR
+    # 만드는 동안 자정이 지나도 대상 날짜가 바뀌지 않게 여기서 한 번만 정한다.
+    day = args.date or next_target(out_dir, today_kst())
+    if day is None:
+        log("오늘과 내일 문제가 모두 있어 건너뛴다")
+        refresh_today(out_dir)
+        return 0
     existing = load_day(out_dir / "history" / f"{day.isoformat()}.json")
     if args.audio_only:
         if not existing:
@@ -716,11 +798,11 @@ def main(argv: Sequence[str] | None = None) -> int:
             return 1
         add_audio(existing, out_dir)
         write_json(out_dir / "history" / f"{day}.json", existing.model_dump())
-        refresh_today(out_dir, existing)
+        refresh_today(out_dir)
         return 0
-    if existing and not args.force:
+    if existing and args.date and not args.force:
         log(f"{day} 문제가 이미 있어 건너뛴다. 다시 만들려면 --force")
-        refresh_today(out_dir, existing)
+        refresh_today(out_dir)
         return 0
 
     load_dotenv(ROOT / ".env")
@@ -735,13 +817,18 @@ def main(argv: Sequence[str] | None = None) -> int:
     if existing:
         forget_day(state, existing)
 
-    client = GeminiClient(api_key, model)
-    result, reports = build_day(client, day, state)
+    client = GeminiClient(api_key, model, os.getenv("GEMINI_FALLBACK_MODEL", ""))
+    # 날짜를 직접 주고 --force면 전부 새로, 자동 실행이면 내일 것의 모자란 파트만 만든다.
+    result, reports = build_day(client, day, state, None if args.date else existing)
     print_report(result, reports, client)
     if not (result.part5 or result.reading_set or result.conversation):
         log("만들어진 문항이 없어 저장하지 않는다")
         return 1
 
+    if existing and not args.date and generated_count(result) <= generated_count(existing):
+        log("내일 문제가 나아지지 않아 그대로 둔다. 다음 실행에서 다시 해 본다")
+        refresh_today(out_dir)
+        return 0
     if existing and generated_count(result) < generated_count(existing):
         log("새 결과에 예비 문제가 더 많아 기존 파일을 그대로 둔다(Gemini 한도나 오류를 확인할 것)")
         return 1

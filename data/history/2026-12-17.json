@@ -1,0 +1,423 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-17",
+  "day_index": 3,
+  "part5": [
+    {
+      "id": "2026-12-17_p5_1",
+      "part": "part5",
+      "question": "The outdoor workshop was canceled ------- heavy rainfall made the roads leading to the venue impassable.",
+      "options": [
+        "despite",
+        "because of",
+        "in addition to",
+        "because"
+      ],
+      "answer_index": 3,
+      "completed_sentence": "The outdoor workshop was canceled because heavy rainfall made the roads leading to the venue impassable.",
+      "formula": "접속사(because) + 절(S + V)",
+      "category": "전치사/접속사",
+      "translation": "행사장으로 연결되는 도로가 폭우로 통행할 수 없게 되었기 때문에 야외 워크숍이 취소되었습니다.",
+      "explanation": "빈칸 뒤에 주어(heavy rainfall)와 동사(made)를 갖춘 완전한 절이 오므로 부사절 접속사인 because가 정답이다.",
+      "wrong_tip": "because of는 의미는 통하지만 뒤에 절이 아닌 명사(구)가 와야 하는 전치사이다.",
+      "vocab": [
+        {
+          "word": "impassable",
+          "meaning": "통행할 수 없는"
+        },
+        {
+          "word": "venue",
+          "meaning": "장소, 행사장"
+        }
+      ],
+      "audio": null,
+      "blank_no": null,
+      "reserve_id": null
+    },
+    {
+      "id": "2026-12-17_p5_2",
+      "part": "part5",
+      "question": "We selected a catering firm ------- previous experience in corporate events impressed our event coordination team.",
+      "options": [
+        "who",
+        "which",
+        "whose",
+        "whom"
+      ],
+      "answer_index": 2,
+      "completed_sentence": "We selected a catering firm whose previous experience in corporate events impressed our event coordination team.",
+      "formula": "선행사(사물/사람) + whose + 명사",
+      "category": "관계사",
+      "translation": "우리는 기업 행사에서의 이전 경험이 우리 행사 코디네이션 팀에 깊은 인상을 준 케이터링 업체를 선정했습니다.",
+      "explanation": "선행사 a catering firm과 뒤의 명사 previous experience 사이에 소유 관계가 성립하므로 소유격 관계대명사 whose가 정답이다.",
+      "wrong_tip": "which는 뒤에 주어나 목적어가 빠진 불완전한 절이 와야 하지만, 빈칸 뒤에 명사가 바로 오므로 들어갈 수 없다.",
+      "vocab": [
+        {
+          "word": "catering",
+          "meaning": "출장 연회, 음식 출장 공급"
+        },
+        {
+          "word": "impress",
+          "meaning": "깊은 인상을 주다"
+        }
+      ],
+      "audio": null,
+      "blank_no": null,
+      "reserve_id": null
+    },
+    {
+      "id": "2026-12-17_p5_3",
+      "part": "part5",
+      "question": "All office employees ------- renew their security access badges before the current ones expire next month.",
+      "options": [
+        "able",
+        "should",
+        "would like",
+        "ought"
+      ],
+      "answer_index": 1,
+      "completed_sentence": "All office employees should renew their security access badges before the current ones expire next month.",
+      "formula": "조동사(should) + R",
+      "category": "조동사",
+      "translation": "모든 사무실 직원들은 현재 출입증이 다음 달에 만료되기 전에 그것을 갱신해야 합니다.",
+      "explanation": "빈칸 뒤에 동사원형 renew가 올 수 있는 조동사는 should이다.",
+      "wrong_tip": "ought는 뒤에 to가 함께 와서 ought to R 형태를 이루어야 한다.",
+      "vocab": [
+        {
+          "word": "renew",
+          "meaning": "갱신하다"
+        },
+        {
+          "word": "expire",
+          "meaning": "만료되다"
+        }
+      ],
+      "audio": null,
+      "blank_no": null,
+      "reserve_id": null
+    },
+    {
+      "id": "2026-12-17_p5_4",
+      "part": "part5",
+      "question": "The store manager decided to ------- additional inventory after noticing a rapid surge in customer demand.",
+      "options": [
+        "dismiss",
+        "ignore",
+        "purchase",
+        "hesitate"
+      ],
+      "answer_index": 2,
+      "completed_sentence": "The store manager decided to purchase additional inventory after noticing a rapid surge in customer demand.",
+      "formula": "의미상 적절한 동사 어휘 선택",
+      "category": "어휘",
+      "translation": "매장 매니저는 고객 수요의 급증을 알아차린 후 추가 재고를 구매하기로 결정했습니다.",
+      "explanation": "고객 수요가 급증했다는 문맥상 추가 재고를 '구매하다(purchase)'라는 의미의 동사가 들어가야 자연스럽다.",
+      "wrong_tip": "ignore는 '무시하다'라는 뜻으로 수요 급증 시 재고를 추가하는 맥락에 어울리지 않는다.",
+      "vocab": [
+        {
+          "word": "inventory",
+          "meaning": "재고, 물품 목록"
+        },
+        {
+          "word": "surge",
+          "meaning": "급증, 치솟음"
+        }
+      ],
+      "audio": null,
+      "blank_no": null,
+      "reserve_id": null
+    }
+  ],
+  "reading_set": {
+    "part": "part7",
+    "doc_type": "행사 일정표",
+    "topic": "Community Gardening Workshop Event Agenda",
+    "passage_title": "Green Leaf Community Gardening Workshop",
+    "passage_text": "The Green Leaf Association will host a practical gardening workshop on Saturday, May 18, at the Fairview Community Center. This one-day event is designed for beginner gardeners who wish to learn essential planting techniques and soil preparation methods from local experts.\n\nEvent Agenda:\n9:00 AM - 10:30 AM: Introduction to Soil Health (Room 101)\n10:45 AM - 12:15 PM: Hands-on Vegetable Planting (Outdoor Garden)\n12:15 PM - 1:30 PM: Networking Lunch (Cafeteria)\n1:30 PM - 3:00 PM: Pest Management Strategies (Room 102)\n\nRegistration costs $25 per participant, which covers all training materials, tools, and lunch. All participants are advised to bring their own work gloves. Registered individuals can request a full reimbursement up to two days before the event. Please register online through our website by May 15 to secure a seat.",
+    "passage_paragraphs_ko": [
+      "Green Leaf 협회는 5월 18일 토요일에 Fairview 커뮤니티 센터에서 실습 위주의 가드닝 워크숍을 개최합니다. 하루 동안 열리는 이 행사는 현지 전문가들로부터 필수적인 식물 심기 기술과 토양 준비 방법을 배우고자 하는 초보 정원사들을 위해 기획되었습니다.",
+      "행사 일정:\n오전 9:00 - 오전 10:30: 토양 건강 소개 (101호)\n오전 10:45 - 오후 12:15: 직접 해보는 채소 심기 (야외 정원)\n오후 12:15 - 오후 1:30: 네트워킹 점심 식사 (구내식당)\n오후 1:30 - 오후 3:00: 해충 관리 전략 (102호)",
+      "등록비는 참가자당 25달러이며, 모든 교육 자료, 도구 및 점심 식사가 포함됩니다. 모든 참가자는 각자의 작업용 장갑을 지참할 것이 권장됩니다. 등록된 개인은 행사 이틀 전까지 전액 환급을 요청할 수 있습니다. 자리를 확보하시려면 5월 15일까지 저희 웹사이트를 통해 온라인으로 등록해 주십시오."
+    ],
+    "passage_audio": null,
+    "voice": "en-CA-ClaraNeural",
+    "questions": [
+      {
+        "id": "2026-12-17_p7_1",
+        "part": "part7",
+        "question": "What is the main purpose of the notice?",
+        "options": [
+          "To invite people to a community gardening workshop",
+          "To recruit instructors for a farming course",
+          "To advertise discounted gardening tools",
+          "To announce the opening of a new cafeteria"
+        ],
+        "answer_index": 0,
+        "completed_sentence": "The Green Leaf Association will host a practical gardening workshop on Saturday, May 18, at the Fairview Community Center.",
+        "formula": "행사 개요 문장 → 행사 종류 및 개최 목적 파악하기",
+        "category": "목적·주제",
+        "translation": "이 공지글의 주요 목적은 무엇인가?",
+        "explanation": "첫 번째 문단에서 가드닝 워크숍을 개최한다고 알리고 전체 일정을 안내하고 있으므로 행사 안내 및 초대가 주요 목적이다.",
+        "wrong_tip": "To advertise discounted gardening tools는 워크숍 참가비에 도구가 포함된다는 내용을 활용한 오답으로, 도구 판매 광고가 아니다.",
+        "vocab": [
+          {
+            "word": "practical",
+            "meaning": "실용적인, 실습의"
+          },
+          {
+            "word": "essential",
+            "meaning": "필수적인"
+          }
+        ],
+        "audio": null,
+        "blank_no": null,
+        "reserve_id": null
+      },
+      {
+        "id": "2026-12-17_p7_2",
+        "part": "part7",
+        "question": "What will happen in the Outdoor Garden?",
+        "options": [
+          "A hands-on vegetable planting session",
+          "A presentation on pest control",
+          "A lecture on soil health",
+          "A networking lunch"
+        ],
+        "answer_index": 0,
+        "completed_sentence": "10:45 AM - 12:15 PM: Hands-on Vegetable Planting (Outdoor Garden)",
+        "formula": "일정표 장소 항목 → 해당 장소에서 진행되는 세션 확인하기",
+        "category": "세부 정보",
+        "translation": "야외 정원에서는 어떤 활동이 진행되는가?",
+        "explanation": "일정표의 10:45 AM - 12:15 PM 항목을 보면 야외 정원(Outdoor Garden)에서 직접 채소를 심는 세션(Hands-on Vegetable Planting)이 진행된다고 나와 있다.",
+        "wrong_tip": "A presentation on pest control은 오후 1시 30분에 102호(Room 102)에서 진행되는 세션이므로 장소가 일치하지 않는다.",
+        "vocab": [
+          {
+            "word": "hands-on",
+            "meaning": "직접 해보는, 실습의"
+          },
+          {
+            "word": "strategy",
+            "meaning": "전략, 방안"
+          }
+        ],
+        "audio": null,
+        "blank_no": null,
+        "reserve_id": null
+      },
+      {
+        "id": "2026-12-17_p7_3",
+        "part": "part7",
+        "question": "What are participants asked to bring with them?",
+        "options": [
+          "Soil samples",
+          "A packed lunch",
+          "Their own work gloves",
+          "Training materials"
+        ],
+        "answer_index": 2,
+        "completed_sentence": "All participants are advised to bring their own work gloves.",
+        "formula": "준비물 지시문 → bring 뒤의 지참 물품 명사 확인하기",
+        "category": "세부 정보",
+        "translation": "참가자들은 무엇을 가져오도록 요청받는가?",
+        "explanation": "세 번째 문단에서 참가자들에게 각자의 작업용 장갑(work gloves)을 지참하라고 권장하고 있다.",
+        "wrong_tip": "Training materials는 참가비 25달러에 포함되어 현장에서 제공되므로 개인이 지참할 물품이 아니다.",
+        "vocab": [
+          {
+            "word": "participant",
+            "meaning": "참가자"
+          },
+          {
+            "word": "reimbursement",
+            "meaning": "환급, 변제"
+          }
+        ],
+        "audio": null,
+        "blank_no": null,
+        "reserve_id": null
+      }
+    ],
+    "reserve_id": null
+  },
+  "conversation": [
+    {
+      "id": "2026-12-17_cv_1",
+      "part": "conversation",
+      "question": "Do you want to ------- a movie after dinner?",
+      "options": [
+        "listen",
+        "read",
+        "watch",
+        "cook"
+      ],
+      "answer_index": 2,
+      "completed_sentence": "Do you want to watch a movie after dinner?",
+      "formula": "Do you want to + R",
+      "category": "Do you want to + R",
+      "translation": "저녁 먹고 영화 볼래요?",
+      "explanation": "영화를 본다는 뜻은 watch a movie로 표현한다.",
+      "wrong_tip": "listen은 소리를 듣는다는 뜻이고 뒤에 to가 필요하다.",
+      "vocab": [
+        {
+          "word": "watch",
+          "meaning": "보다"
+        },
+        {
+          "word": "funny",
+          "meaning": "재미있는"
+        }
+      ],
+      "audio": null,
+      "blank_no": null,
+      "reserve_id": "reserve_cv_6",
+      "pattern_id": 6,
+      "theme": "family",
+      "situation_ko": "저녁을 먹으며 가족에게 영화를 보자고 제안하는 상황",
+      "sample_reply": "Sure. Let's find something funny.",
+      "sample_reply_audio": null
+    },
+    {
+      "id": "2026-12-17_cv_2",
+      "part": "conversation",
+      "question": "Have you ever ------- to Jeju Island?",
+      "options": [
+        "been",
+        "be",
+        "being",
+        "was"
+      ],
+      "answer_index": 0,
+      "completed_sentence": "Have you ever been to Jeju Island?",
+      "formula": "Have you ever + p.p.",
+      "category": "Have you ever + p.p.",
+      "translation": "제주도에 가 본 적 있어요?",
+      "explanation": "Have you ever 뒤에는 과거분사(p.p.)가 와서 경험을 묻는다.",
+      "wrong_tip": "was는 과거형이라 have와 함께 현재완료를 만들 수 없다.",
+      "vocab": [
+        {
+          "word": "ever",
+          "meaning": "한 번이라도"
+        },
+        {
+          "word": "island",
+          "meaning": "섬"
+        }
+      ],
+      "audio": null,
+      "blank_no": null,
+      "reserve_id": "reserve_cv_4",
+      "pattern_id": 4,
+      "theme": "travel",
+      "situation_ko": "휴가지를 고르면서 친구에게 제주도에 가 본 적이 있는지 묻는 상황",
+      "sample_reply": "Yes, I went there with my family last summer.",
+      "sample_reply_audio": null
+    },
+    {
+      "id": "2026-12-17_cv_3",
+      "part": "conversation",
+      "question": "Do you know where ------- the extra printer paper?",
+      "options": [
+        "do they keep",
+        "they keep",
+        "they keeping",
+        "keep they"
+      ],
+      "answer_index": 1,
+      "completed_sentence": "Do you know where they keep the extra printer paper?",
+      "formula": "Do you know + Wh- + S + V",
+      "category": "Do you know + Wh- + S + V",
+      "translation": "여분의 프린터 용지를 어디에 두는지 아세요?",
+      "explanation": "Do you know 뒤의 의문사절은 주어 + 동사 순서로 쓴다.",
+      "wrong_tip": "do they keep은 직접 물을 때 쓰는 의문문 어순이라 Do you know 뒤에는 올 수 없다.",
+      "vocab": [
+        {
+          "word": "extra",
+          "meaning": "여분의"
+        },
+        {
+          "word": "cabinet",
+          "meaning": "수납장"
+        }
+      ],
+      "audio": null,
+      "blank_no": null,
+      "reserve_id": "reserve_cv_5",
+      "pattern_id": 5,
+      "theme": "work",
+      "situation_ko": "복사 용지가 떨어져서 동료에게 여분이 있는 곳을 묻는 상황",
+      "sample_reply": "It's in the cabinet next to the copier.",
+      "sample_reply_audio": null
+    },
+    {
+      "id": "2026-12-17_cv_4",
+      "part": "conversation",
+      "question": "Do you want me to ------- the table before dinner?",
+      "options": [
+        "pour",
+        "set",
+        "cook",
+        "fold"
+      ],
+      "answer_index": 1,
+      "completed_sentence": "Do you want me to set the table before dinner?",
+      "formula": "Do you want me to + R",
+      "category": "Do you want me to + R",
+      "translation": "저녁 먹기 전에 내가 상을 차릴까요?",
+      "explanation": "식탁에 그릇과 수저를 놓는다는 뜻은 set the table로 표현한다.",
+      "wrong_tip": "cook은 음식을 요리한다는 뜻이라 the table과 함께 쓸 수 없다.",
+      "vocab": [
+        {
+          "word": "set the table",
+          "meaning": "상을 차리다"
+        },
+        {
+          "word": "almost",
+          "meaning": "거의"
+        }
+      ],
+      "audio": null,
+      "blank_no": null,
+      "reserve_id": "reserve_cv_1",
+      "pattern_id": 1,
+      "theme": "family",
+      "situation_ko": "저녁을 요리하는 배우자에게 그릇과 수저를 대신 놓겠다고 제안하는 상황",
+      "sample_reply": "Yes, please. The food is almost ready.",
+      "sample_reply_audio": null
+    },
+    {
+      "id": "2026-12-17_cv_5",
+      "part": "conversation",
+      "question": "Are you still ------- on the budget report?",
+      "options": [
+        "work",
+        "worked",
+        "working",
+        "works"
+      ],
+      "answer_index": 2,
+      "completed_sentence": "Are you still working on the budget report?",
+      "formula": "Are you still + V-ing·형용사",
+      "category": "Are you still + V-ing·형용사",
+      "translation": "아직 예산 보고서 작업 중이에요?",
+      "explanation": "Are you still 뒤에 동사의 -ing형이 오면 '아직 ~하는 중이에요?'라는 뜻이 된다.",
+      "wrong_tip": "work는 be동사 are 바로 뒤에 올 수 없는 동사원형이다.",
+      "vocab": [
+        {
+          "word": "budget",
+          "meaning": "예산"
+        },
+        {
+          "word": "almost",
+          "meaning": "거의"
+        }
+      ],
+      "audio": null,
+      "blank_no": null,
+      "reserve_id": "reserve_cv_10",
+      "pattern_id": 10,
+      "theme": "work",
+      "situation_ko": "늦게까지 남아 있는 동료에게 아직 보고서 작업 중인지 묻는 상황",
+      "sample_reply": "Yes, but I'm almost done.",
+      "sample_reply_audio": null
+    }
+  ]
+}

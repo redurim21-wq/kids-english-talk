@@ -13,7 +13,7 @@
 
   const days = new Map(); // 날짜 → 하루치 문제(Promise)
   const questions = new Map(); // 문항 id → { q, label }
-  let dayIndex = []; // index.json의 days (최신순)
+  let dayIndex = []; // index.json의 days 중 오늘까지(최신순). 미리 만든 앞날 문제는 숨긴다.
   let today = null; // 처음 연 최신 문제
   let shown = null; // 지금 화면에 보이는 날짜의 문제
   let showKo = false;
@@ -367,21 +367,24 @@
   });
 
   // ───────── 시작 ─────────
+  const openedOn = kstToday();
+  // 앱을 켜 둔 채 날이 바뀌었으면 다시 볼 때 새 문제를 받는다. 풀이 기록은 저장돼 있다.
+  document.addEventListener('visibilitychange', () => {
+    if (!document.hidden && kstToday() !== openedOn) location.reload();
+  });
+
   async function start() {
     notice('문제를 불러오는 중이에요…');
     const [indexResult, todayResult] = await Promise.allSettled([getJson('index.json'), getJson('today.json')]);
-    if (indexResult.status === 'fulfilled') dayIndex = indexResult.value.days;
-    try {
-      if (todayResult.status === 'fulfilled') {
-        today = register(todayResult.value);
-        days.set(today.date, Promise.resolve(today));
-      } else {
-        // today.json이 없으면 오늘 이전의 가장 최근 문제를 연다.
-        const latest = dayIndex.find((d) => d.date <= kstToday()) || dayIndex.at(-1);
-        if (!latest) throw new Error('문제 없음');
-        today = await loadDay(latest.date);
-      }
-    } catch (e) {
+    if (indexResult.status === 'fulfilled') dayIndex = indexResult.value.days.filter((d) => d.date <= openedOn);
+    // today.json은 배포할 때의 날짜라 자정이 지나면 맞지 않는다. 날짜 목록에서 먼저 고르고,
+    // 그 파일을 받지 못했을 때만(오프라인 등) today.json을 쓴다.
+    if (dayIndex.length) today = await loadDay(dayIndex[0].date).catch(() => null);
+    if (!today && todayResult.status === 'fulfilled') {
+      today = register(todayResult.value);
+      days.set(today.date, Promise.resolve(today));
+    }
+    if (!today) {
       notice('문제를 불러오지 못했어요. 인터넷 연결을 확인한 뒤 <button type="button" onclick="location.reload()" class="underline font-bold">다시 시도</button>해 주세요.');
       return;
     }
