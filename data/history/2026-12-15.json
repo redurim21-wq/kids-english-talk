@@ -30,7 +30,7 @@
           "meaning": "연례의, 매년의"
         }
       ],
-      "audio": null,
+      "audio": "audio/2026-12-15/p5_1.mp3",
       "blank_no": null,
       "reserve_id": null
     },
@@ -61,7 +61,7 @@
           "meaning": "불만, 항의"
         }
       ],
-      "audio": null,
+      "audio": "audio/2026-12-15/p5_2.mp3",
       "blank_no": null,
       "reserve_id": null
     },
@@ -92,7 +92,7 @@
           "meaning": "개최되다, 일어나다"
         }
       ],
-      "audio": null,
+      "audio": "audio/2026-12-15/p5_3.mp3",
       "blank_no": null,
       "reserve_id": null
     },
@@ -123,7 +123,7 @@
           "meaning": "자격을 얻다, 자격을 갖추다"
         }
       ],
-      "audio": null,
+      "audio": "audio/2026-12-15/p5_4.mp3",
       "blank_no": null,
       "reserve_id": null
     }
@@ -139,7 +139,7 @@
       "고객님의 예약에는 초고속 와이파이 접속, 디지털 빔프로젝터, 모든 참석자를 위한 무료 커피와 차가 포함되어 있습니다. 총 대여료인 450달러는 법인 카드로 전액 결제 처리되었습니다. 행사 당일에 요청하시는 추가적인 시청각 지원에는 시간당 50달러의 추가 요금이 발생합니다.",
       "해당 예약을 변경하거나 취소하셔야 할 경우, 전액 환불을 받으시려면 행사 날짜 최소 48시간 전에 안내 데스크 직원에게 알려 주시기 바랍니다. 이 기한 이후에 이루어지는 취소에는 20퍼센트의 위약금이 부과됩니다. 오크우드 비즈니스 센터를 이용해 주셔서 감사합니다."
     ],
-    "passage_audio": null,
+    "passage_audio": "audio/2026-12-15/passage.mp3",
     "voice": "en-AU-NatashaNeural",
     "questions": [
       {
@@ -169,7 +169,7 @@
             "meaning": "시설"
           }
         ],
-        "audio": null,
+        "audio": "audio/2026-12-15/p7_1.mp3",
         "blank_no": null,
         "reserve_id": null
       },
@@ -200,7 +200,7 @@
             "meaning": "참석자"
           }
         ],
-        "audio": null,
+        "audio": "audio/2026-12-15/p7_2.mp3",
         "blank_no": null,
         "reserve_id": null
       },
@@ -231,7 +231,7 @@
             "meaning": "환불"
           }
         ],
-        "audio": null,
+        "audio": "audio/2026-12-15/p7_3.mp3",
         "blank_no": null,
         "reserve_id": null
       }
@@ -266,14 +266,14 @@
           "meaning": "서랍"
         }
       ],
-      "audio": null,
+      "audio": "audio/2026-12-15/cv_1.mp3",
       "blank_no": null,
       "reserve_id": null,
       "pattern_id": 5,
       "theme": "family",
       "situation_ko": "집에 들어가려는 자녀가 다른 가족에게 여분 열쇠의 위치를 묻는 상황",
       "sample_reply": "I think he left them in the top drawer.",
-      "sample_reply_audio": null
+      "sample_reply_audio": "audio/2026-12-15/cv_1_reply.mp3"
     },
     {
       "id": "2026-12-15_cv_2",
@@ -302,14 +302,14 @@
           "meaning": "탐험하다, 둘러보다"
         }
       ],
-      "audio": null,
+      "audio": "audio/2026-12-15/cv_2.mp3",
       "blank_no": null,
       "reserve_id": null,
       "pattern_id": 7,
       "theme": "travel",
       "situation_ko": "여행지에서 동행자에게 박물관 투어 프로그램을 신청할 계획인지 물어보는 상황",
       "sample_reply": "No, I prefer to explore the exhibits on my own.",
-      "sample_reply_audio": null
+      "sample_reply_audio": "audio/2026-12-15/cv_2_reply.mp3"
     },
     {
       "id": "2026-12-15_cv_3",
@@ -338,14 +338,14 @@
           "meaning": "생산적인"
         }
       ],
-      "audio": null,
+      "audio": "audio/2026-12-15/cv_3.mp3",
       "blank_no": null,
       "reserve_id": null,
       "pattern_id": 8,
       "theme": "work",
       "situation_ko": "방금 고객 미팅을 마치고 돌아온 동료에게 결과나 분위기를 묻는 상황",
       "sample_reply": "It went smoothly, and they really liked our proposal.",
-      "sample_reply_audio": null
+      "sample_reply_audio": "audio/2026-12-15/cv_3_reply.mp3"
     },
     {
       "id": "2026-12-15_cv_4",
@@ -374,14 +374,14 @@
           "meaning": "완전히"
         }
       ],
-      "audio": null,
+      "audio": "audio/2026-12-15/cv_4.mp3",
       "blank_no": null,
       "reserve_id": null,
       "pattern_id": 2,
       "theme": "family",
       "situation_ko": "퇴근한 배우자가 부탁했던 우유를 사 오지 않아서 이유를 묻는 상황",
       "sample_reply": "I'm so sorry, I completely forgot about it.",
-      "sample_reply_audio": null
+      "sample_reply_audio": "audio/2026-12-15/cv_4_reply.mp3"
     },
     {
       "id": "2026-12-15_cv_5",
@@ -410,14 +410,14 @@
           "meaning": "수치, 숫자"
         }
       ],
-      "audio": null,
+      "audio": "audio/2026-12-15/cv_5.mp3",
       "blank_no": null,
       "reserve_id": null,
       "pattern_id": 11,
       "theme": "work",
       "situation_ko": "업무 마감 일정을 조율하기 위해 데이터 검토에 걸리는 예상 소요 시간을 묻는 상황",
       "sample_reply": "It should only take about fifteen minutes.",
-      "sample_reply_audio": null
+      "sample_reply_audio": "audio/2026-12-15/cv_5_reply.mp3"
     }
   ]
 }
