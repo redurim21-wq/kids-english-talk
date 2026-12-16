@@ -115,9 +115,13 @@ def test_heal_audio_only_touches_days_with_missing_files(tmp_path, monkeypatch):
     folder.mkdir(parents=True)
     for clip in g.tts.plan_clips(day):
         (folder / f"{clip.name}.mp3").touch()
+        clip.assign(f"audio/{day.date}/{clip.name}.mp3")
+    g.heal_audio(tmp_path, tmp_path, when)  # 파일은 있어도 JSON에 연결돼 있지 않다
+    assert healed == [day.date] * 2
+    g.save_day(tmp_path, day, g.empty_state())
     g.heal_audio(tmp_path, tmp_path, when)
     g.heal_audio(tmp_path, tmp_path / "gone", when + timedelta(days=30))
-    assert healed == [day.date]
+    assert healed == [day.date] * 2
 
 
 def test_force_keeps_better_existing_day(tmp_path, monkeypatch):

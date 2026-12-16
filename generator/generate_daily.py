@@ -747,7 +747,8 @@ def heal_audio(data_dir: Path, audio_root: Path, today: date, limit: int = 3) ->
             return
         day = load_day(path)
         folder = audio_root / "audio" / day.date
-        if all((folder / f"{clip.name}.mp3").exists() for clip in tts.plan_clips(day)):
+        linked = 'audio":null' not in day.model_dump_json()  # 파일만 있고 연결이 비어 있을 수도 있다
+        if linked and all((folder / f"{clip.name}.mp3").exists() for clip in tts.plan_clips(day)):
             continue
         add_audio(day, data_dir)
         write_json(path, day.model_dump())
