@@ -472,7 +472,7 @@
       "theme": "travel",
       "situation_ko": "일본 여행을 계획 중인 친구에게 전통 숙소에서 숙박해 본 경험이 있는지 물어보는 상황",
       "sample_reply": "Yes, I stayed at one in Kyoto two years ago, and it was wonderful.",
-      "sample_reply_audio": null
+      "sample_reply_audio": "audio/2026-12-14/cv_5_reply.mp3"
     }
   ]
 }

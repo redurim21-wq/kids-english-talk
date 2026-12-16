@@ -30,7 +30,7 @@
           "meaning": "장소, 행사장"
         }
       ],
-      "audio": null,
+      "audio": "audio/2026-12-17/p5_1.mp3",
       "blank_no": null,
       "reserve_id": null
     },
@@ -61,7 +61,7 @@
           "meaning": "깊은 인상을 주다"
         }
       ],
-      "audio": null,
+      "audio": "audio/2026-12-17/p5_2.mp3",
       "blank_no": null,
       "reserve_id": null
     },
@@ -92,7 +92,7 @@
           "meaning": "만료되다"
         }
       ],
-      "audio": null,
+      "audio": "audio/2026-12-17/p5_3.mp3",
       "blank_no": null,
       "reserve_id": null
     },
@@ -123,7 +123,7 @@
           "meaning": "급증, 치솟음"
         }
       ],
-      "audio": null,
+      "audio": "audio/2026-12-17/p5_4.mp3",
       "blank_no": null,
       "reserve_id": null
     }
@@ -139,7 +139,7 @@
       "행사 일정:\n오전 9:00 - 오전 10:30: 토양 건강 소개 (101호)\n오전 10:45 - 오후 12:15: 직접 해보는 채소 심기 (야외 정원)\n오후 12:15 - 오후 1:30: 네트워킹 점심 식사 (구내식당)\n오후 1:30 - 오후 3:00: 해충 관리 전략 (102호)",
       "등록비는 참가자당 25달러이며, 모든 교육 자료, 도구 및 점심 식사가 포함됩니다. 모든 참가자는 각자의 작업용 장갑을 지참할 것이 권장됩니다. 등록된 개인은 행사 이틀 전까지 전액 환급을 요청할 수 있습니다. 자리를 확보하시려면 5월 15일까지 저희 웹사이트를 통해 온라인으로 등록해 주십시오."
     ],
-    "passage_audio": null,
+    "passage_audio": "audio/2026-12-17/passage.mp3",
     "voice": "en-CA-ClaraNeural",
     "questions": [
       {
@@ -169,7 +169,7 @@
             "meaning": "필수적인"
           }
         ],
-        "audio": null,
+        "audio": "audio/2026-12-17/p7_1.mp3",
         "blank_no": null,
         "reserve_id": null
       },
@@ -200,7 +200,7 @@
             "meaning": "전략, 방안"
           }
         ],
-        "audio": null,
+        "audio": "audio/2026-12-17/p7_2.mp3",
         "blank_no": null,
         "reserve_id": null
       },
@@ -231,7 +231,7 @@
             "meaning": "환급, 변제"
           }
         ],
-        "audio": null,
+        "audio": "audio/2026-12-17/p7_3.mp3",
         "blank_no": null,
         "reserve_id": null
       }
@@ -242,182 +242,182 @@
     {
       "id": "2026-12-17_cv_1",
       "part": "conversation",
-      "question": "Do you want to ------- a movie after dinner?",
+      "question": "Do you want to ------- around the neighborhood garden this weekend?",
       "options": [
-        "listen",
-        "read",
-        "watch",
-        "cook"
+        "strolls",
+        "strolled",
+        "stroll",
+        "strolling"
       ],
       "answer_index": 2,
-      "completed_sentence": "Do you want to watch a movie after dinner?",
+      "completed_sentence": "Do you want to stroll around the neighborhood garden this weekend?",
       "formula": "Do you want to + R",
       "category": "Do you want to + R",
-      "translation": "저녁 먹고 영화 볼래요?",
-      "explanation": "영화를 본다는 뜻은 watch a movie로 표현한다.",
-      "wrong_tip": "listen은 소리를 듣는다는 뜻이고 뒤에 to가 필요하다.",
+      "translation": "이번 주말에 동네 정원을 산책하고 싶어요?",
+      "explanation": "Do you want to 다음에는 동사원형이 와야 한다.",
+      "wrong_tip": "strolled는 과거형 또는 과거분사이므로 to 뒤에 올 수 없다.",
       "vocab": [
         {
-          "word": "watch",
-          "meaning": "보다"
+          "word": "stroll",
+          "meaning": "산책하다"
         },
         {
-          "word": "funny",
-          "meaning": "재미있는"
+          "word": "neighborhood",
+          "meaning": "동네, 이웃"
         }
       ],
-      "audio": null,
+      "audio": "audio/2026-12-17/cv_1.mp3",
       "blank_no": null,
-      "reserve_id": "reserve_cv_6",
+      "reserve_id": null,
       "pattern_id": 6,
       "theme": "family",
-      "situation_ko": "저녁을 먹으며 가족에게 영화를 보자고 제안하는 상황",
-      "sample_reply": "Sure. Let's find something funny.",
-      "sample_reply_audio": null
+      "situation_ko": "주말에 가족들과 함께 집 근처 정원을 산책할지 배우자에게 물어보는 상황",
+      "sample_reply": "Sounds lovely. I need some fresh air anyway.",
+      "sample_reply_audio": "audio/2026-12-17/cv_1_reply.mp3"
     },
     {
       "id": "2026-12-17_cv_2",
       "part": "conversation",
-      "question": "Have you ever ------- to Jeju Island?",
+      "question": "------- check in your bags at the counter?",
       "options": [
-        "been",
-        "be",
-        "being",
-        "was"
+        "Have you gonna",
+        "Do you gonna",
+        "Are you gonna",
+        "Will you gonna"
       ],
-      "answer_index": 0,
-      "completed_sentence": "Have you ever been to Jeju Island?",
-      "formula": "Have you ever + p.p.",
-      "category": "Have you ever + p.p.",
-      "translation": "제주도에 가 본 적 있어요?",
-      "explanation": "Have you ever 뒤에는 과거분사(p.p.)가 와서 경험을 묻는다.",
-      "wrong_tip": "was는 과거형이라 have와 함께 현재완료를 만들 수 없다.",
+      "answer_index": 2,
+      "completed_sentence": "Are you gonna check in your bags at the counter?",
+      "formula": "Are you gonna + R",
+      "category": "Are you gonna + R",
+      "translation": "카운터에서 가방을 맡길 건가요?",
+      "explanation": "미래의 계획을 물을 때 Are you gonna + 동사원형 구문을 사용한다. gonna는 going to의 구어체다.",
+      "wrong_tip": "Do you gonna는 조동사 do와 gonna를 함께 쓰므로 문법적으로 올바르지 않다.",
       "vocab": [
         {
-          "word": "ever",
-          "meaning": "한 번이라도"
+          "word": "check in",
+          "meaning": "수하물을 맡기다"
         },
         {
-          "word": "island",
-          "meaning": "섬"
+          "word": "counter",
+          "meaning": "카운터, 접수처"
         }
       ],
-      "audio": null,
+      "audio": "audio/2026-12-17/cv_2.mp3",
       "blank_no": null,
-      "reserve_id": "reserve_cv_4",
-      "pattern_id": 4,
+      "reserve_id": null,
+      "pattern_id": 7,
       "theme": "travel",
-      "situation_ko": "휴가지를 고르면서 친구에게 제주도에 가 본 적이 있는지 묻는 상황",
-      "sample_reply": "Yes, I went there with my family last summer.",
-      "sample_reply_audio": null
+      "situation_ko": "공항에서 친구에게 수하물을 체크인할 것인지 묻는 상황",
+      "sample_reply": "No, I only have a small carry-on bag with me.",
+      "sample_reply_audio": "audio/2026-12-17/cv_2_reply.mp3"
     },
     {
       "id": "2026-12-17_cv_3",
       "part": "conversation",
-      "question": "Do you know where ------- the extra printer paper?",
+      "question": "Did you ------- the meeting with our new vendor this morning?",
       "options": [
-        "do they keep",
-        "they keep",
-        "they keeping",
-        "keep they"
+        "replace",
+        "refuse",
+        "reschedule",
+        "renovate"
       ],
-      "answer_index": 1,
-      "completed_sentence": "Do you know where they keep the extra printer paper?",
-      "formula": "Do you know + Wh- + S + V",
-      "category": "Do you know + Wh- + S + V",
-      "translation": "여분의 프린터 용지를 어디에 두는지 아세요?",
-      "explanation": "Do you know 뒤의 의문사절은 주어 + 동사 순서로 쓴다.",
-      "wrong_tip": "do they keep은 직접 물을 때 쓰는 의문문 어순이라 Do you know 뒤에는 올 수 없다.",
+      "answer_index": 2,
+      "completed_sentence": "Did you reschedule the meeting with our new vendor this morning?",
+      "formula": "Did you + R",
+      "category": "Did you + R",
+      "translation": "오늘 아침에 새 납품업체와의 회의 일정을 조정했나요?",
+      "explanation": "과거 행위에 대해 물을 때는 Did you 뒤에 동사원형을 쓴다. 문맥상 일정을 변경했는지 묻는 reschedule이 가장 자연스럽다.",
+      "wrong_tip": "renovate는 건물 등을 개조한다는 뜻이므로 회의 일정과 어울리지 않는다.",
       "vocab": [
         {
-          "word": "extra",
-          "meaning": "여분의"
+          "word": "reschedule",
+          "meaning": "일정을 변경하다"
         },
         {
-          "word": "cabinet",
-          "meaning": "수납장"
+          "word": "vendor",
+          "meaning": "납품업체, 판매업체"
         }
       ],
-      "audio": null,
+      "audio": "audio/2026-12-17/cv_3.mp3",
       "blank_no": null,
-      "reserve_id": "reserve_cv_5",
-      "pattern_id": 5,
+      "reserve_id": null,
+      "pattern_id": 9,
       "theme": "work",
-      "situation_ko": "복사 용지가 떨어져서 동료에게 여분이 있는 곳을 묻는 상황",
-      "sample_reply": "It's in the cabinet next to the copier.",
-      "sample_reply_audio": null
+      "situation_ko": "동료에게 오늘 아침에 거래처와의 미팅 일정을 변경했는지 확인하는 상황",
+      "sample_reply": "Yes, I moved it to three o'clock in the afternoon.",
+      "sample_reply_audio": "audio/2026-12-17/cv_3_reply.mp3"
     },
     {
       "id": "2026-12-17_cv_4",
       "part": "conversation",
-      "question": "Do you want me to ------- the table before dinner?",
+      "question": "Have you ever ------- to turn off the lights before leaving home?",
       "options": [
-        "pour",
-        "set",
-        "cook",
-        "fold"
+        "forgotten",
+        "forgets",
+        "forget",
+        "forgetting"
       ],
-      "answer_index": 1,
-      "completed_sentence": "Do you want me to set the table before dinner?",
-      "formula": "Do you want me to + R",
-      "category": "Do you want me to + R",
-      "translation": "저녁 먹기 전에 내가 상을 차릴까요?",
-      "explanation": "식탁에 그릇과 수저를 놓는다는 뜻은 set the table로 표현한다.",
-      "wrong_tip": "cook은 음식을 요리한다는 뜻이라 the table과 함께 쓸 수 없다.",
+      "answer_index": 0,
+      "completed_sentence": "Have you ever forgotten to turn off the lights before leaving home?",
+      "formula": "Have you ever + p.p.",
+      "category": "Have you ever + p.p.",
+      "translation": "집을 나가기 전에 전등 끄는 것을 잊어버린 적이 있나요?",
+      "explanation": "경험을 묻는 Have you ever 구문 뒤에는 과거분사(p.p.) 형태가 와야 한다.",
+      "wrong_tip": "forget은 동사원형이므로 현재완료 형태를 만드는 p.p. 자리에 올 수 없다.",
       "vocab": [
         {
-          "word": "set the table",
-          "meaning": "상을 차리다"
+          "word": "forgotten",
+          "meaning": "잊어버린 (forget의 과거분사)"
         },
         {
-          "word": "almost",
-          "meaning": "거의"
+          "word": "turn off",
+          "meaning": "(스위치 등을) 끄다"
         }
       ],
-      "audio": null,
+      "audio": "audio/2026-12-17/cv_4.mp3",
       "blank_no": null,
-      "reserve_id": "reserve_cv_1",
-      "pattern_id": 1,
+      "reserve_id": null,
+      "pattern_id": 4,
       "theme": "family",
-      "situation_ko": "저녁을 요리하는 배우자에게 그릇과 수저를 대신 놓겠다고 제안하는 상황",
-      "sample_reply": "Yes, please. The food is almost ready.",
-      "sample_reply_audio": null
+      "situation_ko": "부모님이 자녀에게 전기를 아끼기 위해 조명을 끄는 것을 잊은 적이 있는지 묻는 상황",
+      "sample_reply": "No, I always double-check the switches every time.",
+      "sample_reply_audio": "audio/2026-12-17/cv_4_reply.mp3"
     },
     {
       "id": "2026-12-17_cv_5",
       "part": "conversation",
-      "question": "Are you still ------- on the budget report?",
+      "question": "------- you finished the project so quickly?",
       "options": [
-        "work",
-        "worked",
-        "working",
-        "works"
+        "Why did",
+        "What time",
+        "How long",
+        "How come"
       ],
-      "answer_index": 2,
-      "completed_sentence": "Are you still working on the budget report?",
-      "formula": "Are you still + V-ing·형용사",
-      "category": "Are you still + V-ing·형용사",
-      "translation": "아직 예산 보고서 작업 중이에요?",
-      "explanation": "Are you still 뒤에 동사의 -ing형이 오면 '아직 ~하는 중이에요?'라는 뜻이 된다.",
-      "wrong_tip": "work는 be동사 are 바로 뒤에 올 수 없는 동사원형이다.",
+      "answer_index": 3,
+      "completed_sentence": "How come you finished the project so quickly?",
+      "formula": "How come + S + V",
+      "category": "How come + S + V",
+      "translation": "어째서 당신은 프로젝트를 그렇게 빨리 끝냈나요?",
+      "explanation": "How come 뒤에는 의문문 어순이 아니라 주어와 동사(S+V) 어순이 따른다.",
+      "wrong_tip": "Why did 뒤에는 주어와 동사원형이 와야 하므로 과거동사 finished가 바로 오는 구조와 맞지 않는다.",
       "vocab": [
         {
-          "word": "budget",
-          "meaning": "예산"
+          "word": "quickly",
+          "meaning": "빨리, 신속히"
         },
         {
-          "word": "almost",
-          "meaning": "거의"
+          "word": "finished",
+          "meaning": "끝마친"
         }
       ],
-      "audio": null,
+      "audio": "audio/2026-12-17/cv_5.mp3",
       "blank_no": null,
-      "reserve_id": "reserve_cv_10",
-      "pattern_id": 10,
+      "reserve_id": null,
+      "pattern_id": 2,
       "theme": "work",
-      "situation_ko": "늦게까지 남아 있는 동료에게 아직 보고서 작업 중인지 묻는 상황",
-      "sample_reply": "Yes, but I'm almost done.",
-      "sample_reply_audio": null
+      "situation_ko": "프로젝트 진행이 예상보다 일찍 끝나서 동료에게 이유를 묻는 상황",
+      "sample_reply": "Our team worked together really well to get it done fast.",
+      "sample_reply_audio": "audio/2026-12-17/cv_5_reply.mp3"
     }
   ]
 }
