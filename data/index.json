@@ -2,6 +2,14 @@
   "schema_version": 1,
   "days": [
     {
+      "date": "2026-12-20",
+      "day_index": 6,
+      "part5": 4,
+      "reading_part": "part6",
+      "reading": 4,
+      "conversation": 5
+    },
+    {
       "date": "2026-12-19",
       "day_index": 5,
       "part5": 4,

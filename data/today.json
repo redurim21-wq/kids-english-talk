@@ -1,269 +1,238 @@
 {
   "schema_version": 1,
-  "date": "2026-12-18",
-  "day_index": 4,
+  "date": "2026-12-19",
+  "day_index": 5,
   "part5": [
     {
-      "id": "2026-12-18_p5_1",
+      "id": "2026-12-19_p5_1",
       "part": "part5",
-      "question": "The technician ------- fixed the network issue yesterday received praise from the manager.",
+      "question": "Employees should ------- their computers before leaving the office to allow security updates.",
       "options": [
-        "whose",
-        "which",
-        "whom",
-        "who"
+        "restarts",
+        "restarting",
+        "restart",
+        "restarted"
       ],
-      "answer_index": 3,
-      "completed_sentence": "The technician who fixed the network issue yesterday received praise from the manager.",
-      "formula": "선행사(사람 명사) + who + V",
-      "category": "관계사",
-      "translation": "어제 네트워크 문제를 해결한 기술자는 관리자로부터 칭찬을 받았다.",
-      "explanation": "선행사가 사람 명사인 The technician이고 빈칸 뒤에 동사 fixed가 이어지므로 주격 관계대명사 who가 들어가야 한다.",
-      "wrong_tip": "whom은 목적격 관계대명사이므로 뒤에 주어 없이 바로 동사가 오는 자리에 쓸 수 없다.",
+      "answer_index": 2,
+      "completed_sentence": "Employees should restart their computers before leaving the office to allow security updates.",
+      "formula": "조동사(should) + R",
+      "category": "조동사",
+      "translation": "직원들은 보안 업데이트가 진행되도록 퇴근하기 전에 컴퓨터를 재부팅해야 합니다.",
+      "explanation": "조동사 should 뒤에는 주어의 수와 시제에 상관없이 동사원형이 와야 한다.",
+      "wrong_tip": "restarted는 과거형 또는 과거분사이므로 조동사 뒤에 올 수 없다.",
       "vocab": [
         {
-          "word": "technician",
-          "meaning": "기술자"
+          "word": "restart",
+          "meaning": "재부팅하다, 다시 시작하다"
         },
         {
-          "word": "praise",
-          "meaning": "칭찬"
+          "word": "allow",
+          "meaning": "허용하다, 가능하게 하다"
         }
       ],
-      "audio": "audio/2026-12-18/p5_1.mp3",
+      "audio": "audio/2026-12-19/p5_1.mp3",
       "blank_no": null,
       "reserve_id": null
     },
     {
-      "id": "2026-12-18_p5_2",
+      "id": "2026-12-19_p5_2",
       "part": "part5",
-      "question": "Employees must ------- confidential company files in a secure location at all times.",
+      "question": "The express delivery package ------- at the main warehouse early tomorrow morning.",
       "options": [
-        "store",
-        "storing",
-        "storage",
-        "stored"
+        "will arrive",
+        "has arrived",
+        "arriving",
+        "arrived"
       ],
       "answer_index": 0,
-      "completed_sentence": "Employees must store confidential company files in a secure location at all times.",
-      "formula": "조동사(must) + R",
-      "category": "조동사",
-      "translation": "직원들은 기밀 회사 문서를 항상 안전한 장소에 보관해야 한다.",
-      "explanation": "조동사 must 뒤에는 주어의 수나 시제와 상관없이 동사원형이 와야 하므로 store가 정답이다.",
-      "wrong_tip": "storage는 명사이므로 조동사 must 바로 뒤에서 술어 동사 역할을 할 수 없다.",
-      "vocab": [
-        {
-          "word": "confidential",
-          "meaning": "기밀의"
-        },
-        {
-          "word": "secure",
-          "meaning": "안전한"
-        }
-      ],
-      "audio": "audio/2026-12-18/p5_2.mp3",
-      "blank_no": null,
-      "reserve_id": null
-    },
-    {
-      "id": "2026-12-18_p5_3",
-      "part": "part5",
-      "question": "Mr. Baker ------- the quarterly sales report yesterday afternoon after discovering an error.",
-      "options": [
-        "revises",
-        "will revise",
-        "has revised",
-        "revised"
-      ],
-      "answer_index": 3,
-      "completed_sentence": "Mr. Baker revised the quarterly sales report yesterday afternoon after discovering an error.",
-      "formula": "과거 시점 부사구(yesterday afternoon) + 과거 시제 V(revised)",
+      "completed_sentence": "The express delivery package will arrive at the main warehouse early tomorrow morning.",
+      "formula": "미래 시점 표현(tomorrow morning) + 미래시제(will + R)",
       "category": "시제",
-      "translation": "베이커 씨는 오류를 발견한 후 어제 오후에 분기별 매출 보고서를 수정했다.",
-      "explanation": "문장 안에 명백한 과거 시점을 나타내는 yesterday afternoon이 있으므로 단순 과거 시제인 revised가 와야 한다.",
-      "wrong_tip": "has revised는 현재완료 시제로 과거의 특정한 시점을 나타내는 부사구와 함께 쓰일 수 없다.",
+      "translation": "특급 배송 화물은 내일 아침 일찍 중앙 창고에 도착할 것입니다.",
+      "explanation": "문장 끝에 미래 시점을 나타내는 tomorrow morning이 있으므로 미래시제 동사인 will arrive가 정답이다.",
+      "wrong_tip": "arrived는 과거 시점이 명확할 때 사용하는 과거시제이므로 미래 시간 표현과 어울리지 않는다.",
       "vocab": [
         {
-          "word": "revise",
-          "meaning": "수정하다"
+          "word": "express",
+          "meaning": "특급의, 급행의"
         },
         {
-          "word": "quarterly",
-          "meaning": "분기의, 분기별의"
+          "word": "warehouse",
+          "meaning": "창고"
         }
       ],
-      "audio": "audio/2026-12-18/p5_3.mp3",
+      "audio": "audio/2026-12-19/p5_2.mp3",
       "blank_no": null,
       "reserve_id": null
     },
     {
-      "id": "2026-12-18_p5_4",
+      "id": "2026-12-19_p5_3",
       "part": "part5",
-      "question": "Dr. Green will deliver an informative ------- on environmental protection next Monday morning.",
+      "question": "Every new employee ------- required to attend the orientation session on Monday morning.",
       "options": [
-        "permission",
-        "instrument",
-        "reduction",
-        "lecture"
+        "be",
+        "were",
+        "is",
+        "are"
       ],
-      "answer_index": 3,
-      "completed_sentence": "Dr. Green will deliver an informative lecture on environmental protection next Monday morning.",
-      "formula": "형용사(informative) + 명사(lecture)",
-      "category": "어휘",
-      "translation": "그린 박사는 다음 주 월요일 아침에 환경 보호에 관한 유익한 강의를 할 예정이다.",
-      "explanation": "동사 deliver와 어울려 '유익한 강의를 하다'라는 자연스러운 문맥을 만드는 명사 lecture가 정답이다.",
-      "wrong_tip": "permission은 '허가'라는 뜻으로 deliver와 결합해 연설이나 강연을 한다는 문맥을 만들지 못한다.",
+      "answer_index": 2,
+      "completed_sentence": "Every new employee is required to attend the orientation session on Monday morning.",
+      "formula": "Every + 단수명사(employee) + 단수동사(is)",
+      "category": "수일치",
+      "translation": "모든 신입 사원은 월요일 아침에 오리엔테이션 세션에 참석해야 합니다.",
+      "explanation": "Every 뒤에는 단수 명사(employee)가 오며 전체가 단수 취급되므로 단수 동사인 is가 와야 한다.",
+      "wrong_tip": "are는 복수 동사이므로 단수 주어 뒤에 올 수 없다.",
       "vocab": [
         {
-          "word": "deliver",
-          "meaning": "(강의·연설을) 하다, 배달하다"
+          "word": "attend",
+          "meaning": "참석하다"
         },
         {
-          "word": "informative",
-          "meaning": "유익한, 정보를 주는"
+          "word": "orientation",
+          "meaning": "오리엔테이션, 예비 교육"
         }
       ],
-      "audio": "audio/2026-12-18/p5_4.mp3",
+      "audio": "audio/2026-12-19/p5_3.mp3",
+      "blank_no": null,
+      "reserve_id": null
+    },
+    {
+      "id": "2026-12-19_p5_4",
+      "part": "part5",
+      "question": "The hotel offers a free shuttle service for the convenience of its -------.",
+      "options": [
+        "vehicles",
+        "guests",
+        "instruments",
+        "recipes"
+      ],
+      "answer_index": 1,
+      "completed_sentence": "The hotel offers a free shuttle service for the convenience of its guests.",
+      "formula": "문맥상 적절한 명사 어휘 선택",
+      "category": "어휘",
+      "translation": "호텔은 투숙객의 편의를 위해 무료 셔틀 서비스를 제공합니다.",
+      "explanation": "호텔에서 셔틀 서비스 편의를 제공받는 주체는 투숙객이므로 사람 명사인 guests가 문맥상 자연스럽다.",
+      "wrong_tip": "vehicles는 '차량'이라는 뜻으로 셔틀 서비스 혜택을 받는 주체로 어울리지 않는다.",
+      "vocab": [
+        {
+          "word": "convenience",
+          "meaning": "편의, 편리"
+        },
+        {
+          "word": "guest",
+          "meaning": "투숙객, 손님"
+        }
+      ],
+      "audio": "audio/2026-12-19/p5_4.mp3",
       "blank_no": null,
       "reserve_id": null
     }
   ],
   "reading_set": {
-    "part": "part6",
-    "doc_type": "일정 변경 통보",
-    "topic": "Adjustment to Software Training Schedule",
-    "passage_title": "Notice of Training Schedule Adjustment",
-    "passage_text": "Please note that the upcoming data management training session originally planned for Thursday morning has been moved to Friday afternoon. The lead instructor, Mr. Alan Moore, [[1]] an unexpected travel conflict and requested this sudden adjustment.\n\nThe new session will be held in Conference Room 402 from 2:00 P.M. to 5:00 P.M. instead. [[2]] [[3]] you are unable to attend at the revised time, video recordings will be provided.\n\nTo access the online learning portal, employees must enter their identification number. Please [[4]] that all background materials are downloaded prior to the session. Thank you for your continued understanding and cooperation with this matter.",
+    "part": "part7",
+    "doc_type": "영수증 또는 쿠폰",
+    "topic": "Oakridge Store Receipt and Discount Offer",
+    "passage_title": "Oakridge Home Appliance Store Store Receipt",
+    "passage_text": "Oakridge Home Appliance Store\n104 Main Street, Cityville\nReceipt Number: #84920\nDate: October 14\nCustomer Name: Robert Vance\nItems Purchased:\n- Compact Microwave Oven: $120.00\n- Stainless Steel Electric Kettle: $35.00\nSubtotal: $155.00\nTax (8%): $12.40\nTotal Amount Paid: $167.40\nPayment Method: Credit Card\n\nThank you for shopping at Oakridge Home Appliance Store. As a valued customer, you are eligible for a special discount. Bring this receipt during your next visit to receive a 15 percent discount on any single kitchen appliance priced over $50. This special offer remains valid through November 30.\n\nTo claim your discount, please show this paper receipt to the cashier before making your payment. This offer cannot be combined with other store discounts, clearance items, or gift card purchases. For further details about store operating hours or product return policies, please visit our official website at www.oakridgeappliances.com.",
     "passage_paragraphs_ko": [
-      "목요일 오전에 원래 계획되었던 데이터 관리 교육 세션이 금요일 오후로 이동되었음을 알려드립니다. 주강사인 Alan Moore 씨가 예상치 못한 출장 일정 겹침을 겪어 이러한 갑작스러운 조정을 요청했습니다.",
-      "새로운 세션은 대신 402호 회의실에서 오후 2시부터 5시까지 진행됩니다. 등록된 모든 직원은 그에 따라 개인 일정을 업데이트해야 합니다. 수정된 시간에 참석할 수 없는 경우, 녹화 영상이 제공될 예정입니다.",
-      "온라인 학습 포털에 접속하려면 직원들은 사번을 입력해야 합니다. 세션 전에 모든 배경 자료를 반드시 다운로드해 주시기 바랍니다. 이 사안에 대한 지속적인 양해와 협조에 감사드립니다."
+      "오크리지 가전제품 매장\n시티빌 메인 스트리트 104\n영수증 번호: #84920\n날짜: 10월 14일\n고객명: 로버트 밴스\n구매 항목:\n- 소형 전자레인지: $120.00\n- 스테인리스 전기주전자: $35.00\n소계: $155.00\n세금 (8%): $12.40\n총 결제 금액: $167.40\n결제 수단: 신용카드",
+      "오크리지 가전제품 매장에서 쇼핑해 주셔서 감사합니다. 소중한 고객으로서 귀하는 특별 할인 혜택을 받으실 수 있습니다. 다음 방문 시 이 영수증을 지참하시면 50달러가 넘는 단일 주방 가전제품 1개에 대해 15퍼센트 할인을 받으실 수 있습니다. 이 특별 혜택은 11월 30일까지 유효합니다.",
+      "할인을 적용받으시려면 결제하기 전에 이 종이 영수증을 계산원에게 보여 주십시오. 이 혜택은 다른 매장 할인, 창고 정리 상품 또는 상품권 구매와 중복 적용될 수 없습니다. 매장 영업시간이나 제품 환불 정책에 대한 자세한 내용은 공식 웹사이트(www.oakridgeappliances.com)를 방문해 주십시오."
     ],
-    "passage_audio": "audio/2026-12-18/passage.mp3",
-    "voice": "en-AU-NatashaNeural",
+    "passage_audio": "audio/2026-12-19/passage.mp3",
+    "voice": "en-US-AvaNeural",
     "questions": [
       {
-        "id": "2026-12-18_p6_1",
-        "part": "part6",
-        "question": "The lead instructor, Mr. Alan Moore, ------- an unexpected travel conflict and requested this sudden adjustment.",
+        "id": "2026-12-19_p7_1",
+        "part": "part7",
+        "question": "What is the main purpose of the document?",
         "options": [
-          "facing",
-          "have faced",
-          "face",
-          "faces"
-        ],
-        "answer_index": 3,
-        "completed_sentence": "The lead instructor, Mr. Alan Moore, faces an unexpected travel conflict and requested this sudden adjustment.",
-        "formula": "S(3인칭 단수) + V(단수 동사)",
-        "category": "수일치",
-        "translation": "주강사인 Alan Moore 씨가 예상치 못한 출장 일정 겹침을 겪어 이러한 갑작스러운 조정을 요청했습니다.",
-        "explanation": "문장의 주어가 3인칭 단수 명사구인 'The lead instructor, Mr. Alan Moore'이므로 단수 동사인 faces가 알맞다.",
-        "wrong_tip": "face는 주어가 복수이거나 1·2인칭일 때 사용하는 복수형 동사이므로 단수 주어 뒤에 올 수 없다.",
-        "vocab": [
-          {
-            "word": "conflict",
-            "meaning": "충돌, 겹침"
-          },
-          {
-            "word": "adjustment",
-            "meaning": "수정, 조정"
-          }
-        ],
-        "audio": "audio/2026-12-18/p6_1.mp3",
-        "blank_no": 1,
-        "reserve_id": null
-      },
-      {
-        "id": "2026-12-18_p6_2",
-        "part": "part6",
-        "question": "-------",
-        "options": [
-          "A detailed quarterly report was sent to the director.",
-          "The training program was canceled permanently.",
-          "Guest speakers will receive parking discounts upon arrival.",
-          "All registered employees must update their personal calendars accordingly."
-        ],
-        "answer_index": 3,
-        "completed_sentence": "All registered employees must update their personal calendars accordingly.",
-        "formula": "앞뒤 문맥과 지시어·연결어의 일치",
-        "category": "문장 고르기",
-        "translation": "등록된 모든 직원은 그에 따라 개인 일정을 업데이트해야 합니다.",
-        "explanation": "앞 문장에서 교육의 변경된 시간과 장소를 알렸으므로, 직원들에게 일정을 변경하라고 당부하는 문장이 흐름상 가장 자연스럽다.",
-        "wrong_tip": "The training program was canceled permanently는 교육이 영구 취소된 것이 아니라 일정만 변경되어 진행되므로 문맥상 사실과 맞지 않다.",
-        "vocab": [
-          {
-            "word": "accordingly",
-            "meaning": "그에 맞춰, 따라서"
-          },
-          {
-            "word": "calendar",
-            "meaning": "일정표, 달력"
-          }
-        ],
-        "audio": "audio/2026-12-18/p6_2.mp3",
-        "blank_no": 2,
-        "reserve_id": null
-      },
-      {
-        "id": "2026-12-18_p6_3",
-        "part": "part6",
-        "question": "------- you are unable to attend at the revised time, video recordings will be provided.",
-        "options": [
-          "If",
-          "Without",
-          "Unless",
-          "During"
+          "To provide a purchase receipt and announce a future discount",
+          "To clarify the shipment details of an online order",
+          "To request feedback on a recent home renovation project",
+          "To announce the grand opening of a new electronic store"
         ],
         "answer_index": 0,
-        "completed_sentence": "If you are unable to attend at the revised time, video recordings will be provided.",
-        "formula": "접속사 + S + V, S + V",
-        "category": "전치사/접속사",
-        "translation": "수정된 시간에 참석할 수 없는 경우, 녹화 영상이 제공될 예정입니다.",
-        "explanation": "빈칸 뒤에 주어(you)와 동사(are)를 갖춘 완전한 절이 이어지므로 접속사가 와야 하며, 조건의 의미를 나타내는 If가 문맥에 맞다.",
-        "wrong_tip": "During은 뒤에 명사구가 오는 전치사이므로 절을 이끌 수 없다.",
+        "completed_sentence": "Thank you for shopping at Oakridge Home Appliance Store. As a valued customer, you are eligible for a special discount.",
+        "formula": "목적 문제 → 구매 내역 정보 및 할인 혜택 안내 문장 찾기",
+        "category": "목적·주제",
+        "translation": "이 문서의 주요 목적은 무엇인가?",
+        "explanation": "지문은 구매 영수증 내역을 명시함과 동시에 다음 방문 시 사용할 수 있는 15% 할인 혜택을 안내하고 있으므로 구매 영수증 제공 및 향후 할인 안내가 정답이다.",
+        "wrong_tip": "온라인 주문의 배송 상세 정보를 명확히 한다는 내용은 본문 내용과 관련이 없다.",
         "vocab": [
           {
-            "word": "unable",
-            "meaning": "할 수 없는"
+            "word": "eligible",
+            "meaning": "자격이 있는"
           },
           {
-            "word": "revised",
-            "meaning": "수정된, 변경된"
+            "word": "appliance",
+            "meaning": "가전제품"
           }
         ],
-        "audio": "audio/2026-12-18/p6_3.mp3",
-        "blank_no": 3,
+        "audio": "audio/2026-12-19/p7_1.mp3",
+        "blank_no": null,
         "reserve_id": null
       },
       {
-        "id": "2026-12-18_p6_4",
-        "part": "part6",
-        "question": "Please ------- that all background materials are downloaded prior to the session.",
+        "id": "2026-12-19_p7_2",
+        "part": "part7",
+        "question": "How much did Robert Vance pay in total for his purchase?",
         "options": [
-          "permit",
-          "accept",
-          "ensure",
-          "create"
+          "$155.00",
+          "$182.40",
+          "$120.00",
+          "$167.40"
         ],
-        "answer_index": 2,
-        "completed_sentence": "Please ensure that all background materials are downloaded prior to the session.",
-        "formula": "동사 + that절(명사절 목적어)",
-        "category": "어휘",
-        "translation": "세션 전에 모든 배경 자료를 반드시 다운로드해 주시기 바랍니다.",
-        "explanation": "that절의 내용을 반드시 확실하게 해 달라고 당부하는 문맥이므로 '확실히 하다, 반드시 ~하게 하다'라는 뜻의 ensure가 알맞다.",
-        "wrong_tip": "permit은 주로 목적어와 to부정사를 취해 '허가하다'라는 뜻을 나타내므로 자료 다운로드를 확인하라는 문맥에 어울리지 않는다.",
+        "answer_index": 3,
+        "completed_sentence": "Total Amount Paid: $167.40",
+        "formula": "세부 정보 문제 → Total Amount Paid 금액 수치 확인하기",
+        "category": "세부 정보",
+        "translation": "로버트 밴스는 구매를 위해 총 얼마를 결제했는가?",
+        "explanation": "영수증 하단의 Total Amount Paid 항목에 $167.40가 정확히 기술되어 있으므로 $167.40가 정답이다.",
+        "wrong_tip": "$155.00는 세금이 합산되기 전의 소계(Subtotal) 금액이므로 오답이다.",
         "vocab": [
           {
-            "word": "ensure",
-            "meaning": "반드시 ~하게 하다, 확실히 하다"
+            "word": "purchased",
+            "meaning": "구매한"
           },
           {
-            "word": "prior to",
-            "meaning": "~ 이전에"
+            "word": "subtotal",
+            "meaning": "소계"
           }
         ],
-        "audio": "audio/2026-12-18/p6_4.mp3",
-        "blank_no": 4,
+        "audio": "audio/2026-12-19/p7_2.mp3",
+        "blank_no": null,
+        "reserve_id": null
+      },
+      {
+        "id": "2026-12-19_p7_3",
+        "part": "part7",
+        "question": "According to the document, what condition must be met to use the discount offer?",
+        "options": [
+          "The item must be purchased on a weekend.",
+          "The total purchase amount must exceed $200.",
+          "The item must be bought using a gift card.",
+          "The customer must show the paper receipt to the cashier before payment."
+        ],
+        "answer_index": 3,
+        "completed_sentence": "To claim your discount, please show this paper receipt to the cashier before making your payment.",
+        "formula": "세부 정보 문제 → To claim your discount 구문 뒤 조건 확인하기",
+        "category": "세부 정보",
+        "translation": "문서에 따르면 할인 혜택을 이용하기 위해 어떤 조건을 충족해야 하는가?",
+        "explanation": "세 번째 문단에서 할인을 받으려면 결제 전 계산원에게 종이 영수증을 제시해야 한다고 분명히 설명하고 있다.",
+        "wrong_tip": "상품권(gift card) 구매 시에는 할인이 적용되지 않는다고 명시되어 있으므로 상품권으로 구매해야 한다는 보기는 오답이다.",
+        "vocab": [
+          {
+            "word": "claim",
+            "meaning": "청구하다, 요구하다"
+          },
+          {
+            "word": "cashier",
+            "meaning": "계산원"
+          }
+        ],
+        "audio": "audio/2026-12-19/p7_3.mp3",
+        "blank_no": null,
         "reserve_id": null
       }
     ],
@@ -271,184 +240,184 @@
   },
   "conversation": [
     {
-      "id": "2026-12-18_cv_1",
+      "id": "2026-12-19_cv_1",
       "part": "conversation",
-      "question": "------- where Mom hid the birthday present?",
+      "question": "When did you ------- the new bookshelf in the study?",
       "options": [
-        "How long",
-        "Why did",
-        "Do you know",
-        "What time"
+        "paint",
+        "relocate",
+        "assemble",
+        "disassemble"
       ],
       "answer_index": 2,
-      "completed_sentence": "Do you know where Mom hid the birthday present?",
-      "formula": "Do you know + Wh- + S + V",
-      "category": "Do you know + Wh- + S + V",
-      "translation": "엄마가 생일 선물을 어디에 숨기셨는지 아시나요?",
-      "explanation": "Do you know 뒤에 의문사(where), 주어(Mom), 동사(hid)가 이어지는 간접의문문 구문이다.",
-      "wrong_tip": "Why did는 뒤에 동사원형이 와야 하므로 과거동사 hid와 어순이 맞지 않는다.",
+      "completed_sentence": "When did you assemble the new bookshelf in the study?",
+      "formula": "When did you + R",
+      "category": "When did you + R",
+      "translation": "서재에 있는 새 책장은 언제 조립했어요?",
+      "explanation": "When did you 뒤에는 동사원형이 온다. 문맥상 책장을 새로 조립한 시점을 묻는 assemble이 가장 적절하다.",
+      "wrong_tip": "disassemble은 해체하다라는 뜻이므로 새 가구를 서재에 놓은 상황과 어울리지 않는다.",
       "vocab": [
         {
-          "word": "hide",
-          "meaning": "숨기다"
+          "word": "assemble",
+          "meaning": "조립하다"
         },
         {
-          "word": "present",
-          "meaning": "선물"
+          "word": "study",
+          "meaning": "서재"
         }
       ],
-      "audio": "audio/2026-12-18/cv_1.mp3",
+      "audio": "audio/2026-12-19/cv_1.mp3",
       "blank_no": null,
       "reserve_id": null,
-      "pattern_id": 5,
+      "pattern_id": 3,
       "theme": "family",
-      "situation_ko": "동생에게 엄마가 생일 선물을 어디에 숨겨두셨는지 아냐고 물어보는 상황",
-      "sample_reply": "I think she put it inside her closet.",
-      "sample_reply_audio": "audio/2026-12-18/cv_1_reply.mp3"
+      "situation_ko": "서재에 새로 놓인 책장을 보고 배우자에게 언제 직접 조립했는지 묻는 상황",
+      "sample_reply": "I put it together yesterday evening while you were out.",
+      "sample_reply_audio": "audio/2026-12-19/cv_1_reply.mp3"
     },
     {
-      "id": "2026-12-18_cv_2",
+      "id": "2026-12-19_cv_2",
       "part": "conversation",
-      "question": "Do you want to ------- the local night market tonight?",
+      "question": "How was your ------- in Chicago during the winter conference?",
       "options": [
-        "repair",
-        "cancel",
-        "visit",
-        "borrow"
-      ],
-      "answer_index": 2,
-      "completed_sentence": "Do you want to visit the local night market tonight?",
-      "formula": "Do you want to + R",
-      "category": "Do you want to + R",
-      "translation": "오늘 밤에 현지 야시장에 들르고 싶으신가요?",
-      "explanation": "여행지에서 상대방에게 야시장 구경을 제안하는 상황이므로 visit이 가장 적합하다.",
-      "wrong_tip": "cancel은 장소 자체를 취소한다는 의미가 되므로 문맥상 어색하다.",
-      "vocab": [
-        {
-          "word": "local",
-          "meaning": "현지의"
-        },
-        {
-          "word": "market",
-          "meaning": "시장"
-        }
-      ],
-      "audio": "audio/2026-12-18/cv_2.mp3",
-      "blank_no": null,
-      "reserve_id": null,
-      "pattern_id": 6,
-      "theme": "travel",
-      "situation_ko": "여행지 동행에게 오늘 밤 로컬 야시장에 갈지 물어보는 상황",
-      "sample_reply": "Sure, I would love to try some local street food.",
-      "sample_reply_audio": "audio/2026-12-18/cv_2_reply.mp3"
-    },
-    {
-      "id": "2026-12-18_cv_3",
-      "part": "conversation",
-      "question": "Are you still ------- on the quarterly sales presentation?",
-      "options": [
-        "working",
-        "worked",
-        "works",
-        "work"
-      ],
-      "answer_index": 0,
-      "completed_sentence": "Are you still working on the quarterly sales presentation?",
-      "formula": "Are you still + V-ing",
-      "category": "Are you still + V-ing·형용사",
-      "translation": "아직 분기 매출 발표 자료를 작업하는 중인가요?",
-      "explanation": "Are you still 뒤에는 현재 진행 중인 동작을 나타내는 현재분사 V-ing 형태가 와야 한다.",
-      "wrong_tip": "work는 동사원형이므로 be동사 Are 뒤에 바로 연결될 수 없다.",
-      "vocab": [
-        {
-          "word": "quarterly",
-          "meaning": "분기별의"
-        },
-        {
-          "word": "presentation",
-          "meaning": "발표, 프레젠테이션"
-        }
-      ],
-      "audio": "audio/2026-12-18/cv_3.mp3",
-      "blank_no": null,
-      "reserve_id": null,
-      "pattern_id": 10,
-      "theme": "work",
-      "situation_ko": "직장 동료에게 아직 발표 자료를 작성 중인지 묻는 상황",
-      "sample_reply": "Yes, I need about twenty more minutes to wrap it up.",
-      "sample_reply_audio": "audio/2026-12-18/cv_3_reply.mp3"
-    },
-    {
-      "id": "2026-12-18_cv_4",
-      "part": "conversation",
-      "question": "------- you didn't eat any breakfast this morning?",
-      "options": [
-        "Why did",
-        "What time",
-        "How long",
-        "How come"
+        "stayed",
+        "stays",
+        "staying",
+        "stay"
       ],
       "answer_index": 3,
-      "completed_sentence": "How come you didn't eat any breakfast this morning?",
-      "formula": "How come + S + V",
-      "category": "How come + S + V",
-      "translation": "오늘 아침에 왜 아무것도 안 먹었어?",
-      "explanation": "How come은 일반 의문문과 달리 뒤에 평서문 어순(주어+동사)이 온다.",
-      "wrong_tip": "Why did 뒤에는 동사원형이 와야 하므로 부정 과거형 didn't와 함께 쓸 수 없다.",
+      "completed_sentence": "How was your stay in Chicago during the winter conference?",
+      "formula": "How was + 명사",
+      "category": "How was(were) + 명사",
+      "translation": "겨울 학술대회 기간 동안 시카고에서의 머무름은 어땠나요?",
+      "explanation": "소유격 your 뒤에는 명사가 와야 하므로 체류를 뜻하는 명사 stay가 들어간다.",
+      "wrong_tip": "stayed는 과거형 동사이므로 소유격 뒤에 올 수 없다.",
       "vocab": [
         {
-          "word": "breakfast",
-          "meaning": "아침 식사"
+          "word": "stay",
+          "meaning": "체류, 머무름"
         },
         {
-          "word": "stomachache",
-          "meaning": "복통"
+          "word": "conference",
+          "meaning": "학술대회, 회의"
         }
       ],
-      "audio": "audio/2026-12-18/cv_4.mp3",
+      "audio": "audio/2026-12-19/cv_2.mp3",
       "blank_no": null,
       "reserve_id": null,
-      "pattern_id": 2,
-      "theme": "family",
-      "situation_ko": "아침 식사를 건너뛴 가족 구성원에게 이유를 묻는 상황",
-      "sample_reply": "I had a slight stomachache when I woke up.",
-      "sample_reply_audio": "audio/2026-12-18/cv_4_reply.mp3"
+      "pattern_id": 8,
+      "theme": "travel",
+      "situation_ko": "시카고 출장 겸 여행을 마치고 돌아온 동료에게 체류 기간이 어땠는지 묻는 상황",
+      "sample_reply": "It was fantastic, though the weather was quite cold.",
+      "sample_reply_audio": "audio/2026-12-19/cv_2_reply.mp3"
     },
     {
-      "id": "2026-12-18_cv_5",
+      "id": "2026-12-19_cv_3",
       "part": "conversation",
-      "question": "How long does it take to ------- the summit of the mountain on foot?",
+      "question": "------- print out the updated schedule for the afternoon meeting?",
       "options": [
-        "reach",
-        "borrow",
-        "paint",
-        "forget"
+        "Are you going to",
+        "Have you tried to",
+        "Why do you",
+        "Do you want me to"
       ],
-      "answer_index": 0,
-      "completed_sentence": "How long does it take to reach the summit of the mountain on foot?",
-      "formula": "How long does it take to + R",
-      "category": "How long does it take to + R",
-      "translation": "걸어서 산 정상까지 도착하는 데 시간이 얼마나 걸리나요?",
-      "explanation": "산 정상에 도달하다라는 의미를 완성하려면 reach가 들어가는 것이 자연스럽다.",
-      "wrong_tip": "paint는 산 정상을 칠한다는 뜻이 되므로 의미상 통하지 않는다.",
+      "answer_index": 3,
+      "completed_sentence": "Do you want me to print out the updated schedule for the afternoon meeting?",
+      "formula": "Do you want me to + R",
+      "category": "Do you want me to + R",
+      "translation": "오후 회의를 위한 수정된 일정표를 제가 출력해 드릴까요?",
+      "explanation": "상대방을 위해 자신이 행동하겠다고 제안하는 질문 틀은 Do you want me to다. 답변의 gonna는 going to의 구어체 표현이다.",
+      "wrong_tip": "Are you going to는 상대방이 직접 출력할 것인지 묻는 표현이므로 내가 출력해 주겠다는 답변 형태와 어긋난다.",
       "vocab": [
         {
-          "word": "summit",
-          "meaning": "정상, 산꼭대기"
+          "word": "print out",
+          "meaning": "출력하다"
         },
         {
-          "word": "steady",
-          "meaning": "일정한, 꾸준한"
+          "word": "updated",
+          "meaning": "수정된, 최신의"
         }
       ],
-      "audio": "audio/2026-12-18/cv_5.mp3",
+      "audio": "audio/2026-12-19/cv_3.mp3",
+      "blank_no": null,
+      "reserve_id": null,
+      "pattern_id": 1,
+      "theme": "work",
+      "situation_ko": "오후 회의를 앞두고 동료에게 수정된 일정표를 대신 출력해 줄지 물어보는 상황",
+      "sample_reply": "Yes, please. I'm gonna need five copies right away.",
+      "sample_reply_audio": "audio/2026-12-19/cv_3_reply.mp3"
+    },
+    {
+      "id": "2026-12-19_cv_4",
+      "part": "conversation",
+      "question": "Have you ever ------- a surprise party for your parents at home?",
+      "options": [
+        "explained",
+        "organized",
+        "borrowed",
+        "refused"
+      ],
+      "answer_index": 1,
+      "completed_sentence": "Have you ever organized a surprise party for your parents at home?",
+      "formula": "Have you ever + p.p.",
+      "category": "Have you ever + p.p.",
+      "translation": "집에서 부모님을 위한 깜짝 파티를 준비해 본 적이 있나요?",
+      "explanation": "Have you ever 뒤에는 과거분사가 오며, 행사나 파티를 기획하고 준비했다는 의미로 organized가 올바르다.",
+      "wrong_tip": "borrowed는 물건을 빌리다라는 뜻이므로 파티를 목적어로 취하기에 자연스럽지 않다.",
+      "vocab": [
+        {
+          "word": "organize",
+          "meaning": "(행사 등을) 준비하다, 기획하다"
+        },
+        {
+          "word": "surprise party",
+          "meaning": "깜짝 파티"
+        }
+      ],
+      "audio": "audio/2026-12-19/cv_4.mp3",
+      "blank_no": null,
+      "reserve_id": null,
+      "pattern_id": 4,
+      "theme": "family",
+      "situation_ko": "집에서 부모님을 위한 깜짝 파티를 기획해 본 경험이 있는지 형제에게 묻는 상황",
+      "sample_reply": "Yes, I planned one for their wedding anniversary last year.",
+      "sample_reply_audio": "audio/2026-12-19/cv_4_reply.mp3"
+    },
+    {
+      "id": "2026-12-19_cv_5",
+      "part": "conversation",
+      "question": "How long does it take to ------- the customer feedback forms?",
+      "options": [
+        "processed",
+        "processes",
+        "process",
+        "processing"
+      ],
+      "answer_index": 2,
+      "completed_sentence": "How long does it take to process the customer feedback forms?",
+      "formula": "How long does it take to + R",
+      "category": "How long does it take to + R",
+      "translation": "고객 피드백 양식을 처리하는 데 시간이 얼마나 걸리나요?",
+      "explanation": "to부정사 구문이므로 to 뒤에는 동사원형 process가 들어간다. 답변의 wanna는 want to의 구어체 표현이다.",
+      "wrong_tip": "processing은 동명사 또는 현재분사이므로 to부정사의 to 뒤에 쓸 수 없다.",
+      "vocab": [
+        {
+          "word": "process",
+          "meaning": "처리하다"
+        },
+        {
+          "word": "feedback",
+          "meaning": "피드백, 의견"
+        }
+      ],
+      "audio": "audio/2026-12-19/cv_5.mp3",
       "blank_no": null,
       "reserve_id": null,
       "pattern_id": 11,
-      "theme": "travel",
-      "situation_ko": "하이킹 중 산 정상에 도달하는 시간을 현지인에게 묻는 상황",
-      "sample_reply": "It usually takes around two hours if you keep a steady pace.",
-      "sample_reply_audio": "audio/2026-12-18/cv_5_reply.mp3"
+      "theme": "work",
+      "situation_ko": "고객 피드백 양식을 처리하는 데 걸리는 시간을 동료에게 확인하는 상황",
+      "sample_reply": "It usually takes about two hours. I wanna finish it before noon.",
+      "sample_reply_audio": "audio/2026-12-19/cv_5_reply.mp3"
     }
   ]
 }
