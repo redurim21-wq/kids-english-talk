@@ -1,30 +1,30 @@
 {
   "schema_version": 1,
   "pattern_counts": {
-    "1": 4,
+    "1": 3,
     "2": 4,
-    "3": 4,
-    "4": 3,
+    "3": 3,
+    "4": 4,
     "5": 3,
-    "6": 3,
-    "7": 3,
+    "6": 2,
+    "7": 2,
     "8": 3,
-    "9": 2,
-    "10": 2,
-    "11": 4
+    "9": 3,
+    "10": 3,
+    "11": 5
   },
   "pattern_last_used": {
     "1": "2026-12-20",
     "2": "2026-12-18",
     "3": "2026-12-20",
-    "10": "2026-12-18",
-    "4": "2026-12-19",
+    "10": "2026-12-20",
+    "4": "2026-12-20",
     "5": "2026-12-20",
     "6": "2026-12-20",
     "7": "2026-12-20",
     "8": "2026-12-19",
-    "9": "2026-12-18",
-    "11": "2026-12-19"
+    "9": "2026-12-20",
+    "11": "2026-12-20"
   },
   "recent_words": {
     "2026-12-14": [
@@ -201,33 +201,33 @@
       "warehouse"
     ],
     "2026-12-20": [
-      "ago",
-      "almost",
       "application",
+      "backyard",
+      "beach",
       "before",
-      "book",
-      "cabinet",
-      "client",
+      "boarding pass",
       "commute",
       "construction",
       "deadline",
       "detailed",
       "draft",
       "employee",
-      "extra",
+      "feed",
       "fill out",
-      "funny",
       "improve",
       "internal",
-      "join",
+      "lead",
+      "leave",
+      "look for",
       "manager",
       "penalty",
       "permit",
+      "pitch",
+      "project",
       "prompt",
       "protective",
-      "set the table",
       "transition",
-      "watch"
+      "walk"
     ]
   },
   "recent_topics": {
