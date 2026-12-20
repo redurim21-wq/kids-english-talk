@@ -262,28 +262,28 @@
     {
       "id": "2026-12-21_cv_1",
       "part": "conversation",
-      "question": "------- visit the botanical garden this weekend?",
+      "question": "------- plant some tomatoes in our garden this weekend?",
       "options": [
-        "Do you wanting to",
-        "Are you want to",
-        "Would you wanted to",
+        "Have you ever",
+        "How come you",
+        "Are you still",
         "Do you want to"
       ],
       "answer_index": 3,
-      "completed_sentence": "Do you want to visit the botanical garden this weekend?",
+      "completed_sentence": "Do you want to plant some tomatoes in our garden this weekend?",
       "formula": "Do you want to + R",
       "category": "Do you want to + R",
-      "translation": "이번 주말에 식물원에 방문하고 싶어요?",
-      "explanation": "상대방의 의사나 희망을 물을 때는 'Do you want to + 동사원형' 구문을 사용한다.",
-      "wrong_tip": "Are you want to는 be동사와 일반동사 원형이 연속으로 쓰여 문법적으로 틀리다.",
+      "translation": "이번 주말에 우리 정원에 토마토 좀 심을래요?",
+      "explanation": "상대방에게 주말에 정원에 토마토를 심을지 부드럽게 제안하는 질문 틀로 Do you want to가 자연스럽다.",
+      "wrong_tip": "How come you 뒤에는 평서문 어순의 동사 과거형이나 현재형이 오지만, 미래 시점(this weekend)에 대한 권유 표현으로는 어울리지 않는다.",
       "vocab": [
         {
-          "word": "botanical garden",
-          "meaning": "식물원"
+          "word": "plant",
+          "meaning": "심다"
         },
         {
-          "word": "weekend",
-          "meaning": "주말"
+          "word": "garden",
+          "meaning": "정원, 텃밭"
         }
       ],
       "audio": "audio/2026-12-21/cv_1.mp3",
@@ -291,39 +291,35 @@
       "reserve_id": null,
       "pattern_id": 6,
       "theme": "family",
-      "situation_ko": "주말에 가족과 함께 식물원에 가고 싶은지 배우자에게 물어보는 상황",
-      "sample_reply": "Sure, the weather is supposed to be clear and sunny.",
+      "situation_ko": "주말에 마당 텃밭을 함께 가꾸자고 배우자에게 권유하는 상황",
+      "sample_reply": "Sounds fun! I will buy some seeds tomorrow.",
       "sample_reply_audio": "audio/2026-12-21/cv_1_reply.mp3"
     },
     {
       "id": "2026-12-21_cv_2",
       "part": "conversation",
-      "question": "Are you gonna ------- some currency before our departure?",
+      "question": "Are you gonna ------- a vehicle at the airport?",
       "options": [
-        "exchange",
-        "cancel",
         "rent",
-        "borrow"
+        "lend",
+        "board",
+        "catch"
       ],
       "answer_index": 0,
-      "completed_sentence": "Are you gonna exchange some currency before our departure?",
+      "completed_sentence": "Are you gonna rent a vehicle at the airport?",
       "formula": "Are you gonna + R",
       "category": "Are you gonna + R",
-      "translation": "우리 출발하기 전에 외화를 환전할 예정이니?",
-      "explanation": "해외여행 출발 전 화폐를 바꾸는 상황이므로 '환전하다'라는 뜻의 exchange가 올바르다. gonna는 going to의 구어체 표현이다.",
-      "wrong_tip": "cancel은 '취소하다'라는 뜻이므로 출국 전 환전하는 상황에 문맥상 맞지 않다.",
+      "translation": "공항에서 차량을 렌트할 계획인가요?",
+      "explanation": "여행지 공항에서 일정 금액을 내고 차량을 대여하는 문맥이므로 rent가 가장 알맞다. gonna는 going to의 구어체다.",
+      "wrong_tip": "lend는 남에게 물건이나 돈을 '빌려주다'라는 뜻이므로 공항에서 차량을 빌리는 상황에 맞지 않는다.",
       "vocab": [
         {
-          "word": "exchange",
-          "meaning": "환전하다, 교환하다"
+          "word": "vehicle",
+          "meaning": "차량, 탈것"
         },
         {
-          "word": "currency",
-          "meaning": "통화, 외화"
-        },
-        {
-          "word": "departure",
-          "meaning": "출발"
+          "word": "rent",
+          "meaning": "빌리다, 임차하다"
         }
       ],
       "audio": "audio/2026-12-21/cv_2.mp3",
@@ -331,71 +327,71 @@
       "reserve_id": null,
       "pattern_id": 7,
       "theme": "travel",
-      "situation_ko": "공항에서 여행을 떠나기 전 외화를 환전할 것인지 친구에게 묻는 상황",
-      "sample_reply": "Yes, I need to get some cash for emergency expenses.",
+      "situation_ko": "휴가 여행을 떠나는 친구에게 공항 도착 후 렌터카를 이용할 것인지 묻는 상황",
+      "sample_reply": "No, I'm gonna take the subway downtown instead.",
       "sample_reply_audio": "audio/2026-12-21/cv_2_reply.mp3"
     },
     {
       "id": "2026-12-21_cv_3",
       "part": "conversation",
-      "question": "How ------- your flight to Singapore last night?",
+      "question": "Do you want me to ------- this file to the folder?",
       "options": [
-        "did",
-        "were",
-        "is",
-        "was"
+        "uploading",
+        "uploaded",
+        "uploads",
+        "upload"
       ],
       "answer_index": 3,
-      "completed_sentence": "How was your flight to Singapore last night?",
-      "formula": "How was(were) + 명사",
-      "category": "How was(were) + 명사",
-      "translation": "어젯밤 싱가포르행 비행은 어땠어요?",
-      "explanation": "flight는 단수이고 last night는 과거이므로 was를 쓴다.",
-      "wrong_tip": "were는 복수 주어와 쓰는 동사라 단수인 your flight와 맞지 않는다.",
+      "completed_sentence": "Do you want me to upload this file to the folder?",
+      "formula": "Do you want me to + R",
+      "category": "Do you want me to + R",
+      "translation": "제가 이 파일을 해당 폴더에 업로드해 드릴까요?",
+      "explanation": "Do you want me to 뒤의 to부정사 자리에는 동사원형이 와야 하므로 upload가 정답이다.",
+      "wrong_tip": "uploading은 to부정사 구조에서 to 뒤에 올 수 없다.",
       "vocab": [
         {
-          "word": "flight",
-          "meaning": "비행, 항공편"
+          "word": "upload",
+          "meaning": "업로드하다, 올리다"
         },
         {
-          "word": "smooth",
-          "meaning": "순조로운"
+          "word": "folder",
+          "meaning": "폴더, 서류철"
         }
       ],
       "audio": "audio/2026-12-21/cv_3.mp3",
       "blank_no": null,
-      "reserve_id": "reserve_cv_8",
-      "pattern_id": 8,
-      "theme": "travel",
-      "situation_ko": "어젯밤 싱가포르에 도착한 친구에게 비행이 어땠는지 묻는 상황",
-      "sample_reply": "It was smooth, and I slept most of the way.",
+      "reserve_id": null,
+      "pattern_id": 1,
+      "theme": "work",
+      "situation_ko": "동료에게 공유 폴더로 파일을 대신 올려줄지 물어보며 도움을 제안하는 상황",
+      "sample_reply": "Yes, please. That would save me a lot of time.",
       "sample_reply_audio": "audio/2026-12-21/cv_3_reply.mp3"
     },
     {
       "id": "2026-12-21_cv_4",
       "part": "conversation",
-      "question": "------- you haven't started your homework yet?",
+      "question": "------- you didn't turn off the heater last night?",
       "options": [
         "How come",
+        "Do you know",
         "When did",
-        "What reason",
-        "Why haven't"
+        "Why did"
       ],
       "answer_index": 0,
-      "completed_sentence": "How come you haven't started your homework yet?",
+      "completed_sentence": "How come you didn't turn off the heater last night?",
       "formula": "How come + S + V",
       "category": "How come + S + V",
-      "translation": "너 왜 아직 숙제를 시작하지 않았니?",
-      "explanation": "빈칸 뒤에 '주어 + 동사'의 평서문 어순이 이어지므로 이유를 묻는 표현으로 How come이 적절하다.",
-      "wrong_tip": "Why haven't 뒤에는 바로 주어가 와서 Why haven't you started가 되어야 하므로 어순이 맞지 않다.",
+      "translation": "어젯밤에 왜 히터를 끄지 않았니?",
+      "explanation": "빈칸 뒤에 '주어(you) + 조동사/동사(didn't turn off)'의 평서문 어순이 이어지므로 How come이 적절하다.",
+      "wrong_tip": "Why did 뒤에는 주어와 동사원형(Why did you not turn off...)이 와야 하므로 didn't가 포함된 평서문 형태와 어울리지 않는다.",
       "vocab": [
         {
-          "word": "homework",
-          "meaning": "숙제"
+          "word": "heater",
+          "meaning": "난방기, 히터"
         },
         {
-          "word": "start",
-          "meaning": "시작하다"
+          "word": "last night",
+          "meaning": "어젯밤"
         }
       ],
       "audio": "audio/2026-12-21/cv_4.mp3",
@@ -403,35 +399,39 @@
       "reserve_id": null,
       "pattern_id": 2,
       "theme": "family",
-      "situation_ko": "자녀가 아직 숙제를 시작하지 않고 놀고 있는 이유를 물어보는 상황",
-      "sample_reply": "I was resting for a bit, but I'll start right now.",
+      "situation_ko": "아침에 거실에 나온 가족이 밤새 켜져 있던 히터를 보고 이유를 묻는 상황",
+      "sample_reply": "I fell asleep on the couch while reading.",
       "sample_reply_audio": "audio/2026-12-21/cv_4_reply.mp3"
     },
     {
       "id": "2026-12-21_cv_5",
       "part": "conversation",
-      "question": "Have you ever ------- a workshop for new hires?",
+      "question": "Have you ever ------- a disagreement with our supplier?",
       "options": [
-        "conducted",
-        "repaired",
-        "borrowed",
-        "refused"
+        "resolved",
+        "refused",
+        "declined",
+        "postponed"
       ],
       "answer_index": 0,
-      "completed_sentence": "Have you ever conducted a workshop for new hires?",
+      "completed_sentence": "Have you ever resolved a disagreement with our supplier?",
       "formula": "Have you ever + p.p.",
       "category": "Have you ever + p.p.",
-      "translation": "신규 채용자를 위한 워크숍을 진행해 본 적이 있나요?",
-      "explanation": "워크숍이나 행사를 '진행하다/주관하다'라는 의미에 적합한 과거분사 conducted가 정답이다.",
-      "wrong_tip": "repaired는 '수리했다'라는 뜻이므로 워크숍이라는 행사 대상과 의미상 어울리지 않는다.",
+      "translation": "공급업체와의 이견을 해결해 본 적이 있나요?",
+      "explanation": "거래처와의 의견 불일치(disagreement)를 풀어본 경험을 묻는 질문이므로 '해결하다'라는 뜻의 resolved가 가장 알맞다.",
+      "wrong_tip": "postponed는 '연기하다'라는 뜻으로 공급업체와의 갈등 상황을 다루는 조언을 구하는 맥락에 적절하지 않다.",
       "vocab": [
         {
-          "word": "conduct",
-          "meaning": "(행사·업무를) 진행하다, 실시하다"
+          "word": "resolve",
+          "meaning": "해결하다, 풀다"
         },
         {
-          "word": "new hire",
-          "meaning": "신규 채용자, 신입 사원"
+          "word": "disagreement",
+          "meaning": "의견 불일치, 이견"
+        },
+        {
+          "word": "supplier",
+          "meaning": "공급업체, 납품업자"
         }
       ],
       "audio": "audio/2026-12-21/cv_5.mp3",
@@ -439,8 +439,8 @@
       "reserve_id": null,
       "pattern_id": 4,
       "theme": "work",
-      "situation_ko": "동료에게 신입 사원 대상 워크숍을 진행해 본 경험이 있는지 물어보는 상황",
-      "sample_reply": "Yes, I led one last year and it went very well.",
+      "situation_ko": "협력업체와의 견해 차이로 난처해진 동료가 선배에게 비슷한 갈등을 해결해 본 적 있는지 묻는 상황",
+      "sample_reply": "Yes, we had an honest discussion and reached a compromise.",
       "sample_reply_audio": "audio/2026-12-21/cv_5_reply.mp3"
     }
   ]
