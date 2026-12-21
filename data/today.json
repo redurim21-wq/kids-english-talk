@@ -1,447 +1,458 @@
 {
   "schema_version": 1,
-  "date": "2026-12-21",
-  "day_index": 7,
+  "date": "2026-12-22",
+  "day_index": 8,
   "part5": [
     {
-      "id": "2026-12-21_p5_1",
+      "id": "2026-12-22_p5_1",
       "part": "part5",
-      "question": "A list of suggested improvements for the website ------- available in the shared folder.",
+      "question": "The central heating system will remain inactive ------- the winter season officially begins.",
       "options": [
-        "were",
-        "are",
-        "is",
-        "being"
-      ],
-      "answer_index": 2,
-      "completed_sentence": "A list of suggested improvements for the website is available in the shared folder.",
-      "formula": "단수 주어(A list) + 단수 동사(is)",
-      "category": "수일치",
-      "translation": "웹사이트 개선 제안 목록은 공유 폴더에서 확인할 수 있습니다.",
-      "explanation": "문장의 주어 핵이 단수 명사인 A list이므로 단수 동사인 is가 정답이다.",
-      "wrong_tip": "improvements나 website에 맞춰 복수 동사 are를 고르지 않도록 주의해야 한다.",
-      "vocab": [
-        {
-          "word": "suggested",
-          "meaning": "제안된"
-        },
-        {
-          "word": "improvement",
-          "meaning": "개선, 향상"
-        },
-        {
-          "word": "available",
-          "meaning": "이용 가능한, 구할 수 있는"
-        }
-      ],
-      "audio": "audio/2026-12-21/p5_1.mp3",
-      "blank_no": null,
-      "reserve_id": null
-    },
-    {
-      "id": "2026-12-21_p5_2",
-      "part": "part5",
-      "question": "------- heavy rain caused traffic delays, all staff arrived on time for training.",
-      "options": [
-        "Without",
-        "During",
-        "Although",
-        "Since"
-      ],
-      "answer_index": 2,
-      "completed_sentence": "Although heavy rain caused traffic delays, all staff arrived on time for training.",
-      "formula": "접속사(Although) + S + V, S + V",
-      "category": "전치사/접속사",
-      "translation": "폭우로 인해 교통 체증이 발생했음에도 불구하고 모든 직원이 교육에 제시간에 도착했습니다.",
-      "explanation": "빈칸 뒤에 주어와 동사를 갖춘 완전한 절이 이어지고 양보의 의미가 자연스러우므로 접속사 Although가 정답이다.",
-      "wrong_tip": "During은 전치사이므로 뒤에 절(S + V)을 이끌 수 없다.",
-      "vocab": [
-        {
-          "word": "traffic",
-          "meaning": "교통"
-        },
-        {
-          "word": "training",
-          "meaning": "교육, 훈련"
-        }
-      ],
-      "audio": "audio/2026-12-21/p5_2.mp3",
-      "blank_no": null,
-      "reserve_id": null
-    },
-    {
-      "id": "2026-12-21_p5_3",
-      "part": "part5",
-      "question": "The graphic designer ------- created the new packaging received high praise from executives.",
-      "options": [
-        "which",
-        "who",
-        "whose",
-        "whom"
+        "during",
+        "until",
+        "between",
+        "throughout"
       ],
       "answer_index": 1,
-      "completed_sentence": "The graphic designer who created the new packaging received high praise from executives.",
-      "formula": "사람 선행사 + 주격 관계대명사(who) + V",
-      "category": "관계사",
-      "translation": "새 포장 디자인을 만든 그래픽 디자이너는 임원들로부터 큰 칭찬을 받았습니다.",
-      "explanation": "선행사가 사람 명사(designer)이고 빈칸 뒤에 주어가 빠진 동사(created)가 이어지므로 주격 관계대명사 who가 정답이다.",
-      "wrong_tip": "which는 사물 선행사를 수식하므로 사람 선행사 뒤에 쓸 수 없다.",
+      "completed_sentence": "The central heating system will remain inactive until the winter season officially begins.",
+      "formula": "접속사(until) + S + V",
+      "category": "전치사/접속사",
+      "translation": "중앙난방 장치는 겨울철이 공식적으로 시작될 때까지 가동되지 않고 유지될 것이다.",
+      "explanation": "빈칸 뒤에 주어와 동사를 갖춘 완전한 절이 이어지므로 시간 접속사 until이 알맞다.",
+      "wrong_tip": "during은 전치사이므로 뒤에 주어와 동사를 갖춘 절을 이끌 수 없다.",
       "vocab": [
         {
-          "word": "packaging",
-          "meaning": "포장(재)"
+          "word": "remain",
+          "meaning": "유지되다, 남아 있다"
         },
         {
-          "word": "executive",
-          "meaning": "임원, 간부"
+          "word": "inactive",
+          "meaning": "가동되지 않는, 비활성의"
         }
       ],
-      "audio": "audio/2026-12-21/p5_3.mp3",
+      "audio": "audio/2026-12-22/p5_1.mp3",
       "blank_no": null,
       "reserve_id": null
     },
     {
-      "id": "2026-12-21_p5_4",
+      "id": "2026-12-22_p5_2",
       "part": "part5",
-      "question": "The laboratory follows ------- safety standards to protect researchers during sensitive experiments.",
+      "question": "The chief editor interviewed the talented author ------- recently won a prestigious international award.",
       "options": [
-        "willing",
-        "partial",
-        "strict",
-        "fluent"
+        "who",
+        "whose",
+        "whom",
+        "which"
       ],
-      "answer_index": 2,
-      "completed_sentence": "The laboratory follows strict safety standards to protect researchers during sensitive experiments.",
-      "formula": "형용사(strict) + 명사(safety standards)",
-      "category": "어휘",
-      "translation": "그 연구소는 민감한 실험 동안 연구원들을 보호하기 위해 엄격한 안전 기준을 따릅니다.",
-      "explanation": "안전 기준(safety standards)을 수식하여 안전 수칙을 철저히 지킨다는 문맥에 어울리는 형용사는 strict(엄격한)이다.",
-      "wrong_tip": "fluent는 주로 언어 구사 능력에 쓰는 형용사여서 safety standards와 어울리지 않는다.",
+      "answer_index": 0,
+      "completed_sentence": "The chief editor interviewed the talented author who recently won a prestigious international award.",
+      "formula": "선행사(사람) + 주격 관계대명사(who) + V",
+      "category": "관계사",
+      "translation": "편집장은 권위 있는 국제 상을 최근에 수상한 재능 있는 작가를 인터뷰했다.",
+      "explanation": "사람 선행사인 the talented author를 수식하고 뒤따르는 동사 won의 주어 역할을 해야 하므로 주격 관계대명사 who가 알맞다.",
+      "wrong_tip": "whom은 목적격 관계대명사이므로 뒤에 주어가 빠진 절의 주어 자리에 쓸 수 없다.",
       "vocab": [
         {
-          "word": "strict",
-          "meaning": "엄격한"
+          "word": "author",
+          "meaning": "작가"
         },
         {
-          "word": "standard",
-          "meaning": "기준, 표준"
-        },
-        {
-          "word": "experiment",
-          "meaning": "실험"
+          "word": "prestigious",
+          "meaning": "권위 있는, 명망 있는"
         }
       ],
-      "audio": "audio/2026-12-21/p5_4.mp3",
+      "audio": "audio/2026-12-22/p5_2.mp3",
+      "blank_no": null,
+      "reserve_id": null
+    },
+    {
+      "id": "2026-12-22_p5_3",
+      "part": "part5",
+      "question": "Gym members should ------- their personal belongings from the lockers by nine tonight.",
+      "options": [
+        "removed",
+        "removing",
+        "remove",
+        "removes"
+      ],
+      "answer_index": 2,
+      "completed_sentence": "Gym members should remove their personal belongings from the lockers by nine tonight.",
+      "formula": "조동사(should) + R",
+      "category": "조동사",
+      "translation": "헬스장 회원들은 오늘 밤 9시까지 사물함에서 개인 소지품을 꺼내야 합니다.",
+      "explanation": "조동사 should 바로 뒤에는 주어의 인칭이나 수에 상관없이 동사원형이 와야 하므로 remove가 알맞다.",
+      "wrong_tip": "removing은 현재분사나 동명사 형태이므로 조동사 뒤에 본동사로 올 수 없다.",
+      "vocab": [
+        {
+          "word": "belonging",
+          "meaning": "소지품"
+        },
+        {
+          "word": "remove",
+          "meaning": "꺼내다, 치우다"
+        }
+      ],
+      "audio": "audio/2026-12-22/p5_3.mp3",
+      "blank_no": null,
+      "reserve_id": null
+    },
+    {
+      "id": "2026-12-22_p5_4",
+      "part": "part5",
+      "question": "The head chef introduced a ------- variety of healthy desserts for health-conscious diners.",
+      "options": [
+        "wide",
+        "sharp",
+        "distant",
+        "heavy"
+      ],
+      "answer_index": 0,
+      "completed_sentence": "The head chef introduced a wide variety of healthy desserts for health-conscious diners.",
+      "formula": "형용사 + 명사(variety)",
+      "category": "어휘",
+      "translation": "총괄 셰프는 건강을 생각하는 식사 고객들을 위해 매우 다양한 건강식 디저트를 선보였다.",
+      "explanation": "'a wide variety of'는 '매우 다양한'이라는 의미의 관용적 표현이므로 빈칸에는 wide가 알맞다.",
+      "wrong_tip": "distant는 '거리가 먼'이라는 뜻이므로 다양성을 뜻하는 명사 variety와 어울리지 않는다.",
+      "vocab": [
+        {
+          "word": "variety",
+          "meaning": "다양성, 종류"
+        },
+        {
+          "word": "conscious",
+          "meaning": "의식하는, 신경 쓰는"
+        }
+      ],
+      "audio": "audio/2026-12-22/p5_4.mp3",
       "blank_no": null,
       "reserve_id": null
     }
   ],
   "reading_set": {
-    "part": "part7",
-    "doc_type": "짧은 기사",
-    "topic": "New Municipal Electric Shuttle Service",
-    "passage_title": "City to Introduce EcoLoop Electric Shuttle",
-    "passage_text": "GREENSBORO — Starting October 15, the city council will introduce a new electric shuttle service designed to connect residential districts with the central shopping avenue. The transit service was developed following numerous requests from residents desiring affordable public transportation options.\n\nThe shuttle, named the EcoLoop, will run daily from 7:00 a.m. to 9:00 p.m., with departures every twenty minutes. A single standard fare costs $1.50, but passengers holding a student or senior identification card can ride for $0.75. All vehicles feature low floors and wide doors to assist travelers with limited mobility.\n\nCity transportation official Marcus Vance stated that the initiative aims to lessen traffic congestion along Maple Street. Provided that ridership meets expectations during the six-month trial period, the municipality intends to acquire additional vehicles and add stops near the civic sports complex next spring.",
+    "part": "part6",
+    "doc_type": "사내 공지",
+    "topic": "weekend elevator maintenance",
+    "passage_title": "Notice: Elevator Maintenance",
+    "passage_text": "The main elevators in our building will be closed for maintenance on Saturday, March 14. The work [[1]] at 8 A.M. and finish by 4 P.M.\n\n[[2]] the elevators are out of service, please use the stairs near the east entrance. If you need to move heavy items, the freight elevator behind the loading dock will be available. [[3]] Requests should be sent by Thursday afternoon so that the staff can prepare a schedule.\n\nThe maintenance team will also test the emergency alarms around noon. The noise may be loud, but there is no need to leave the building. We [[4]] for any inconvenience and thank you for your patience. If you have any questions, please call extension 204.",
     "passage_paragraphs_ko": [
-      "그린스보로 — 10월 15일부터 시의회는 주거 지역과 중심 상가 거리를 연결하도록 설계된 새로운 전기 셔틀 서비스를 도입할 예정이다. 이 대중교통 서비스는 저렴한 대중교통 수단을 희망하는 주민들의 수많은 요청에 따라 개발되었다.",
-      "EcoLoop라는 이름의 이 셔틀은 매일 오전 7시부터 오후 9시까지 20분 간격으로 운행된다. 일반 요금은 1회 1.50달러이지만, 학생증이나 노인 신분증을 소지한 승객은 0.75달러에 탑승할 수 있다. 모든 차량은 거동이 불편한 승객들을 돕기 위해 낮은 바닥과 넓은 승하차 문을 갖추고 있다.",
-      "시 교통과 관계자인 마커스 밴스는 이번 계획이 메이플가의 교통 혼잡을 줄이는 것을 목표로 한다고 밝혔다. 6개월의 시범 기간 동안 이용객 수가 기대치를 충족할 경우, 시 당국은 차량을 추가 도입하고 내년 봄 시민 스포츠 복합단지 인근에 정류장을 신설할 방침이다."
+      "우리 건물의 주 엘리베이터는 3월 14일 토요일에 정비를 위해 운행을 중단합니다. 작업은 오전 8시에 시작해 오후 4시까지 끝날 예정입니다.",
+      "엘리베이터가 운행하지 않는 동안에는 동쪽 출입구 근처의 계단을 이용해 주세요. 무거운 물건을 옮겨야 한다면 하역장 뒤의 화물용 엘리베이터를 쓸 수 있습니다. 시설 관리실을 통해 미리 예약해야 합니다. 직원이 일정을 준비할 수 있도록 목요일 오후까지 신청해 주세요.",
+      "정비팀은 정오쯤 비상 경보도 시험할 예정입니다. 소리가 클 수 있지만 건물 밖으로 나갈 필요는 없습니다. 불편을 드려 죄송하며 양해해 주셔서 감사합니다. 궁금한 점이 있으면 내선 204번으로 전화해 주세요."
     ],
-    "passage_audio": "audio/2026-12-21/passage.mp3",
-    "voice": "en-GB-SoniaNeural",
+    "passage_audio": "audio/2026-12-22/passage.mp3",
+    "voice": "en-US-AndrewNeural",
     "questions": [
       {
-        "id": "2026-12-21_p7_1",
-        "part": "part7",
-        "question": "What is the main purpose of the article?",
+        "id": "2026-12-22_p6_1",
+        "part": "part6",
+        "question": "The work ------- at 8 A.M. and finish by 4 P.M.",
         "options": [
-          "To advertise discounted prices at a shopping district",
-          "To report on a new public transit option",
-          "To recruit drivers for a municipal transportation department",
-          "To explain road maintenance on Maple Street"
+          "began",
+          "will begin",
+          "has begun",
+          "beginning"
         ],
         "answer_index": 1,
-        "completed_sentence": "Starting October 15, the city council will introduce a new electric shuttle service designed to connect residential districts with the central shopping avenue.",
-        "formula": "기사 목적 문제 → 첫 문단의 주요 도입 발표 문장 확인",
-        "category": "목적·주제",
-        "translation": "이 기사의 주된 목적은 무엇인가?",
-        "explanation": "시의회가 주거 지역과 상가 거리를 잇는 새로운 전기 셔틀 서비스를 도입한다는 소식을 알리는 기사다.",
-        "wrong_tip": "기사에서 상점가의 할인 행사를 홍보하고 있지 않으므로 advertise discounted prices at a shopping district는 오답이다.",
+        "completed_sentence": "The work will begin at 8 A.M. and finish by 4 P.M.",
+        "formula": "미래 계획 → will + R",
+        "category": "시제",
+        "translation": "작업은 오전 8시에 시작해 오후 4시까지 끝날 예정입니다.",
+        "explanation": "앞 문장의 will be closed로 보아 아직 시작하지 않은 작업이고, will이 뒤의 finish에도 함께 걸린다.",
+        "wrong_tip": "began은 이미 끝난 과거의 일을 나타내며 뒤의 동사원형 finish와도 이어지지 않는다.",
         "vocab": [
           {
-            "word": "transit",
-            "meaning": "수송, 대중교통"
+            "word": "maintenance",
+            "meaning": "정비, 유지 보수"
           },
           {
-            "word": "residential",
-            "meaning": "주거의, 주택가의"
-          },
-          {
-            "word": "affordable",
-            "meaning": "가격이 알맞은, 저렴한"
+            "word": "finish",
+            "meaning": "끝나다"
           }
         ],
-        "audio": "audio/2026-12-21/p7_1.mp3",
-        "blank_no": null,
+        "audio": "audio/2026-12-22/p6_1.mp3",
+        "blank_no": 1,
         "reserve_id": null
       },
       {
-        "id": "2026-12-21_p7_2",
-        "part": "part7",
-        "question": "What is mentioned about senior passengers?",
+        "id": "2026-12-22_p6_2",
+        "part": "part6",
+        "question": "------- the elevators are out of service, please use the stairs near the east entrance.",
         "options": [
-          "They can board only during morning hours.",
-          "They pay a reduced fare of $0.75.",
-          "They receive free monthly transit passes.",
-          "They must reserve seats online."
+          "During",
+          "Despite",
+          "Without",
+          "While"
         ],
-        "answer_index": 1,
-        "completed_sentence": "A single standard fare costs $1.50, but passengers holding a student or senior identification card can ride for $0.75.",
-        "formula": "세부 정보 문제 → 키워드(senior)가 포함된 문장의 조건 확인",
-        "category": "세부 정보",
-        "translation": "노인 승객에 관해 언급된 내용은 무엇인가?",
-        "explanation": "학생증이나 노인 신분증을 소지한 승객은 할인된 금액인 0.75달러에 탑승할 수 있다고 명시되어 있다.",
-        "wrong_tip": "노인에게 무료 승차권을 제공한다는 내용은 없으므로 receive free monthly transit passes는 오답이다.",
+        "answer_index": 3,
+        "completed_sentence": "While the elevators are out of service, please use the stairs near the east entrance.",
+        "formula": "While + S + V(~하는 동안)",
+        "category": "전치사/접속사",
+        "translation": "엘리베이터가 운행하지 않는 동안에는 동쪽 출입구 근처의 계단을 이용해 주세요.",
+        "explanation": "뒤에 주어와 동사가 있는 절이 오므로 접속사 While을 쓴다.",
+        "wrong_tip": "During도 '~ 동안'이라는 뜻이지만 전치사라서 뒤에 명사만 올 수 있다.",
         "vocab": [
           {
-            "word": "standard",
-            "meaning": "일반적인, 표준의"
+            "word": "out of service",
+            "meaning": "운행하지 않는"
           },
           {
-            "word": "identification",
-            "meaning": "신분 증명, 신분증"
-          },
-          {
-            "word": "mobility",
-            "meaning": "이동성, 기동력"
+            "word": "entrance",
+            "meaning": "출입구"
           }
         ],
-        "audio": "audio/2026-12-21/p7_2.mp3",
-        "blank_no": null,
+        "audio": "audio/2026-12-22/p6_2.mp3",
+        "blank_no": 2,
         "reserve_id": null
       },
       {
-        "id": "2026-12-21_p7_3",
-        "part": "part7",
-        "question": "What might happen if the six-month trial is successful?",
+        "id": "2026-12-22_p6_3",
+        "part": "part6",
+        "question": "-------",
         "options": [
-          "Daily departure frequency will be reduced.",
-          "Additional stops will be added near a sports complex.",
-          "Standard fares will increase substantially.",
-          "The service will run twenty-four hours a day."
+          "You must reserve it in advance through the facilities office.",
+          "The stairs were repainted last year.",
+          "Lunch will be served in the cafeteria.",
+          "All of the elevators are now working normally."
         ],
-        "answer_index": 1,
-        "completed_sentence": "Provided that ridership meets expectations during the six-month trial period, the municipality intends to acquire additional vehicles and add stops near the civic sports complex next spring.",
-        "formula": "조건 세부 정보 문제 → trial period 관련 문장의 향후 계획 확인",
-        "category": "세부 정보",
-        "translation": "6개월의 시범 운행이 성공적일 경우 어떤 일이 일어날 수 있는가?",
-        "explanation": "시범 운행 기간 동안 이용객 수가 기대에 부합하면 내년 봄에 스포츠 복합단지 인근에 정류장을 추가할 계획이라고 명시되어 있다.",
-        "wrong_tip": "운행 시간이 하루 24시간으로 늘어난다는 내용은 지문에 전혀 없으므로 The service will run twenty-four hours a day는 오답이다.",
+        "answer_index": 0,
+        "completed_sentence": "You must reserve it in advance through the facilities office.",
+        "formula": "앞의 freight elevator = it, 뒤의 Requests와 연결",
+        "category": "문장 고르기",
+        "translation": "시설 관리실을 통해 미리 예약해야 합니다.",
+        "explanation": "it은 앞 문장의 화물용 엘리베이터를 가리키고, 예약해야 한다는 말이 뒤 문장의 Requests(신청)로 이어진다.",
+        "wrong_tip": "All of the elevators are now working normally.는 운행을 중단한다는 공지 내용과 어긋난다.",
         "vocab": [
           {
-            "word": "initiative",
-            "meaning": "계획, 계획안"
+            "word": "in advance",
+            "meaning": "미리"
           },
           {
-            "word": "congestion",
-            "meaning": "혼잡"
-          },
-          {
-            "word": "municipality",
-            "meaning": "지방자치단체, 시 당국"
+            "word": "facility",
+            "meaning": "시설"
           }
         ],
-        "audio": "audio/2026-12-21/p7_3.mp3",
-        "blank_no": null,
+        "audio": "audio/2026-12-22/p6_3.mp3",
+        "blank_no": 3,
+        "reserve_id": null
+      },
+      {
+        "id": "2026-12-22_p6_4",
+        "part": "part6",
+        "question": "We ------- for any inconvenience and thank you for your patience.",
+        "options": [
+          "compete",
+          "search",
+          "apologize",
+          "vote"
+        ],
+        "answer_index": 2,
+        "completed_sentence": "We apologize for any inconvenience and thank you for your patience.",
+        "formula": "apologize for + 명사(~에 대해 사과하다)",
+        "category": "어휘",
+        "translation": "불편을 드려 죄송하며 양해해 주셔서 감사합니다.",
+        "explanation": "뒤의 inconvenience(불편)와 어울려 '불편에 대해 사과하다'라는 뜻이 되는 것은 apologize다.",
+        "wrong_tip": "search for는 '~을 찾다'라는 뜻이라 불편을 찾는다는 어색한 말이 된다.",
+        "vocab": [
+          {
+            "word": "apologize",
+            "meaning": "사과하다"
+          },
+          {
+            "word": "inconvenience",
+            "meaning": "불편"
+          },
+          {
+            "word": "patience",
+            "meaning": "인내, 양해"
+          }
+        ],
+        "audio": "audio/2026-12-22/p6_4.mp3",
+        "blank_no": 4,
         "reserve_id": null
       }
     ],
-    "reserve_id": null
+    "reserve_id": "reserve_p6_1"
   },
   "conversation": [
     {
-      "id": "2026-12-21_cv_1",
+      "id": "2026-12-22_cv_1",
       "part": "conversation",
-      "question": "------- plant some tomatoes in our garden this weekend?",
+      "question": "When did you ------- the hotel room?",
       "options": [
-        "Have you ever",
-        "How come you",
-        "Are you still",
-        "Do you want to"
+        "catch",
+        "borrow",
+        "pack",
+        "book"
       ],
       "answer_index": 3,
-      "completed_sentence": "Do you want to plant some tomatoes in our garden this weekend?",
-      "formula": "Do you want to + R",
-      "category": "Do you want to + R",
-      "translation": "이번 주말에 우리 정원에 토마토 좀 심을래요?",
-      "explanation": "상대방에게 주말에 정원에 토마토를 심을지 부드럽게 제안하는 질문 틀로 Do you want to가 자연스럽다.",
-      "wrong_tip": "How come you 뒤에는 평서문 어순의 동사 과거형이나 현재형이 오지만, 미래 시점(this weekend)에 대한 권유 표현으로는 어울리지 않는다.",
+      "completed_sentence": "When did you book the hotel room?",
+      "formula": "When did you + R",
+      "category": "When did you + R",
+      "translation": "호텔 방은 언제 예약했어요?",
+      "explanation": "호텔 방을 예약한다는 뜻의 동사는 book이다.",
+      "wrong_tip": "borrow는 물건을 빌렸다가 돌려준다는 뜻이라 호텔 방에는 쓰지 않는다.",
       "vocab": [
         {
-          "word": "plant",
-          "meaning": "심다"
+          "word": "book",
+          "meaning": "예약하다"
         },
         {
-          "word": "garden",
-          "meaning": "정원, 텃밭"
+          "word": "ago",
+          "meaning": "~ 전에"
         }
       ],
-      "audio": "audio/2026-12-21/cv_1.mp3",
+      "audio": "audio/2026-12-22/cv_1.mp3",
       "blank_no": null,
-      "reserve_id": null,
-      "pattern_id": 6,
-      "theme": "family",
-      "situation_ko": "주말에 마당 텃밭을 함께 가꾸자고 배우자에게 권유하는 상황",
-      "sample_reply": "Sounds fun! I will buy some seeds tomorrow.",
-      "sample_reply_audio": "audio/2026-12-21/cv_1_reply.mp3"
-    },
-    {
-      "id": "2026-12-21_cv_2",
-      "part": "conversation",
-      "question": "Are you gonna ------- a vehicle at the airport?",
-      "options": [
-        "rent",
-        "lend",
-        "board",
-        "catch"
-      ],
-      "answer_index": 0,
-      "completed_sentence": "Are you gonna rent a vehicle at the airport?",
-      "formula": "Are you gonna + R",
-      "category": "Are you gonna + R",
-      "translation": "공항에서 차량을 렌트할 계획인가요?",
-      "explanation": "여행지 공항에서 일정 금액을 내고 차량을 대여하는 문맥이므로 rent가 가장 알맞다. gonna는 going to의 구어체다.",
-      "wrong_tip": "lend는 남에게 물건이나 돈을 '빌려주다'라는 뜻이므로 공항에서 차량을 빌리는 상황에 맞지 않는다.",
-      "vocab": [
-        {
-          "word": "vehicle",
-          "meaning": "차량, 탈것"
-        },
-        {
-          "word": "rent",
-          "meaning": "빌리다, 임차하다"
-        }
-      ],
-      "audio": "audio/2026-12-21/cv_2.mp3",
-      "blank_no": null,
-      "reserve_id": null,
-      "pattern_id": 7,
+      "reserve_id": "reserve_cv_3",
+      "pattern_id": 3,
       "theme": "travel",
-      "situation_ko": "휴가 여행을 떠나는 친구에게 공항 도착 후 렌터카를 이용할 것인지 묻는 상황",
-      "sample_reply": "No, I'm gonna take the subway downtown instead.",
-      "sample_reply_audio": "audio/2026-12-21/cv_2_reply.mp3"
+      "situation_ko": "함께 여행 가는 친구에게 호텔을 언제 예약했는지 묻는 상황",
+      "sample_reply": "I booked it about two weeks ago.",
+      "sample_reply_audio": "audio/2026-12-22/cv_1_reply.mp3"
     },
     {
-      "id": "2026-12-21_cv_3",
+      "id": "2026-12-22_cv_2",
       "part": "conversation",
-      "question": "Do you want me to ------- this file to the folder?",
+      "question": "Do you know where ------- the extra printer paper?",
       "options": [
-        "uploading",
-        "uploaded",
-        "uploads",
-        "upload"
+        "do they keep",
+        "they keep",
+        "they keeping",
+        "keep they"
       ],
-      "answer_index": 3,
-      "completed_sentence": "Do you want me to upload this file to the folder?",
+      "answer_index": 1,
+      "completed_sentence": "Do you know where they keep the extra printer paper?",
+      "formula": "Do you know + Wh- + S + V",
+      "category": "Do you know + Wh- + S + V",
+      "translation": "여분의 프린터 용지를 어디에 두는지 아세요?",
+      "explanation": "Do you know 뒤의 의문사절은 주어 + 동사 순서로 쓴다.",
+      "wrong_tip": "do they keep은 직접 물을 때 쓰는 의문문 어순이라 Do you know 뒤에는 올 수 없다.",
+      "vocab": [
+        {
+          "word": "extra",
+          "meaning": "여분의"
+        },
+        {
+          "word": "cabinet",
+          "meaning": "수납장"
+        }
+      ],
+      "audio": "audio/2026-12-22/cv_2.mp3",
+      "blank_no": null,
+      "reserve_id": "reserve_cv_5",
+      "pattern_id": 5,
+      "theme": "work",
+      "situation_ko": "복사 용지가 떨어져서 동료에게 여분이 있는 곳을 묻는 상황",
+      "sample_reply": "It's in the cabinet next to the copier.",
+      "sample_reply_audio": "audio/2026-12-22/cv_2_reply.mp3"
+    },
+    {
+      "id": "2026-12-22_cv_3",
+      "part": "conversation",
+      "question": "Did you ------- the front door this morning?",
+      "options": [
+        "locked",
+        "lock",
+        "locking",
+        "locks"
+      ],
+      "answer_index": 1,
+      "completed_sentence": "Did you lock the front door this morning?",
+      "formula": "Did you + R",
+      "category": "Did you + R",
+      "translation": "오늘 아침에 현관문 잠갔어요?",
+      "explanation": "Did you 뒤에는 동사원형이 온다.",
+      "wrong_tip": "locked를 쓰면 Did와 함께 과거를 두 번 표시하게 되어 틀리다.",
+      "vocab": [
+        {
+          "word": "lock",
+          "meaning": "잠그다"
+        },
+        {
+          "word": "front door",
+          "meaning": "현관문"
+        }
+      ],
+      "audio": "audio/2026-12-22/cv_3.mp3",
+      "blank_no": null,
+      "reserve_id": "reserve_cv_9",
+      "pattern_id": 9,
+      "theme": "family",
+      "situation_ko": "외출 중에 배우자에게 현관문을 잠갔는지 확인하는 상황",
+      "sample_reply": "Yes, I checked it twice before we left.",
+      "sample_reply_audio": "audio/2026-12-22/cv_3_reply.mp3"
+    },
+    {
+      "id": "2026-12-22_cv_4",
+      "part": "conversation",
+      "question": "Do you want me to ------- the table before dinner?",
+      "options": [
+        "pour",
+        "set",
+        "cook",
+        "fold"
+      ],
+      "answer_index": 1,
+      "completed_sentence": "Do you want me to set the table before dinner?",
       "formula": "Do you want me to + R",
       "category": "Do you want me to + R",
-      "translation": "제가 이 파일을 해당 폴더에 업로드해 드릴까요?",
-      "explanation": "Do you want me to 뒤의 to부정사 자리에는 동사원형이 와야 하므로 upload가 정답이다.",
-      "wrong_tip": "uploading은 to부정사 구조에서 to 뒤에 올 수 없다.",
+      "translation": "저녁 먹기 전에 내가 상을 차릴까요?",
+      "explanation": "식탁에 그릇과 수저를 놓는다는 뜻은 set the table로 표현한다.",
+      "wrong_tip": "cook은 음식을 요리한다는 뜻이라 the table과 함께 쓸 수 없다.",
       "vocab": [
         {
-          "word": "upload",
-          "meaning": "업로드하다, 올리다"
+          "word": "set the table",
+          "meaning": "상을 차리다"
         },
         {
-          "word": "folder",
-          "meaning": "폴더, 서류철"
+          "word": "almost",
+          "meaning": "거의"
         }
       ],
-      "audio": "audio/2026-12-21/cv_3.mp3",
+      "audio": "audio/2026-12-22/cv_4.mp3",
       "blank_no": null,
-      "reserve_id": null,
+      "reserve_id": "reserve_cv_1",
       "pattern_id": 1,
-      "theme": "work",
-      "situation_ko": "동료에게 공유 폴더로 파일을 대신 올려줄지 물어보며 도움을 제안하는 상황",
-      "sample_reply": "Yes, please. That would save me a lot of time.",
-      "sample_reply_audio": "audio/2026-12-21/cv_3_reply.mp3"
-    },
-    {
-      "id": "2026-12-21_cv_4",
-      "part": "conversation",
-      "question": "------- you didn't turn off the heater last night?",
-      "options": [
-        "How come",
-        "Do you know",
-        "When did",
-        "Why did"
-      ],
-      "answer_index": 0,
-      "completed_sentence": "How come you didn't turn off the heater last night?",
-      "formula": "How come + S + V",
-      "category": "How come + S + V",
-      "translation": "어젯밤에 왜 히터를 끄지 않았니?",
-      "explanation": "빈칸 뒤에 '주어(you) + 조동사/동사(didn't turn off)'의 평서문 어순이 이어지므로 How come이 적절하다.",
-      "wrong_tip": "Why did 뒤에는 주어와 동사원형(Why did you not turn off...)이 와야 하므로 didn't가 포함된 평서문 형태와 어울리지 않는다.",
-      "vocab": [
-        {
-          "word": "heater",
-          "meaning": "난방기, 히터"
-        },
-        {
-          "word": "last night",
-          "meaning": "어젯밤"
-        }
-      ],
-      "audio": "audio/2026-12-21/cv_4.mp3",
-      "blank_no": null,
-      "reserve_id": null,
-      "pattern_id": 2,
       "theme": "family",
-      "situation_ko": "아침에 거실에 나온 가족이 밤새 켜져 있던 히터를 보고 이유를 묻는 상황",
-      "sample_reply": "I fell asleep on the couch while reading.",
-      "sample_reply_audio": "audio/2026-12-21/cv_4_reply.mp3"
+      "situation_ko": "저녁을 요리하는 배우자에게 그릇과 수저를 대신 놓겠다고 제안하는 상황",
+      "sample_reply": "Yes, please. The food is almost ready.",
+      "sample_reply_audio": "audio/2026-12-22/cv_4_reply.mp3"
     },
     {
-      "id": "2026-12-21_cv_5",
+      "id": "2026-12-22_cv_5",
       "part": "conversation",
-      "question": "Have you ever ------- a disagreement with our supplier?",
+      "question": "Have you ever ------- to Jeju Island?",
       "options": [
-        "resolved",
-        "refused",
-        "declined",
-        "postponed"
+        "been",
+        "be",
+        "being",
+        "was"
       ],
       "answer_index": 0,
-      "completed_sentence": "Have you ever resolved a disagreement with our supplier?",
+      "completed_sentence": "Have you ever been to Jeju Island?",
       "formula": "Have you ever + p.p.",
       "category": "Have you ever + p.p.",
-      "translation": "공급업체와의 이견을 해결해 본 적이 있나요?",
-      "explanation": "거래처와의 의견 불일치(disagreement)를 풀어본 경험을 묻는 질문이므로 '해결하다'라는 뜻의 resolved가 가장 알맞다.",
-      "wrong_tip": "postponed는 '연기하다'라는 뜻으로 공급업체와의 갈등 상황을 다루는 조언을 구하는 맥락에 적절하지 않다.",
+      "translation": "제주도에 가 본 적 있어요?",
+      "explanation": "Have you ever 뒤에는 과거분사(p.p.)가 와서 경험을 묻는다.",
+      "wrong_tip": "was는 과거형이라 have와 함께 현재완료를 만들 수 없다.",
       "vocab": [
         {
-          "word": "resolve",
-          "meaning": "해결하다, 풀다"
+          "word": "ever",
+          "meaning": "한 번이라도"
         },
         {
-          "word": "disagreement",
-          "meaning": "의견 불일치, 이견"
-        },
-        {
-          "word": "supplier",
-          "meaning": "공급업체, 납품업자"
+          "word": "island",
+          "meaning": "섬"
         }
       ],
-      "audio": "audio/2026-12-21/cv_5.mp3",
+      "audio": "audio/2026-12-22/cv_5.mp3",
       "blank_no": null,
-      "reserve_id": null,
+      "reserve_id": "reserve_cv_4",
       "pattern_id": 4,
-      "theme": "work",
-      "situation_ko": "협력업체와의 견해 차이로 난처해진 동료가 선배에게 비슷한 갈등을 해결해 본 적 있는지 묻는 상황",
-      "sample_reply": "Yes, we had an honest discussion and reached a compromise.",
-      "sample_reply_audio": "audio/2026-12-21/cv_5_reply.mp3"
+      "theme": "travel",
+      "situation_ko": "휴가지를 고르면서 친구에게 제주도에 가 본 적이 있는지 묻는 상황",
+      "sample_reply": "Yes, I went there with my family last summer.",
+      "sample_reply_audio": "audio/2026-12-22/cv_5_reply.mp3"
     }
   ]
 }
