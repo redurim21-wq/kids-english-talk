@@ -1,246 +1,313 @@
 {
   "schema_version": 1,
-  "date": "2026-12-23",
-  "day_index": 9,
+  "date": "2026-12-24",
+  "day_index": 10,
   "part5": [
     {
-      "id": "2026-12-23_p5_1",
+      "id": "2026-12-24_p5_1",
       "part": "part5",
-      "question": "The marketing director selected a graphic designer ------- portfolio displayed exceptional creativity and technical skill.",
+      "question": "All office staff members should ------- their computer passwords every three months.",
       "options": [
-        "whose",
-        "who",
-        "which",
-        "whom"
-      ],
-      "answer_index": 0,
-      "completed_sentence": "The marketing director selected a graphic designer whose portfolio displayed exceptional creativity and technical skill.",
-      "formula": "선행사(사람 명사) + whose + 명사(portfolio) + V",
-      "category": "관계사",
-      "translation": "마케팅 이사는 포트폴리오가 뛰어난 창의성과 기술적 역량을 보여준 그래픽 디자이너를 선택했다.",
-      "explanation": "선행사 a graphic designer 뒤에서 명사 portfolio를 수식하며 뒤따르는 절의 주어 역할을 연결하는 소유격 관계대명사가 필요하다.",
-      "wrong_tip": "who는 주격 관계대명사로 바로 뒤에 명사(portfolio)가 단독 주어로 올 수 없다.",
-      "vocab": [
-        {
-          "word": "exceptional",
-          "meaning": "뛰어난, 예외적인"
-        },
-        {
-          "word": "creativity",
-          "meaning": "창의성"
-        }
-      ],
-      "audio": "audio/2026-12-23/p5_1.mp3",
-      "blank_no": null,
-      "reserve_id": null
-    },
-    {
-      "id": "2026-12-23_p5_2",
-      "part": "part5",
-      "question": "Laboratory staff members should ------- protective goggles whenever they handle hazardous chemical substances.",
-      "options": [
-        "wears",
-        "wearing",
-        "wore",
-        "wear"
-      ],
-      "answer_index": 3,
-      "completed_sentence": "Laboratory staff members should wear protective goggles whenever they handle hazardous chemical substances.",
-      "formula": "조동사(should) + R",
-      "category": "조동사",
-      "translation": "실험실 직원들은 위험한 화학 물질을 다룰 때마다 항상 보호 안경을 착용해야 한다.",
-      "explanation": "조동사 should 바로 뒤에는 동사원형이 와야 하므로 wear가 정답이다.",
-      "wrong_tip": "wearing은 현재분사 또는 동명사 형태로 조동사 바로 뒤에 단독으로 올 수 없다.",
-      "vocab": [
-        {
-          "word": "hazardous",
-          "meaning": "위험한"
-        },
-        {
-          "word": "substance",
-          "meaning": "물질"
-        }
-      ],
-      "audio": "audio/2026-12-23/p5_2.mp3",
-      "blank_no": null,
-      "reserve_id": null
-    },
-    {
-      "id": "2026-12-23_p5_3",
-      "part": "part5",
-      "question": "The catering crew ------- fifty boxed meals to the downtown office two hours ago.",
-      "options": [
-        "ships",
-        "will ship",
-        "shipped",
-        "shipping"
-      ],
-      "answer_index": 2,
-      "completed_sentence": "The catering crew shipped fifty boxed meals to the downtown office two hours ago.",
-      "formula": "과거 시점 부사구(two hours ago) + 과거동사(shipped)",
-      "category": "시제",
-      "translation": "출장 뷔페 팀은 2시간 전에 시내 사무실로 도시락 50개를 보냈다.",
-      "explanation": "문말에 명백한 과거 시점을 나타내는 표현인 two hours ago가 있으므로 단순 과거 시제인 shipped가 적절하다.",
-      "wrong_tip": "will ship은 미래 시제이므로 과거 시점 부사구 two hours ago와 어울리지 않는다.",
-      "vocab": [
-        {
-          "word": "crew",
-          "meaning": "팀, 조, 승무원"
-        },
-        {
-          "word": "ship",
-          "meaning": "보내다, 운송하다"
-        }
-      ],
-      "audio": "audio/2026-12-23/p5_3.mp3",
-      "blank_no": null,
-      "reserve_id": null
-    },
-    {
-      "id": "2026-12-23_p5_4",
-      "part": "part5",
-      "question": "The publishing firm decided to ------- its latest fiction novel through widespread digital advertising campaigns.",
-      "options": [
-        "gather",
-        "promote",
-        "reside",
-        "hesitate"
+        "resetting",
+        "reset",
+        "to reset",
+        "resets"
       ],
       "answer_index": 1,
-      "completed_sentence": "The publishing firm decided to promote its latest fiction novel through widespread digital advertising campaigns.",
-      "formula": "to + 타동사(promote) + 목적어(novel)",
-      "category": "어휘",
-      "translation": "그 출판사는 대대적인 디지털 광고 캠페인을 통해 최신 소설을 홍보하기로 결정했다.",
-      "explanation": "광고 캠페인을 통해 신간 소설을 널리 알리고 판매를 촉진한다는 의미이므로 '홍보하다'라는 뜻의 promote가 가장 적절하다.",
-      "wrong_tip": "hesitate는 '망설이다'라는 의미의 자동사로 뒤에 목적어 its latest fiction novel을 바로 취할 수 없다.",
+      "completed_sentence": "All office staff members should reset their computer passwords every three months.",
+      "formula": "조동사(should) + R",
+      "category": "조동사",
+      "translation": "모든 사무실 직원은 3개월마다 컴퓨터 비밀번호를 재설정해야 합니다.",
+      "explanation": "조동사 should 뒤에는 주어에 관계없이 동사원형이 와야 하므로 reset이 정답이다.",
+      "wrong_tip": "to reset은 to부정사이므로 조동사 바로 뒤에 올 수 없다.",
       "vocab": [
         {
-          "word": "promote",
-          "meaning": "홍보하다, 촉진하다"
+          "word": "reset",
+          "meaning": "재설정하다"
         },
         {
-          "word": "widespread",
-          "meaning": "광범위한, 널리 퍼진"
+          "word": "password",
+          "meaning": "비밀번호"
         }
       ],
-      "audio": "audio/2026-12-23/p5_4.mp3",
+      "audio": "audio/2026-12-24/p5_1.mp3",
+      "blank_no": null,
+      "reserve_id": null
+    },
+    {
+      "id": "2026-12-24_p5_2",
+      "part": "part5",
+      "question": "Mr. Patel ------- the new marketing report to the vice president yesterday afternoon.",
+      "options": [
+        "is sending",
+        "sent",
+        "will send",
+        "sends"
+      ],
+      "answer_index": 1,
+      "completed_sentence": "Mr. Patel sent the new marketing report to the vice president yesterday afternoon.",
+      "formula": "과거 시간 표현(yesterday afternoon) + 과거 동사",
+      "category": "시제",
+      "translation": "파텔 씨는 어제 오후에 부사장에게 새 마케팅 보고서를 보냈습니다.",
+      "explanation": "문장 끝에 과거 시점을 나타내는 yesterday afternoon이 있으므로 과거동사 sent가 정답이다.",
+      "wrong_tip": "will send는 미래 시제를 나타내므로 과거 시간 표현과 함께 쓸 수 없다.",
+      "vocab": [
+        {
+          "word": "marketing",
+          "meaning": "마케팅"
+        },
+        {
+          "word": "president",
+          "meaning": "부사장, 회장"
+        }
+      ],
+      "audio": "audio/2026-12-24/p5_2.mp3",
+      "blank_no": null,
+      "reserve_id": null
+    },
+    {
+      "id": "2026-12-24_p5_3",
+      "part": "part5",
+      "question": "The user manual for the new laboratory equipment ------- clear safety instructions.",
+      "options": [
+        "contain",
+        "contains",
+        "have contained",
+        "containing"
+      ],
+      "answer_index": 1,
+      "completed_sentence": "The user manual for the new laboratory equipment contains clear safety instructions.",
+      "formula": "단수 주어(manual) + 단수 동사(contains)",
+      "category": "수일치",
+      "translation": "새 연구실 장비의 사용자 설명서에는 명확한 안전 지침이 포함되어 있습니다.",
+      "explanation": "전치사구의 수식을 받는 주어가 단수 명사 manual이므로 3인칭 단수 동사 contains가 정답이다.",
+      "wrong_tip": "contain은 복수 동사이므로 단수 주어인 manual과 수일치가 맞지 않는다.",
+      "vocab": [
+        {
+          "word": "equipment",
+          "meaning": "장비, 수행 용품"
+        },
+        {
+          "word": "instruction",
+          "meaning": "설명, 지침"
+        }
+      ],
+      "audio": "audio/2026-12-24/p5_3.mp3",
+      "blank_no": null,
+      "reserve_id": null
+    },
+    {
+      "id": "2026-12-24_p5_4",
+      "part": "part5",
+      "question": "The legal department recommended a ------- review of the official contract today.",
+      "options": [
+        "fragile",
+        "hectic",
+        "reluctant",
+        "thorough"
+      ],
+      "answer_index": 3,
+      "completed_sentence": "The legal department recommended a thorough review of the official contract today.",
+      "formula": "형용사 어휘 (문맥상 알맞은 형용사 선택)",
+      "category": "어휘",
+      "translation": "법무팀은 오늘 공식 계약서에 대한 철저한 검토를 권장했습니다.",
+      "explanation": "계약서에 대한 '철저한' 검토를 권장한다는 문맥이 가장 자연스러우므로 thorough가 정답이다.",
+      "wrong_tip": "reluctant는 '꺼리는, 마음 내키지 않는'이라는 의미로 검토를 수식하기에 어색하다.",
+      "vocab": [
+        {
+          "word": "thorough",
+          "meaning": "철저한, 면밀한"
+        },
+        {
+          "word": "contract",
+          "meaning": "계약서"
+        }
+      ],
+      "audio": "audio/2026-12-24/p5_4.mp3",
       "blank_no": null,
       "reserve_id": null
     }
   ],
   "reading_set": {
-    "part": "part7",
-    "doc_type": "예약 확인서",
-    "topic": "hotel reservation confirmation",
-    "passage_title": "Harbor View Hotel: Reservation Confirmation",
-    "passage_text": "Dear Ms. Allen,\nThank you for choosing the Harbor View Hotel. We are writing to confirm your reservation for two nights, from Friday, May 8, to Sunday, May 10. You have booked one double room with an ocean view, and the total cost is $320, including tax.\n\nCheck-in begins at 3 P.M., and check-out is at 11 A.M. If you plan to arrive after 9 P.M., please call the front desk so that we can hold your room. Breakfast is served every morning from 7 A.M. to 10 A.M. in the first-floor restaurant and is free for all hotel guests.\n\nParking is available behind the building for $15 per day. You may cancel your reservation without a fee until May 5. After that date, you will be charged for one night. We look forward to welcoming you.",
+    "part": "part6",
+    "doc_type": "일정 변경 통보",
+    "topic": "Safety Seminar Schedule Time Change",
+    "passage_title": "Schedule Adjustment for Safety Seminar",
+    "passage_text": "This company memo is to inform department directors that the upcoming fire safety seminar has been moved to Thursday afternoon. [[1]] emergency plumbing repairs in the main auditorium, the original room is no longer usable for our group gathering.\n\nThe session will now start at 2:00 P.M. in Room 402 on the fourth floor. Workers [[2]] registered early will receive priority seating near the speaker. [[3]]\n\nPlease request your staff to alter their personal schedules [[4]] so that everyone can participate without difficulty. We sincerely appreciate your cooperation and understanding regarding this sudden schedule change.",
     "passage_paragraphs_ko": [
-      "앨런 님께. 하버 뷰 호텔을 선택해 주셔서 감사합니다. 5월 8일 금요일부터 5월 10일 일요일까지 2박 예약을 확인해 드리고자 글을 드립니다. 바다 전망 더블룸 1개를 예약하셨으며, 총요금은 세금을 포함해 320달러입니다.",
-      "체크인은 오후 3시부터이고 체크아웃은 오전 11시입니다. 오후 9시 이후에 도착할 예정이라면 객실을 잡아 둘 수 있도록 프런트에 전화해 주세요. 아침 식사는 매일 오전 7시부터 10시까지 1층 식당에서 제공되며 모든 투숙객에게 무료입니다.",
-      "주차는 건물 뒤편에서 하루 15달러에 이용할 수 있습니다. 5월 5일까지는 수수료 없이 예약을 취소할 수 있습니다. 그 이후에는 1박 요금이 청구됩니다. 뵙기를 기대합니다."
+      "이 회사 메모는 다가오는 소방 안전 세미나가 목요일 오후로 변경되었음을 부서장들에게 알리기 위한 것입니다. 중앙 강당의 긴급 배관 수리로 인해, 기존 실은 당사의 단체 모임에 더 이상 사용할 수 없습니다.",
+      "세미나는 이제 4층 402호에서 오후 2시에 시작됩니다. 일찍 등록한 직원들은 강연자 가까운 우선 좌석을 받게 될 것입니다. 필요한 모든 안내서는 행사가 시작되기 전에 각 의자에 비치될 것입니다.",
+      "모든 사람이 어려움 없이 참가할 수 있도록 직원들에게 개인 일정을 적절히 변경하도록 요청해 주십시오. 이러한 갑작스러운 일정 변경에 대해 협조와 양해를 해주셔서 진심으로 감사드립니다."
     ],
-    "passage_audio": "audio/2026-12-23/passage.mp3",
-    "voice": "en-AU-WilliamMultilingualNeural",
+    "passage_audio": "audio/2026-12-24/passage.mp3",
+    "voice": "en-GB-RyanNeural",
     "questions": [
       {
-        "id": "2026-12-23_p7_1",
-        "part": "part7",
-        "question": "What is the purpose of the message?",
+        "id": "2026-12-24_p6_1",
+        "part": "part6",
+        "question": "------- emergency plumbing repairs in the main auditorium, the original room is no longer usable for our group gathering.",
         "options": [
-          "To advertise a new restaurant",
-          "To request a late payment",
-          "To confirm a hotel booking",
-          "To announce a price increase"
+          "Unless",
+          "In order that",
+          "Owing to",
+          "Although"
         ],
         "answer_index": 2,
-        "completed_sentence": "We are writing to confirm your reservation for two nights, from Friday, May 8, to Sunday, May 10.",
-        "formula": "목적 문제 → We are writing to + R 문장 찾기",
-        "category": "목적·주제",
-        "translation": "이 메시지의 목적은 무엇입니까?",
-        "explanation": "We are writing to confirm your reservation이라는 문장에 목적이 바로 나온다.",
-        "wrong_tip": "To request a late payment는 요금이 언급되지만 밀린 돈을 내라는 내용은 없으므로 틀리다.",
+        "completed_sentence": "Owing to emergency plumbing repairs in the main auditorium, the original room is no longer usable for our group gathering.",
+        "formula": "전치사구 = 전치사 + 명사구",
+        "category": "전치사/접속사",
+        "translation": "중앙 강당의 긴급 배관 수리로 인해, 기존 실은 당사의 단체 모임에 더 이상 사용할 수 없습니다.",
+        "explanation": "빈칸 뒤에 명사구 emergency plumbing repairs가 오므로 이유를 나타내는 전치사 Owing to가 정답이다.",
+        "wrong_tip": "Although와 Unless는 뒤에 주어와 동사를 갖춘 절이 와야 하므로 오답이다.",
         "vocab": [
           {
-            "word": "confirm",
-            "meaning": "확인하다"
+            "word": "emergency",
+            "meaning": "긴급, 비상"
           },
           {
-            "word": "reservation",
-            "meaning": "예약"
+            "word": "plumbing",
+            "meaning": "배관"
           }
         ],
-        "audio": "audio/2026-12-23/p7_1.mp3",
-        "blank_no": null,
+        "audio": "audio/2026-12-24/p6_1.mp3",
+        "blank_no": 1,
         "reserve_id": null
       },
       {
-        "id": "2026-12-23_p7_2",
-        "part": "part7",
-        "question": "What should Ms. Allen do if she will arrive after 9 P.M.?",
+        "id": "2026-12-24_p6_2",
+        "part": "part6",
+        "question": "Workers ------- registered early will receive priority seating near the speaker.",
         "options": [
-          "Contact the front desk",
-          "Pay an extra $15",
-          "Cancel her reservation",
-          "Use the restaurant entrance"
-        ],
-        "answer_index": 0,
-        "completed_sentence": "If you plan to arrive after 9 P.M., please call the front desk so that we can hold your room.",
-        "formula": "조건 문제 → If you plan to + R 문장 찾기",
-        "category": "세부 정보",
-        "translation": "앨런 씨가 오후 9시 이후에 도착한다면 무엇을 해야 합니까?",
-        "explanation": "9시 이후에 도착하면 프런트에 전화하라고 했고, call을 contact로 바꿔 썼다.",
-        "wrong_tip": "Pay an extra $15의 15달러는 늦은 도착이 아니라 하루 주차 요금이다.",
-        "vocab": [
-          {
-            "word": "arrive",
-            "meaning": "도착하다"
-          },
-          {
-            "word": "front desk",
-            "meaning": "프런트, 안내 데스크"
-          }
-        ],
-        "audio": "audio/2026-12-23/p7_2.mp3",
-        "blank_no": null,
-        "reserve_id": null
-      },
-      {
-        "id": "2026-12-23_p7_3",
-        "part": "part7",
-        "question": "What is provided at no additional cost?",
-        "options": [
-          "Parking",
-          "Late check-out",
-          "Airport transportation",
-          "Breakfast"
+          "whom",
+          "which",
+          "whose",
+          "who"
         ],
         "answer_index": 3,
-        "completed_sentence": "Breakfast is served every morning from 7 A.M. to 10 A.M. in the first-floor restaurant and is free for all hotel guests.",
-        "formula": "no additional cost = free",
-        "category": "세부 정보",
-        "translation": "추가 비용 없이 제공되는 것은 무엇입니까?",
-        "explanation": "아침 식사가 모든 투숙객에게 free라고 했으므로 추가 비용이 없다.",
-        "wrong_tip": "Parking은 이용할 수 있지만 하루 15달러를 내야 한다.",
+        "completed_sentence": "Workers who registered early will receive priority seating near the speaker.",
+        "formula": "선행사(사람) + 주격 관계대명사(who) + 동사",
+        "category": "관계사",
+        "translation": "일찍 등록한 직원들은 강연자 가까운 우선 좌석을 받게 될 것입니다.",
+        "explanation": "선행사 Workers가 사람이고 뒤에 동사 registered가 이어지므로 주격 관계대명사 who가 정답이다.",
+        "wrong_tip": "which는 사물 선행사에 쓰이고 whose는 소유격 관계대명사이므로 오답이다.",
         "vocab": [
           {
-            "word": "provide",
-            "meaning": "제공하다"
+            "word": "register",
+            "meaning": "등록하다"
           },
           {
-            "word": "additional",
-            "meaning": "추가의"
+            "word": "priority",
+            "meaning": "우선순위, 우선의"
           }
         ],
-        "audio": "audio/2026-12-23/p7_3.mp3",
-        "blank_no": null,
+        "audio": "audio/2026-12-24/p6_2.mp3",
+        "blank_no": 2,
+        "reserve_id": null
+      },
+      {
+        "id": "2026-12-24_p6_3",
+        "part": "part6",
+        "question": "-------",
+        "options": [
+          "All necessary manuals will be placed on each chair before the event begins.",
+          "The kitchen team will prepare meals for all visitors.",
+          "A short evaluation form will be sent by mail next week.",
+          "The parking lot will undergo major expansion next month."
+        ],
+        "answer_index": 0,
+        "completed_sentence": "All necessary manuals will be placed on each chair before the event begins.",
+        "formula": "문맥에 맞는 문장 연결 = 앞뒤 문장의 흐름 및 내용 파악",
+        "category": "문장 고르기",
+        "translation": "필요한 모든 안내서는 행사가 시작되기 전에 각 의자에 비치될 것입니다.",
+        "explanation": "앞문장에서 세미나 장소와 좌석 관련 안내를 하고 있으므로 세미나 자료 배치에 관한 내용이 자연스럽게 연결된다.",
+        "wrong_tip": "The kitchen team will prepare meals for all visitors는 식사 준비에 관한 글로 세미나 좌석 안내 흐름을 벗어난다.",
+        "vocab": [
+          {
+            "word": "manual",
+            "meaning": "안내서, 설명서"
+          },
+          {
+            "word": "place",
+            "meaning": "놓다, 배치하다"
+          }
+        ],
+        "audio": "audio/2026-12-24/p6_3.mp3",
+        "blank_no": 3,
+        "reserve_id": null
+      },
+      {
+        "id": "2026-12-24_p6_4",
+        "part": "part6",
+        "question": "Please request your staff to alter their personal schedules ------- so that everyone can participate without difficulty.",
+        "options": [
+          "appropriately",
+          "hardly",
+          "equally",
+          "formerly"
+        ],
+        "answer_index": 0,
+        "completed_sentence": "Please request your staff to alter their personal schedules appropriately so that everyone can participate without difficulty.",
+        "formula": "동사(alter) 수식 = 상황에 맞는 부사 선택",
+        "category": "어휘",
+        "translation": "모든 사람이 어려움 없이 참가할 수 있도록 직원들에게 개인 일정을 적절히 변경하도록 요청해 주십시오.",
+        "explanation": "변경되는 세미나 시간에 맞춰 개인 일정을 '적절하게' 조정해 달라는 의미이므로 부사 appropriately가 정답이다.",
+        "wrong_tip": "formerly는 '이전에'라는 뜻이므로 미래의 일정 조정을 알리는 문맥에 어울리지 않는다.",
+        "vocab": [
+          {
+            "word": "alter",
+            "meaning": "변경하다, 바꾸다"
+          },
+          {
+            "word": "appropriately",
+            "meaning": "적절하게"
+          }
+        ],
+        "audio": "audio/2026-12-24/p6_4.mp3",
+        "blank_no": 4,
         "reserve_id": null
       }
     ],
-    "reserve_id": "reserve_p7_1"
+    "reserve_id": null
   },
   "conversation": [
     {
-      "id": "2026-12-23_cv_1",
+      "id": "2026-12-24_cv_1",
+      "part": "conversation",
+      "question": "How ------- your flight to Singapore last night?",
+      "options": [
+        "did",
+        "were",
+        "is",
+        "was"
+      ],
+      "answer_index": 3,
+      "completed_sentence": "How was your flight to Singapore last night?",
+      "formula": "How was(were) + 명사",
+      "category": "How was(were) + 명사",
+      "translation": "어젯밤 싱가포르행 비행은 어땠어요?",
+      "explanation": "flight는 단수이고 last night는 과거이므로 was를 쓴다.",
+      "wrong_tip": "were는 복수 주어와 쓰는 동사라 단수인 your flight와 맞지 않는다.",
+      "vocab": [
+        {
+          "word": "flight",
+          "meaning": "비행, 항공편"
+        },
+        {
+          "word": "smooth",
+          "meaning": "순조로운"
+        }
+      ],
+      "audio": "audio/2026-12-24/cv_1.mp3",
+      "blank_no": null,
+      "reserve_id": "reserve_cv_8",
+      "pattern_id": 8,
+      "theme": "travel",
+      "situation_ko": "어젯밤 싱가포르에 도착한 친구에게 비행이 어땠는지 묻는 상황",
+      "sample_reply": "It was smooth, and I slept most of the way.",
+      "sample_reply_audio": "audio/2026-12-24/cv_1_reply.mp3"
+    },
+    {
+      "id": "2026-12-24_cv_2",
       "part": "conversation",
       "question": "Are you still ------- on the budget report?",
       "options": [
@@ -266,89 +333,53 @@
           "meaning": "거의"
         }
       ],
-      "audio": "audio/2026-12-23/cv_1.mp3",
+      "audio": "audio/2026-12-24/cv_2.mp3",
       "blank_no": null,
       "reserve_id": "reserve_cv_10",
       "pattern_id": 10,
       "theme": "work",
       "situation_ko": "늦게까지 남아 있는 동료에게 아직 보고서 작업 중인지 묻는 상황",
       "sample_reply": "Yes, but I'm almost done.",
-      "sample_reply_audio": "audio/2026-12-23/cv_1_reply.mp3"
+      "sample_reply_audio": "audio/2026-12-24/cv_2_reply.mp3"
     },
     {
-      "id": "2026-12-23_cv_2",
+      "id": "2026-12-24_cv_3",
       "part": "conversation",
-      "question": "Do you want to ------- a movie after dinner?",
+      "question": "When did you ------- the hotel room?",
       "options": [
-        "listen",
-        "read",
-        "watch",
-        "cook"
+        "catch",
+        "borrow",
+        "pack",
+        "book"
       ],
-      "answer_index": 2,
-      "completed_sentence": "Do you want to watch a movie after dinner?",
-      "formula": "Do you want to + R",
-      "category": "Do you want to + R",
-      "translation": "저녁 먹고 영화 볼래요?",
-      "explanation": "영화를 본다는 뜻은 watch a movie로 표현한다.",
-      "wrong_tip": "listen은 소리를 듣는다는 뜻이고 뒤에 to가 필요하다.",
+      "answer_index": 3,
+      "completed_sentence": "When did you book the hotel room?",
+      "formula": "When did you + R",
+      "category": "When did you + R",
+      "translation": "호텔 방은 언제 예약했어요?",
+      "explanation": "호텔 방을 예약한다는 뜻의 동사는 book이다.",
+      "wrong_tip": "borrow는 물건을 빌렸다가 돌려준다는 뜻이라 호텔 방에는 쓰지 않는다.",
       "vocab": [
         {
-          "word": "watch",
-          "meaning": "보다"
+          "word": "book",
+          "meaning": "예약하다"
         },
         {
-          "word": "funny",
-          "meaning": "재미있는"
+          "word": "ago",
+          "meaning": "~ 전에"
         }
       ],
-      "audio": "audio/2026-12-23/cv_2.mp3",
+      "audio": "audio/2026-12-24/cv_3.mp3",
       "blank_no": null,
-      "reserve_id": "reserve_cv_6",
-      "pattern_id": 6,
-      "theme": "family",
-      "situation_ko": "저녁을 먹으며 가족에게 영화를 보자고 제안하는 상황",
-      "sample_reply": "Sure. Let's find something funny.",
-      "sample_reply_audio": "audio/2026-12-23/cv_2_reply.mp3"
+      "reserve_id": "reserve_cv_3",
+      "pattern_id": 3,
+      "theme": "travel",
+      "situation_ko": "함께 여행 가는 친구에게 호텔을 언제 예약했는지 묻는 상황",
+      "sample_reply": "I booked it about two weeks ago.",
+      "sample_reply_audio": "audio/2026-12-24/cv_3_reply.mp3"
     },
     {
-      "id": "2026-12-23_cv_3",
-      "part": "conversation",
-      "question": "Are you gonna ------- the team lunch tomorrow?",
-      "options": [
-        "join",
-        "joining",
-        "joined",
-        "to join"
-      ],
-      "answer_index": 0,
-      "completed_sentence": "Are you gonna join the team lunch tomorrow?",
-      "formula": "Are you gonna + R",
-      "category": "Are you gonna + R",
-      "translation": "내일 팀 점심에 함께할 거예요?",
-      "explanation": "gonna는 going to의 구어체이고 뒤에는 동사원형이 온다.",
-      "wrong_tip": "gonna에 이미 to가 들어 있으므로 to join을 쓰면 to가 두 번 나온다.",
-      "vocab": [
-        {
-          "word": "join",
-          "meaning": "함께하다"
-        },
-        {
-          "word": "client",
-          "meaning": "고객"
-        }
-      ],
-      "audio": "audio/2026-12-23/cv_3.mp3",
-      "blank_no": null,
-      "reserve_id": "reserve_cv_7",
-      "pattern_id": 7,
-      "theme": "work",
-      "situation_ko": "동료에게 내일 팀 점심에 올 것인지 묻는 상황",
-      "sample_reply": "I'd love to, but I have a client meeting at noon.",
-      "sample_reply_audio": "audio/2026-12-23/cv_3_reply.mp3"
-    },
-    {
-      "id": "2026-12-23_cv_4",
+      "id": "2026-12-24_cv_4",
       "part": "conversation",
       "question": "Do you want me to ------- the table before dinner?",
       "options": [
@@ -374,50 +405,50 @@
           "meaning": "거의"
         }
       ],
-      "audio": "audio/2026-12-23/cv_4.mp3",
+      "audio": "audio/2026-12-24/cv_4.mp3",
       "blank_no": null,
       "reserve_id": "reserve_cv_1",
       "pattern_id": 1,
       "theme": "family",
       "situation_ko": "저녁을 요리하는 배우자에게 그릇과 수저를 대신 놓겠다고 제안하는 상황",
       "sample_reply": "Yes, please. The food is almost ready.",
-      "sample_reply_audio": "audio/2026-12-23/cv_4_reply.mp3"
+      "sample_reply_audio": "audio/2026-12-24/cv_4_reply.mp3"
     },
     {
-      "id": "2026-12-23_cv_5",
+      "id": "2026-12-24_cv_5",
       "part": "conversation",
-      "question": "How come ------- so early yesterday?",
+      "question": "How long does it take to ------- to the airport by subway?",
       "options": [
-        "did you leave",
-        "you leaving",
-        "you left",
-        "were you leave"
+        "get",
+        "arrive",
+        "reach",
+        "visit"
       ],
-      "answer_index": 2,
-      "completed_sentence": "How come you left so early yesterday?",
-      "formula": "How come + S + V",
-      "category": "How come + S + V",
-      "translation": "어제 왜 그렇게 일찍 갔어요?",
-      "explanation": "How come 뒤에는 의문문 어순이 아니라 주어 + 동사 순서가 온다.",
-      "wrong_tip": "did you leave는 Why 뒤에 쓰는 의문문 어순이라 How come 뒤에는 올 수 없다.",
+      "answer_index": 0,
+      "completed_sentence": "How long does it take to get to the airport by subway?",
+      "formula": "How long does it take to + R",
+      "category": "How long does it take to + R",
+      "translation": "지하철로 공항까지 가는 데 얼마나 걸려요?",
+      "explanation": "뒤의 to와 함께 '~에 도착하다'라는 뜻이 되는 동사는 get이다.",
+      "wrong_tip": "reach는 to 없이 바로 장소가 오는 동사다.",
       "vocab": [
         {
-          "word": "leave",
-          "meaning": "떠나다, 퇴근하다"
+          "word": "take",
+          "meaning": "(시간이) 걸리다"
         },
         {
-          "word": "appointment",
-          "meaning": "예약, 약속"
+          "word": "get to",
+          "meaning": "~에 도착하다"
         }
       ],
-      "audio": "audio/2026-12-23/cv_5.mp3",
+      "audio": "audio/2026-12-24/cv_5.mp3",
       "blank_no": null,
-      "reserve_id": "reserve_cv_2",
-      "pattern_id": 2,
-      "theme": "work",
-      "situation_ko": "어제 일찍 퇴근한 동료에게 이유를 묻는 상황",
-      "sample_reply": "I had a dentist appointment at four.",
-      "sample_reply_audio": "audio/2026-12-23/cv_5_reply.mp3"
+      "reserve_id": "reserve_cv_11",
+      "pattern_id": 11,
+      "theme": "travel",
+      "situation_ko": "호텔 직원에게 공항까지 지하철로 걸리는 시간을 묻는 상황",
+      "sample_reply": "It takes about forty minutes from here.",
+      "sample_reply_audio": "audio/2026-12-24/cv_5_reply.mp3"
     }
   ]
 }
