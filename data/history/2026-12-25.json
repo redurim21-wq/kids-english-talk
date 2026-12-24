@@ -130,14 +130,14 @@
   ],
   "reading_set": {
     "part": "part7",
-    "doc_type": "예약 확인서",
-    "topic": "hotel reservation confirmation",
-    "passage_title": "Harbor View Hotel: Reservation Confirmation",
-    "passage_text": "Dear Ms. Allen,\nThank you for choosing the Harbor View Hotel. We are writing to confirm your reservation for two nights, from Friday, May 8, to Sunday, May 10. You have booked one double room with an ocean view, and the total cost is $320, including tax.\n\nCheck-in begins at 3 P.M., and check-out is at 11 A.M. If you plan to arrive after 9 P.M., please call the front desk so that we can hold your room. Breakfast is served every morning from 7 A.M. to 10 A.M. in the first-floor restaurant and is free for all hotel guests.\n\nParking is available behind the building for $15 per day. You may cancel your reservation without a fee until May 5. After that date, you will be charged for one night. We look forward to welcoming you.",
+    "doc_type": "행사 일정표",
+    "topic": "Regional Craft and Design Fair Schedule",
+    "passage_title": "Fall Craft and Design Showcase Schedule",
+    "passage_text": "The Metro Design Center will host the Fall Craft and Design Showcase on Saturday, October 14. This special event highlights innovative creations by talented artisans from across the state. General admission fees are $15 per adult and $10 for students. Entry fees cover full access to exhibit halls, demonstration booths, and interactive sessions throughout the day.\n\nEvent Timetable:\n9:00 AM - Opening Ceremony and Welcome Address (Main Hall)\n10:30 AM - Sustainable Woodworking Demonstration (Room B)\n12:00 PM - Lunch Break and Acoustic Music Performance (Outdoor Courtyard)\n1:30 PM - Digital Illustration Techniques (Computer Lab)\n3:30 PM - Panel Discussion: Modern Interior Trends (Auditorium)\n\nVisitor Details: Tickets can be bought at the main gate or online via our official Web site. Free car parking is situated in Lot C behind the main building. Visitors showing valid student cards will obtain reduced admission rates. For inquiries regarding group orders, please contact info@metrodesigncenter.org.",
     "passage_paragraphs_ko": [
-      "앨런 님께. 하버 뷰 호텔을 선택해 주셔서 감사합니다. 5월 8일 금요일부터 5월 10일 일요일까지 2박 예약을 확인해 드리고자 글을 드립니다. 바다 전망 더블룸 1개를 예약하셨으며, 총요금은 세금을 포함해 320달러입니다.",
-      "체크인은 오후 3시부터이고 체크아웃은 오전 11시입니다. 오후 9시 이후에 도착할 예정이라면 객실을 잡아 둘 수 있도록 프런트에 전화해 주세요. 아침 식사는 매일 오전 7시부터 10시까지 1층 식당에서 제공되며 모든 투숙객에게 무료입니다.",
-      "주차는 건물 뒤편에서 하루 15달러에 이용할 수 있습니다. 5월 5일까지는 수수료 없이 예약을 취소할 수 있습니다. 그 이후에는 1박 요금이 청구됩니다. 뵙기를 기대합니다."
+      "메트로 디자인 센터는 10월 14일 토요일에 가을 공예 및 디자인 쇼케이스를 개최합니다. 이 특별한 행사는 주 전역의 재능 있는 공예가들이 선보이는 혁신적인 작품들을 조명합니다. 일반 입장료는 성인 1인당 15달러, 학생은 10달러입니다. 입장료에는 전시장, 시연 부스, 하루 동안 진행되는 참여형 세션에 대한 전체 입장 권한이 포함되어 있습니다.",
+      "행사 일정:\n오전 9:00 - 개회식 및 환영사 (메인 홀)\n오전 10:30 - 지속 가능한 목공 시연 (B실)\n오후 12:00 - 점심시간 및 어쿠스틱 음악 공연 (야외 중정)\n오후 1:30 - 디지털 일러스트레이션 기법 (컴퓨터 랩)\n오후 3:30 - 패널 토론: 현대 인테리어 트렌드 (강당)",
+      "관람객 안내: 입장권은 정문이나 공식 웹사이트를 통해 구매할 수 있습니다. 무료 자동차 주차장은 본관 뒤편 C구역에 위치해 있습니다. 유효한 학생증을 제시하는 관람객은 할인된 입장 요금을 적용받습니다. 단체 주문에 관한 문의 사항은 info@metrodesigncenter.org로 연락해 주시기 바랍니다."
     ],
     "passage_audio": "audio/2026-12-25/passage.mp3",
     "voice": "en-CA-LiamNeural",
@@ -145,28 +145,32 @@
       {
         "id": "2026-12-25_p7_1",
         "part": "part7",
-        "question": "What is the purpose of the message?",
+        "question": "What is the main purpose of the notice?",
         "options": [
-          "To advertise a new restaurant",
-          "To request a late payment",
-          "To confirm a hotel booking",
-          "To announce a price increase"
+          "To advertise discounted prices on handcrafted furniture",
+          "To explain safety guidelines for a woodworking workshop",
+          "To announce the schedule and details for a design showcase",
+          "To recruit volunteers for an upcoming art gallery opening"
         ],
         "answer_index": 2,
-        "completed_sentence": "We are writing to confirm your reservation for two nights, from Friday, May 8, to Sunday, May 10.",
-        "formula": "목적 문제 → We are writing to + R 문장 찾기",
+        "completed_sentence": "The Metro Design Center will host the Fall Craft and Design Showcase on Saturday, October 14.",
+        "formula": "목적 문제 → 행사 개최를 알리는 첫 문장의 핵심 주제 확인",
         "category": "목적·주제",
-        "translation": "이 메시지의 목적은 무엇입니까?",
-        "explanation": "We are writing to confirm your reservation이라는 문장에 목적이 바로 나온다.",
-        "wrong_tip": "To request a late payment는 요금이 언급되지만 밀린 돈을 내라는 내용은 없으므로 틀리다.",
+        "translation": "이 안내문의 주요 목적은 무엇인가?",
+        "explanation": "첫 번째 문장에서 디자인 쇼케이스 개최 소식을 밝히고 전체 일정과 관람 안내를 전달하고 있으므로 행사의 일정과 세부 사항을 알리는 것이 목적이다.",
+        "wrong_tip": "To advertise discounted prices on handcrafted furniture는 공예품과 관련된 행사 내용 때문에 헷갈릴 수 있으나, 가구 할인 판매를 광고하는 글이 아니므로 오답이다.",
         "vocab": [
           {
-            "word": "confirm",
-            "meaning": "확인하다"
+            "word": "showcase",
+            "meaning": "전시회, 쇼케이스"
           },
           {
-            "word": "reservation",
-            "meaning": "예약"
+            "word": "artisan",
+            "meaning": "공예가, 장인"
+          },
+          {
+            "word": "admission",
+            "meaning": "입장, 입장료"
           }
         ],
         "audio": "audio/2026-12-25/p7_1.mp3",
@@ -176,28 +180,28 @@
       {
         "id": "2026-12-25_p7_2",
         "part": "part7",
-        "question": "What should Ms. Allen do if she will arrive after 9 P.M.?",
+        "question": "What activity is scheduled to take place at 1:30 PM?",
         "options": [
-          "Contact the front desk",
-          "Pay an extra $15",
-          "Cancel her reservation",
-          "Use the restaurant entrance"
+          "A live woodworking demonstration in Room B",
+          "A panel discussion about interior design",
+          "An acoustic music performance in the courtyard",
+          "A session on digital illustration techniques"
         ],
-        "answer_index": 0,
-        "completed_sentence": "If you plan to arrive after 9 P.M., please call the front desk so that we can hold your room.",
-        "formula": "조건 문제 → If you plan to + R 문장 찾기",
+        "answer_index": 3,
+        "completed_sentence": "1:30 PM - Digital Illustration Techniques (Computer Lab)",
+        "formula": "세부 정보 문제 → 질문의 특정 시간대(1:30 PM) 항목 확인",
         "category": "세부 정보",
-        "translation": "앨런 씨가 오후 9시 이후에 도착한다면 무엇을 해야 합니까?",
-        "explanation": "9시 이후에 도착하면 프런트에 전화하라고 했고, call을 contact로 바꿔 썼다.",
-        "wrong_tip": "Pay an extra $15의 15달러는 늦은 도착이 아니라 하루 주차 요금이다.",
+        "translation": "오후 1:30에 진행될 예정인 활동은 무엇인가?",
+        "explanation": "일정표에서 오후 1:30 시간대를 보면 컴퓨터 랩에서 디지털 일러스트레이션 기법 세션이 진행된다고 명시되어 있다.",
+        "wrong_tip": "A panel discussion about interior design은 본문에 등장하지만 오후 1:30이 아닌 오후 3:30에 예정되어 있으므로 오답이다.",
         "vocab": [
           {
-            "word": "arrive",
-            "meaning": "도착하다"
+            "word": "illustration",
+            "meaning": "일러스트레이션, 삽화"
           },
           {
-            "word": "front desk",
-            "meaning": "프런트, 안내 데스크"
+            "word": "technique",
+            "meaning": "기법, 기술"
           }
         ],
         "audio": "audio/2026-12-25/p7_2.mp3",
@@ -207,28 +211,28 @@
       {
         "id": "2026-12-25_p7_3",
         "part": "part7",
-        "question": "What is provided at no additional cost?",
+        "question": "How can visitors receive a reduced rate on admission?",
         "options": [
-          "Parking",
-          "Late check-out",
-          "Airport transportation",
-          "Breakfast"
+          "By visiting the administrative office",
+          "By purchasing group tickets over the phone",
+          "By showing a valid student card",
+          "By parking their cars in Lot C"
         ],
-        "answer_index": 3,
-        "completed_sentence": "Breakfast is served every morning from 7 A.M. to 10 A.M. in the first-floor restaurant and is free for all hotel guests.",
-        "formula": "no additional cost = free",
+        "answer_index": 2,
+        "completed_sentence": "Visitors showing valid student cards will obtain reduced admission rates.",
+        "formula": "세부 정보 문제 → 할인 요금(reduced admission rates)의 조건 문장 찾기",
         "category": "세부 정보",
-        "translation": "추가 비용 없이 제공되는 것은 무엇입니까?",
-        "explanation": "아침 식사가 모든 투숙객에게 free라고 했으므로 추가 비용이 없다.",
-        "wrong_tip": "Parking은 이용할 수 있지만 하루 15달러를 내야 한다.",
+        "translation": "관람객은 어떻게 입장료 할인을 받을 수 있는가?",
+        "explanation": "마지막 문단에서 유효한 학생증을 제시하는 관람객에게 할인된 입장 요금이 적용된다고 기재되어 있다.",
+        "wrong_tip": "By parking their cars in Lot C는 본문에 주차 정보로 언급되지만 입장료 할인 혜택의 조건이 아니므로 오답이다.",
         "vocab": [
           {
-            "word": "provide",
-            "meaning": "제공하다"
+            "word": "valid",
+            "meaning": "유효한"
           },
           {
-            "word": "additional",
-            "meaning": "추가의"
+            "word": "obtain",
+            "meaning": "얻다, 받다"
           }
         ],
         "audio": "audio/2026-12-25/p7_3.mp3",
@@ -236,187 +240,187 @@
         "reserve_id": null
       }
     ],
-    "reserve_id": "reserve_p7_1"
+    "reserve_id": null
   },
   "conversation": [
     {
       "id": "2026-12-25_cv_1",
       "part": "conversation",
-      "question": "How ------- your flight to Singapore last night?",
+      "question": "Do you know where Mom ------- her reading glasses?",
       "options": [
-        "did",
-        "were",
-        "is",
-        "was"
+        "misplaced",
+        "donated",
+        "repaired",
+        "borrowed"
       ],
-      "answer_index": 3,
-      "completed_sentence": "How was your flight to Singapore last night?",
-      "formula": "How was(were) + 명사",
-      "category": "How was(were) + 명사",
-      "translation": "어젯밤 싱가포르행 비행은 어땠어요?",
-      "explanation": "flight는 단수이고 last night는 과거이므로 was를 쓴다.",
-      "wrong_tip": "were는 복수 주어와 쓰는 동사라 단수인 your flight와 맞지 않는다.",
+      "answer_index": 0,
+      "completed_sentence": "Do you know where Mom misplaced her reading glasses?",
+      "formula": "Do you know + Wh- + S + V",
+      "category": "Do you know + Wh- + S + V",
+      "translation": "엄마가 돋보기안경을 어디에 두었는지 아시나요?",
+      "explanation": "어디에 두었는지 찾지 못하는 상황이므로 '잘못 두다, 잊어버리다'라는 뜻의 misplaced가 적절하다.",
+      "wrong_tip": "borrowed는 '빌렸다'라는 뜻이므로 집 안에서 안경 위치를 묻는 맥락에 어울리지 않는다.",
       "vocab": [
         {
-          "word": "flight",
-          "meaning": "비행, 항공편"
+          "word": "misplace",
+          "meaning": "잘못 두다, 잊어버리다"
         },
         {
-          "word": "smooth",
-          "meaning": "순조로운"
+          "word": "reading glasses",
+          "meaning": "돋보기안경"
         }
       ],
       "audio": "audio/2026-12-25/cv_1.mp3",
       "blank_no": null,
-      "reserve_id": "reserve_cv_8",
-      "pattern_id": 8,
-      "theme": "travel",
-      "situation_ko": "어젯밤 싱가포르에 도착한 친구에게 비행이 어땠는지 묻는 상황",
-      "sample_reply": "It was smooth, and I slept most of the way.",
+      "reserve_id": null,
+      "pattern_id": 5,
+      "theme": "family",
+      "situation_ko": "엄마가 돋보기안경을 어디에 두었는지 몰라 찾는 상황에서 가족에게 묻는 말",
+      "sample_reply": "I think she put them on the kitchen counter.",
       "sample_reply_audio": "audio/2026-12-25/cv_1_reply.mp3"
     },
     {
       "id": "2026-12-25_cv_2",
       "part": "conversation",
-      "question": "Did you ------- the front door this morning?",
+      "question": "Do you want to ------- fresh seafood at the harbor tonight?",
       "options": [
-        "locked",
-        "lock",
-        "locking",
-        "locks"
+        "tried",
+        "tries",
+        "trying",
+        "try"
       ],
-      "answer_index": 1,
-      "completed_sentence": "Did you lock the front door this morning?",
-      "formula": "Did you + R",
-      "category": "Did you + R",
-      "translation": "오늘 아침에 현관문 잠갔어요?",
-      "explanation": "Did you 뒤에는 동사원형이 온다.",
-      "wrong_tip": "locked를 쓰면 Did와 함께 과거를 두 번 표시하게 되어 틀리다.",
+      "answer_index": 3,
+      "completed_sentence": "Do you want to try fresh seafood at the harbor tonight?",
+      "formula": "Do you want to + R",
+      "category": "Do you want to + R",
+      "translation": "오늘 밤 항구에서 신선한 해산물을 먹어보고 싶나요?",
+      "explanation": "Do you want to 패턴 뒤에는 동사원형이 와야 하므로 try가 정답이다.",
+      "wrong_tip": "trying은 to 뒤에 올 수 없는 동명사 형태이다.",
       "vocab": [
         {
-          "word": "lock",
-          "meaning": "잠그다"
+          "word": "seafood",
+          "meaning": "해산물"
         },
         {
-          "word": "front door",
-          "meaning": "현관문"
+          "word": "harbor",
+          "meaning": "항구"
         }
       ],
       "audio": "audio/2026-12-25/cv_2.mp3",
       "blank_no": null,
-      "reserve_id": "reserve_cv_9",
-      "pattern_id": 9,
-      "theme": "family",
-      "situation_ko": "외출 중에 배우자에게 현관문을 잠갔는지 확인하는 상황",
-      "sample_reply": "Yes, I checked it twice before we left.",
+      "reserve_id": null,
+      "pattern_id": 6,
+      "theme": "travel",
+      "situation_ko": "여행지 저녁에 항구 근처 해산물 식당에 갈지 동행에게 제안하는 상황",
+      "sample_reply": "Sure, that sounds delicious! Let's go.",
       "sample_reply_audio": "audio/2026-12-25/cv_2_reply.mp3"
     },
     {
       "id": "2026-12-25_cv_3",
       "part": "conversation",
-      "question": "Do you know where ------- the extra printer paper?",
+      "question": "------- assist the new colleague with the system update today?",
       "options": [
-        "do they keep",
-        "they keep",
-        "they keeping",
-        "keep they"
+        "Did you gonna",
+        "Are you gonna",
+        "Do you gonna",
+        "Are you"
       ],
       "answer_index": 1,
-      "completed_sentence": "Do you know where they keep the extra printer paper?",
-      "formula": "Do you know + Wh- + S + V",
-      "category": "Do you know + Wh- + S + V",
-      "translation": "여분의 프린터 용지를 어디에 두는지 아세요?",
-      "explanation": "Do you know 뒤의 의문사절은 주어 + 동사 순서로 쓴다.",
-      "wrong_tip": "do they keep은 직접 물을 때 쓰는 의문문 어순이라 Do you know 뒤에는 올 수 없다.",
+      "completed_sentence": "Are you gonna assist the new colleague with the system update today?",
+      "formula": "Are you gonna + R",
+      "category": "Are you gonna + R",
+      "translation": "오늘 새 동료가 시스템 업데이트하는 것을 도와줄 예정인가요?",
+      "explanation": "'~할 예정이다'라는 미래 계획을 묻는 질문 틀은 'Are you gonna + 동사원형'이다. gonna는 going to의 구어체 표현이다.",
+      "wrong_tip": "Are you 다음에는 동사원형 assist가 바로 올 수 없으므로 오답이다.",
       "vocab": [
         {
-          "word": "extra",
-          "meaning": "여분의"
+          "word": "colleague",
+          "meaning": "직장 동료"
         },
         {
-          "word": "cabinet",
-          "meaning": "수납장"
+          "word": "assist",
+          "meaning": "돕다, 보조하다"
         }
       ],
       "audio": "audio/2026-12-25/cv_3.mp3",
       "blank_no": null,
-      "reserve_id": "reserve_cv_5",
-      "pattern_id": 5,
+      "reserve_id": null,
+      "pattern_id": 7,
       "theme": "work",
-      "situation_ko": "복사 용지가 떨어져서 동료에게 여분이 있는 곳을 묻는 상황",
-      "sample_reply": "It's in the cabinet next to the copier.",
+      "situation_ko": "오늘 신입 동료의 업무를 도와줄 예정인지 옆 자리 동료에게 확인하는 상황",
+      "sample_reply": "Yes, I'll show him how to use the software after lunch.",
       "sample_reply_audio": "audio/2026-12-25/cv_3_reply.mp3"
     },
     {
       "id": "2026-12-25_cv_4",
       "part": "conversation",
-      "question": "Do you want me to ------- the table before dinner?",
+      "question": "Are you still ------- the living room wall with that blue paint?",
       "options": [
-        "pour",
-        "set",
-        "cook",
-        "fold"
+        "baking",
+        "painting",
+        "sweeping",
+        "ironing"
       ],
       "answer_index": 1,
-      "completed_sentence": "Do you want me to set the table before dinner?",
-      "formula": "Do you want me to + R",
-      "category": "Do you want me to + R",
-      "translation": "저녁 먹기 전에 내가 상을 차릴까요?",
-      "explanation": "식탁에 그릇과 수저를 놓는다는 뜻은 set the table로 표현한다.",
-      "wrong_tip": "cook은 음식을 요리한다는 뜻이라 the table과 함께 쓸 수 없다.",
+      "completed_sentence": "Are you still painting the living room wall with that blue paint?",
+      "formula": "Are you still + V-ing",
+      "category": "Are you still + V-ing·형용사",
+      "translation": "아직도 저 파란색 페인트로 거실 벽을 칠하고 있나요?",
+      "explanation": "파란색 페인트(blue paint)로 거실 벽에 작업을 하고 있는지 묻는 맥락이므로 painting이 적절하다.",
+      "wrong_tip": "baking은 빵 등을 굽는 행동이므로 벽과 페인트가 등장하는 문맥에 어울리지 않는다.",
       "vocab": [
         {
-          "word": "set the table",
-          "meaning": "상을 차리다"
+          "word": "living room",
+          "meaning": "거실"
         },
         {
-          "word": "almost",
-          "meaning": "거의"
+          "word": "paint",
+          "meaning": "페인트, 칠하다"
         }
       ],
       "audio": "audio/2026-12-25/cv_4.mp3",
       "blank_no": null,
-      "reserve_id": "reserve_cv_1",
-      "pattern_id": 1,
+      "reserve_id": null,
+      "pattern_id": 10,
       "theme": "family",
-      "situation_ko": "저녁을 요리하는 배우자에게 그릇과 수저를 대신 놓겠다고 제안하는 상황",
-      "sample_reply": "Yes, please. The food is almost ready.",
+      "situation_ko": "파란색 페인트로 거실 벽 칠 작업을 아직 진행 중인지 집안 식구에게 묻는 상황",
+      "sample_reply": "Yeah, I just need to finish this last section.",
       "sample_reply_audio": "audio/2026-12-25/cv_4_reply.mp3"
     },
     {
       "id": "2026-12-25_cv_5",
       "part": "conversation",
-      "question": "Are you still ------- on the budget report?",
+      "question": "How long does it take to ------- the main server after an outage?",
       "options": [
-        "work",
-        "worked",
-        "working",
-        "works"
+        "reboots",
+        "rebooted",
+        "rebooting",
+        "reboot"
       ],
-      "answer_index": 2,
-      "completed_sentence": "Are you still working on the budget report?",
-      "formula": "Are you still + V-ing·형용사",
-      "category": "Are you still + V-ing·형용사",
-      "translation": "아직 예산 보고서 작업 중이에요?",
-      "explanation": "Are you still 뒤에 동사의 -ing형이 오면 '아직 ~하는 중이에요?'라는 뜻이 된다.",
-      "wrong_tip": "work는 be동사 are 바로 뒤에 올 수 없는 동사원형이다.",
+      "answer_index": 3,
+      "completed_sentence": "How long does it take to reboot the main server after an outage?",
+      "formula": "How long does it take to + R",
+      "category": "How long does it take to + R",
+      "translation": "시스템 중단 후 메인 서버를 재부팅하는 데 시간이 얼마나 걸리나요?",
+      "explanation": "How long does it take to 구문 뒤에는 동사원형이 위치해야 하므로 reboot가 정답이다.",
+      "wrong_tip": "rebooting은 to 뒤에 올 수 없는 동명사 형태이므로 오답이다.",
       "vocab": [
         {
-          "word": "budget",
-          "meaning": "예산"
+          "word": "reboot",
+          "meaning": "재부팅하다"
         },
         {
-          "word": "almost",
-          "meaning": "거의"
+          "word": "outage",
+          "meaning": "정전, 시스템 중단"
         }
       ],
       "audio": "audio/2026-12-25/cv_5.mp3",
       "blank_no": null,
-      "reserve_id": "reserve_cv_10",
-      "pattern_id": 10,
+      "reserve_id": null,
+      "pattern_id": 11,
       "theme": "work",
-      "situation_ko": "늦게까지 남아 있는 동료에게 아직 보고서 작업 중인지 묻는 상황",
-      "sample_reply": "Yes, but I'm almost done.",
+      "situation_ko": "시스템 장애 후 메인 서버 재부팅 소요 시간을 동료 엔지니어에게 묻는 상황",
+      "sample_reply": "It usually takes about ten minutes if there are no errors.",
       "sample_reply_audio": "audio/2026-12-25/cv_5_reply.mp3"
     }
   ]
