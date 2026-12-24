@@ -6,138 +6,126 @@
     {
       "id": "2026-12-25_p5_1",
       "part": "part5",
-      "question": "Ms. Carter ------- the quarterly sales report to all department managers yesterday afternoon.",
+      "question": "The hotel staff ------- the new room rates on the official website next Monday.",
       "options": [
-        "sends",
-        "has sent",
-        "sent",
-        "will send"
+        "publishes",
+        "will publish",
+        "publishing",
+        "published"
       ],
-      "answer_index": 2,
-      "completed_sentence": "Ms. Carter sent the quarterly sales report to all department managers yesterday afternoon.",
-      "formula": "과거 시점(yesterday) → 과거 시제",
+      "answer_index": 1,
+      "completed_sentence": "The hotel staff will publish the new room rates on the official website next Monday.",
+      "formula": "시간 표현(next Monday) + 미래 시제(will + R)",
       "category": "시제",
-      "translation": "카터 씨는 어제 오후 모든 부서장에게 분기 매출 보고서를 보냈습니다.",
-      "explanation": "yesterday afternoon은 끝난 과거 시점이므로 과거 시제를 쓴다.",
-      "wrong_tip": "has sent 같은 현재완료는 yesterday처럼 분명한 과거 시점과 함께 쓸 수 없다.",
+      "translation": "호텔 직원은 다음 주 월요일에 공식 웹사이트에 새로운 객실 요금을 게시할 것입니다.",
+      "explanation": "문장에 미래를 나타내는 시간 표현인 next Monday가 있으므로 미래 시제 동사 형태인 will publish가 정답이다.",
+      "wrong_tip": "published는 과거 시제 동사이므로 미래 시간 표현과 함께 쓰일 수 없다.",
       "vocab": [
         {
-          "word": "quarterly",
-          "meaning": "분기의"
+          "word": "publish",
+          "meaning": "게시하다, 발표하다"
         },
         {
-          "word": "department",
-          "meaning": "부서"
+          "word": "official",
+          "meaning": "공식적인"
         }
       ],
       "audio": "audio/2026-12-25/p5_1.mp3",
       "blank_no": null,
-      "reserve_id": "reserve_p5_2"
+      "reserve_id": null
     },
     {
       "id": "2026-12-25_p5_2",
       "part": "part5",
-      "question": "The list of approved suppliers ------- updated every month by the purchasing team.",
+      "question": "Each worker in the design department ------- a new laptop computer every two years.",
       "options": [
-        "are",
-        "were",
-        "have",
-        "is"
+        "receive",
+        "receives",
+        "are receiving",
+        "receiving"
       ],
-      "answer_index": 3,
-      "completed_sentence": "The list of approved suppliers is updated every month by the purchasing team.",
-      "formula": "단수 주어(The list) + is",
+      "answer_index": 1,
+      "completed_sentence": "Each worker in the design department receives a new laptop computer every two years.",
+      "formula": "Each + 단수 주어 + 단수 동사",
       "category": "수일치",
-      "translation": "승인된 공급업체 목록은 매달 구매팀이 업데이트합니다.",
-      "explanation": "주어는 suppliers가 아니라 단수인 The list이므로 단수 동사를 쓴다.",
-      "wrong_tip": "are는 바로 앞의 suppliers에 맞춘 복수 동사라서 단수 주어 The list와 맞지 않는다.",
+      "translation": "디자인 부서의 각 직원들은 2년마다 새 노트북 컴퓨터를 받습니다.",
+      "explanation": "주어가 수식어를 동반한 Each worker로 3인칭 단수이므로 단수 동사인 receives가 와야 한다.",
+      "wrong_tip": "receive는 복수 동사이므로 단수 주어인 Each worker의 수일치에 맞지 않는다.",
       "vocab": [
         {
-          "word": "approve",
-          "meaning": "승인하다"
+          "word": "worker",
+          "meaning": "직원, 작업자"
         },
         {
-          "word": "supplier",
-          "meaning": "공급업체"
-        },
-        {
-          "word": "purchase",
-          "meaning": "구매하다"
+          "word": "receive",
+          "meaning": "받다, 수령하다"
         }
       ],
       "audio": "audio/2026-12-25/p5_2.mp3",
       "blank_no": null,
-      "reserve_id": "reserve_p5_3"
+      "reserve_id": null
     },
     {
       "id": "2026-12-25_p5_3",
       "part": "part5",
-      "question": "The outdoor concert was canceled ------- heavy rain was expected throughout the entire weekend.",
+      "question": "Ms. Carter called the main office ------- the recent changes to the work schedule.",
       "options": [
-        "because",
-        "because of",
-        "despite",
-        "during"
+        "regarding",
+        "regardless",
+        "regard",
+        "regarded"
       ],
       "answer_index": 0,
-      "completed_sentence": "The outdoor concert was canceled because heavy rain was expected throughout the entire weekend.",
-      "formula": "because + S + V",
+      "completed_sentence": "Ms. Carter called the main office regarding the recent changes to the work schedule.",
+      "formula": "전치사(regarding) + 명사구",
       "category": "전치사/접속사",
-      "translation": "주말 내내 폭우가 예상되어 야외 콘서트가 취소되었습니다.",
-      "explanation": "뒤에 주어(heavy rain)와 동사(was)가 있는 절이 오므로 접속사가 필요하다.",
-      "wrong_tip": "because of는 뜻은 같지만 전치사라서 뒤에 절이 아니라 명사만 올 수 있다.",
+      "translation": "카터 씨는 근무 일정의 최근 변경 사항에 관해 본사로 전화했습니다.",
+      "explanation": "빈칸 뒤에 명사구(the recent changes...)가 이어지므로 '~에 관하여'라는 의미를 지닌 전치사 regarding이 정답이다.",
+      "wrong_tip": "regard는 동사이므로 명사구를 바로 수식하는 전치사 자리에 올 수 없다.",
       "vocab": [
         {
-          "word": "cancel",
-          "meaning": "취소하다"
+          "word": "regarding",
+          "meaning": "~에 관하여"
         },
         {
-          "word": "expect",
-          "meaning": "예상하다"
-        },
-        {
-          "word": "entire",
-          "meaning": "전체의"
+          "word": "schedule",
+          "meaning": "일정"
         }
       ],
       "audio": "audio/2026-12-25/p5_3.mp3",
       "blank_no": null,
-      "reserve_id": "reserve_p5_4"
+      "reserve_id": null
     },
     {
       "id": "2026-12-25_p5_4",
       "part": "part5",
-      "question": "Please ------- your seat online at least two days before the training session begins.",
+      "question": "The store clerk managed to ------- potential buyers by offering a special gift.",
       "options": [
-        "arrive",
-        "reserve",
-        "expire",
-        "inform"
+        "measure",
+        "calculate",
+        "separate",
+        "attract"
       ],
-      "answer_index": 1,
-      "completed_sentence": "Please reserve your seat online at least two days before the training session begins.",
-      "formula": "reserve + 명사(~을 예약하다)",
+      "answer_index": 3,
+      "completed_sentence": "The store clerk managed to attract potential buyers by offering a special gift.",
+      "formula": "to + V(동사원형)",
       "category": "어휘",
-      "translation": "교육이 시작되기 최소 이틀 전에 온라인으로 좌석을 예약해 주세요.",
-      "explanation": "seat을 목적어로 받아 '좌석을 예약하다'라는 뜻이 되는 것은 reserve다.",
-      "wrong_tip": "inform은 '~에게 알리다'라는 뜻이라 사람이 목적어로 와야 한다.",
+      "translation": "점원은 특별한 선물을 제공함으로써 잠재 구매자들을 끌어들일 수 있었습니다.",
+      "explanation": "문맥상 특별 선물을 활용해 잠재 구매 고객을 '끌어들이다'라는 의미를 가진 동사 attract가 가장 적절하다.",
+      "wrong_tip": "calculate는 '계산하다'라는 뜻으로 문맥상 구매자를 대상으로 하는 행동으로 어색하다.",
       "vocab": [
         {
-          "word": "reserve",
-          "meaning": "예약하다"
+          "word": "attract",
+          "meaning": "끌어들이다, 유인하다"
         },
         {
-          "word": "at least",
-          "meaning": "최소한"
-        },
-        {
-          "word": "training session",
-          "meaning": "교육"
+          "word": "potential",
+          "meaning": "잠재적인"
         }
       ],
       "audio": "audio/2026-12-25/p5_4.mp3",
       "blank_no": null,
-      "reserve_id": "reserve_p5_6"
+      "reserve_id": null
     }
   ],
   "reading_set": {
@@ -254,6 +242,78 @@
     {
       "id": "2026-12-25_cv_1",
       "part": "conversation",
+      "question": "How ------- your flight to Singapore last night?",
+      "options": [
+        "did",
+        "were",
+        "is",
+        "was"
+      ],
+      "answer_index": 3,
+      "completed_sentence": "How was your flight to Singapore last night?",
+      "formula": "How was(were) + 명사",
+      "category": "How was(were) + 명사",
+      "translation": "어젯밤 싱가포르행 비행은 어땠어요?",
+      "explanation": "flight는 단수이고 last night는 과거이므로 was를 쓴다.",
+      "wrong_tip": "were는 복수 주어와 쓰는 동사라 단수인 your flight와 맞지 않는다.",
+      "vocab": [
+        {
+          "word": "flight",
+          "meaning": "비행, 항공편"
+        },
+        {
+          "word": "smooth",
+          "meaning": "순조로운"
+        }
+      ],
+      "audio": "audio/2026-12-25/cv_1.mp3",
+      "blank_no": null,
+      "reserve_id": "reserve_cv_8",
+      "pattern_id": 8,
+      "theme": "travel",
+      "situation_ko": "어젯밤 싱가포르에 도착한 친구에게 비행이 어땠는지 묻는 상황",
+      "sample_reply": "It was smooth, and I slept most of the way.",
+      "sample_reply_audio": "audio/2026-12-25/cv_1_reply.mp3"
+    },
+    {
+      "id": "2026-12-25_cv_2",
+      "part": "conversation",
+      "question": "Did you ------- the front door this morning?",
+      "options": [
+        "locked",
+        "lock",
+        "locking",
+        "locks"
+      ],
+      "answer_index": 1,
+      "completed_sentence": "Did you lock the front door this morning?",
+      "formula": "Did you + R",
+      "category": "Did you + R",
+      "translation": "오늘 아침에 현관문 잠갔어요?",
+      "explanation": "Did you 뒤에는 동사원형이 온다.",
+      "wrong_tip": "locked를 쓰면 Did와 함께 과거를 두 번 표시하게 되어 틀리다.",
+      "vocab": [
+        {
+          "word": "lock",
+          "meaning": "잠그다"
+        },
+        {
+          "word": "front door",
+          "meaning": "현관문"
+        }
+      ],
+      "audio": "audio/2026-12-25/cv_2.mp3",
+      "blank_no": null,
+      "reserve_id": "reserve_cv_9",
+      "pattern_id": 9,
+      "theme": "family",
+      "situation_ko": "외출 중에 배우자에게 현관문을 잠갔는지 확인하는 상황",
+      "sample_reply": "Yes, I checked it twice before we left.",
+      "sample_reply_audio": "audio/2026-12-25/cv_2_reply.mp3"
+    },
+    {
+      "id": "2026-12-25_cv_3",
+      "part": "conversation",
       "question": "Do you know where ------- the extra printer paper?",
       "options": [
         "do they keep",
@@ -278,85 +338,13 @@
           "meaning": "수납장"
         }
       ],
-      "audio": "audio/2026-12-25/cv_1.mp3",
+      "audio": "audio/2026-12-25/cv_3.mp3",
       "blank_no": null,
       "reserve_id": "reserve_cv_5",
       "pattern_id": 5,
       "theme": "work",
       "situation_ko": "복사 용지가 떨어져서 동료에게 여분이 있는 곳을 묻는 상황",
       "sample_reply": "It's in the cabinet next to the copier.",
-      "sample_reply_audio": "audio/2026-12-25/cv_1_reply.mp3"
-    },
-    {
-      "id": "2026-12-25_cv_2",
-      "part": "conversation",
-      "question": "Do you want to ------- a movie after dinner?",
-      "options": [
-        "listen",
-        "read",
-        "watch",
-        "cook"
-      ],
-      "answer_index": 2,
-      "completed_sentence": "Do you want to watch a movie after dinner?",
-      "formula": "Do you want to + R",
-      "category": "Do you want to + R",
-      "translation": "저녁 먹고 영화 볼래요?",
-      "explanation": "영화를 본다는 뜻은 watch a movie로 표현한다.",
-      "wrong_tip": "listen은 소리를 듣는다는 뜻이고 뒤에 to가 필요하다.",
-      "vocab": [
-        {
-          "word": "watch",
-          "meaning": "보다"
-        },
-        {
-          "word": "funny",
-          "meaning": "재미있는"
-        }
-      ],
-      "audio": "audio/2026-12-25/cv_2.mp3",
-      "blank_no": null,
-      "reserve_id": "reserve_cv_6",
-      "pattern_id": 6,
-      "theme": "family",
-      "situation_ko": "저녁을 먹으며 가족에게 영화를 보자고 제안하는 상황",
-      "sample_reply": "Sure. Let's find something funny.",
-      "sample_reply_audio": "audio/2026-12-25/cv_2_reply.mp3"
-    },
-    {
-      "id": "2026-12-25_cv_3",
-      "part": "conversation",
-      "question": "Are you gonna ------- the team lunch tomorrow?",
-      "options": [
-        "join",
-        "joining",
-        "joined",
-        "to join"
-      ],
-      "answer_index": 0,
-      "completed_sentence": "Are you gonna join the team lunch tomorrow?",
-      "formula": "Are you gonna + R",
-      "category": "Are you gonna + R",
-      "translation": "내일 팀 점심에 함께할 거예요?",
-      "explanation": "gonna는 going to의 구어체이고 뒤에는 동사원형이 온다.",
-      "wrong_tip": "gonna에 이미 to가 들어 있으므로 to join을 쓰면 to가 두 번 나온다.",
-      "vocab": [
-        {
-          "word": "join",
-          "meaning": "함께하다"
-        },
-        {
-          "word": "client",
-          "meaning": "고객"
-        }
-      ],
-      "audio": "audio/2026-12-25/cv_3.mp3",
-      "blank_no": null,
-      "reserve_id": "reserve_cv_7",
-      "pattern_id": 7,
-      "theme": "work",
-      "situation_ko": "동료에게 내일 팀 점심에 올 것인지 묻는 상황",
-      "sample_reply": "I'd love to, but I have a client meeting at noon.",
       "sample_reply_audio": "audio/2026-12-25/cv_3_reply.mp3"
     },
     {
@@ -398,37 +386,37 @@
     {
       "id": "2026-12-25_cv_5",
       "part": "conversation",
-      "question": "How come ------- so early yesterday?",
+      "question": "Are you still ------- on the budget report?",
       "options": [
-        "did you leave",
-        "you leaving",
-        "you left",
-        "were you leave"
+        "work",
+        "worked",
+        "working",
+        "works"
       ],
       "answer_index": 2,
-      "completed_sentence": "How come you left so early yesterday?",
-      "formula": "How come + S + V",
-      "category": "How come + S + V",
-      "translation": "어제 왜 그렇게 일찍 갔어요?",
-      "explanation": "How come 뒤에는 의문문 어순이 아니라 주어 + 동사 순서가 온다.",
-      "wrong_tip": "did you leave는 Why 뒤에 쓰는 의문문 어순이라 How come 뒤에는 올 수 없다.",
+      "completed_sentence": "Are you still working on the budget report?",
+      "formula": "Are you still + V-ing·형용사",
+      "category": "Are you still + V-ing·형용사",
+      "translation": "아직 예산 보고서 작업 중이에요?",
+      "explanation": "Are you still 뒤에 동사의 -ing형이 오면 '아직 ~하는 중이에요?'라는 뜻이 된다.",
+      "wrong_tip": "work는 be동사 are 바로 뒤에 올 수 없는 동사원형이다.",
       "vocab": [
         {
-          "word": "leave",
-          "meaning": "떠나다, 퇴근하다"
+          "word": "budget",
+          "meaning": "예산"
         },
         {
-          "word": "appointment",
-          "meaning": "예약, 약속"
+          "word": "almost",
+          "meaning": "거의"
         }
       ],
       "audio": "audio/2026-12-25/cv_5.mp3",
       "blank_no": null,
-      "reserve_id": "reserve_cv_2",
-      "pattern_id": 2,
+      "reserve_id": "reserve_cv_10",
+      "pattern_id": 10,
       "theme": "work",
-      "situation_ko": "어제 일찍 퇴근한 동료에게 이유를 묻는 상황",
-      "sample_reply": "I had a dentist appointment at four.",
+      "situation_ko": "늦게까지 남아 있는 동료에게 아직 보고서 작업 중인지 묻는 상황",
+      "sample_reply": "Yes, but I'm almost done.",
       "sample_reply_audio": "audio/2026-12-25/cv_5_reply.mp3"
     }
   ]
