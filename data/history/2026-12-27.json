@@ -1,0 +1,435 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-27",
+  "day_index": 13,
+  "part5": [
+    {
+      "id": "2026-12-27_p5_1",
+      "part": "part5",
+      "question": "------- the legal department grants written approval, no staff members may disclose the sales report.",
+      "options": [
+        "Unless",
+        "Except",
+        "Unlike",
+        "Without"
+      ],
+      "answer_index": 0,
+      "completed_sentence": "Unless the legal department grants written approval, no staff members may disclose the sales report.",
+      "formula": "접속사(Unless) + S + V ~, S + V ~",
+      "category": "전치사/접속사",
+      "translation": "법무팀이 서면 승인을 하지 않는 한, 어떤 직원도 매출 보고서를 공개해서는 안 된다.",
+      "explanation": "빈칸 뒤에 주어(the legal department)와 동사(grants)를 갖춘 완전한 절이 이어지므로 조건의 접속사 Unless가 정답이다.",
+      "wrong_tip": "Without은 전치사이므로 뒤에 주어와 동사를 갖춘 절을 이끌 수 없다.",
+      "vocab": [
+        {
+          "word": "disclose",
+          "meaning": "공개하다, 누설하다"
+        },
+        {
+          "word": "grant",
+          "meaning": "승인하다, 허가하다"
+        }
+      ],
+      "audio": "audio/2026-12-27/p5_1.mp3",
+      "blank_no": null,
+      "reserve_id": null
+    },
+    {
+      "id": "2026-12-27_p5_2",
+      "part": "part5",
+      "question": "The firm hired an architect ------- designed several energy-efficient buildings in modern cities.",
+      "options": [
+        "who",
+        "whom",
+        "which",
+        "whose"
+      ],
+      "answer_index": 0,
+      "completed_sentence": "The firm hired an architect who designed several energy-efficient buildings in modern cities.",
+      "formula": "선행사(사람 명사) + 주격 관계대명사(who) + V",
+      "category": "관계사",
+      "translation": "그 회사는 현대 도시들에 여러 에너지 효율적인 건물을 설계한 건축가를 고용했다.",
+      "explanation": "선행사가 사람(an architect)이고 뒤에 주어가 없는 동사(designed)가 이어지므로 주격 관계대명사 who가 와야 한다.",
+      "wrong_tip": "whom은 목적격 관계대명사이므로 바로 뒤에 동사가 이어지는 주격 자리에 쓸 수 없다.",
+      "vocab": [
+        {
+          "word": "architect",
+          "meaning": "건축가"
+        },
+        {
+          "word": "energy-efficient",
+          "meaning": "에너지 효율이 높은"
+        }
+      ],
+      "audio": "audio/2026-12-27/p5_2.mp3",
+      "blank_no": null,
+      "reserve_id": null
+    },
+    {
+      "id": "2026-12-27_p5_3",
+      "part": "part5",
+      "question": "Drivers must ------- speed limits in school zones to keep young children safe.",
+      "options": [
+        "obey",
+        "obeys",
+        "obeyed",
+        "obeying"
+      ],
+      "answer_index": 0,
+      "completed_sentence": "Drivers must obey speed limits in school zones to keep young children safe.",
+      "formula": "조동사(must) + R",
+      "category": "조동사",
+      "translation": "운전자들은 어린아이들을 안전하게 지키기 위해 스쿨존에서 속도 제한을 준수해야 한다.",
+      "explanation": "조동사 must 뒤에는 주어의 인칭이나 수와 상관없이 항상 동사원형이 와야 한다.",
+      "wrong_tip": "obeys는 3인칭 단수 현재형 동사이므로 조동사 바로 뒤에 올 수 없다.",
+      "vocab": [
+        {
+          "word": "obey",
+          "meaning": "준수하다, 따르다"
+        },
+        {
+          "word": "limit",
+          "meaning": "제한, 한도"
+        }
+      ],
+      "audio": "audio/2026-12-27/p5_3.mp3",
+      "blank_no": null,
+      "reserve_id": null
+    },
+    {
+      "id": "2026-12-27_p5_4",
+      "part": "part5",
+      "question": "The company offered a ------- bonus to reward team members for their outstanding performance.",
+      "options": [
+        "generous",
+        "reluctant",
+        "cautious",
+        "distant"
+      ],
+      "answer_index": 0,
+      "completed_sentence": "The company offered a generous bonus to reward team members for their outstanding performance.",
+      "formula": "형용사 + 명사",
+      "category": "어휘",
+      "translation": "그 회사는 팀원들의 뛰어난 성과를 포상하기 위해 후한 보너스를 제공했다.",
+      "explanation": "뛰어난 성과(outstanding performance)에 대해 보상으로 지급하기에 알맞은 형용사는 '후한, 넉넉한'의 뜻을 지닌 generous다.",
+      "wrong_tip": "cautious는 '조심스러운, 신중한'이라는 의미이므로 보너스를 꾸며주기에 문맥상 어색하다.",
+      "vocab": [
+        {
+          "word": "generous",
+          "meaning": "후한, 아낌없는"
+        },
+        {
+          "word": "outstanding",
+          "meaning": "뛰어난, 두드러진"
+        }
+      ],
+      "audio": "audio/2026-12-27/p5_4.mp3",
+      "blank_no": null,
+      "reserve_id": null
+    }
+  ],
+  "reading_set": {
+    "part": "part7",
+    "doc_type": "영수증 또는 쿠폰",
+    "topic": "Apex Auto Care Service Receipt",
+    "passage_title": "Apex Auto Care Center - Transaction Summary",
+    "passage_text": "Apex Auto Care Center\n458 Maple Road, Springfield\nOpening Hours: Monday through Saturday, 8:00 AM to 6:00 PM\nDate: October 14\nTime: 02:15 PM\nInvoice No: AC-89402\n\nServices Completed:\nStandard Oil Filter Replacement - $45.00\nBrake Fluid System Refill - $30.00\nFour Wheel Tire Rotation - $25.00\nState Environmental Service Fee - $3.00\nState Sales Tax Amount - $5.00\nTotal Amount Paid: $108.00\nPayment Method: Credit Card\n\nThank you for choosing Apex Auto Care Center for your car care needs. Bring this document upon your return to get $15 off any service total over $80. Show this receipt at the customer desk when paying. This special deal remains active through November 30. It cannot be combined with other discount offers. For inquiries or further details, call our office line at 555-0198.",
+    "passage_paragraphs_ko": [
+      "Apex 자동차 정비 센터\n스프링필드 메이플 로드 458\n영업시간: 월요일부터 토요일, 오전 8:00 ~ 오후 6:00\n날짜: 10월 14일\n시간: 오후 02:15\n청구서 번호: AC-89402",
+      "완료된 서비스:\n기본 엔진 오일 필터 교체 - $45.00\n브레이크 오일 시스템 보충 - $30.00\n4바퀴 타이어 위치 변경 - $25.00\n주 환경 서비스 수수료 - $3.00\n주 판매세 금액 - $5.00\n총 결제 금액: $108.00\n결제 방식: 신용카드",
+      "고객님의 자동차 관리 필요를 위해 Apex 자동차 정비 센터를 선택해 주셔서 감사합니다. 다시 방문하실 때 이 문서를 지참하시면 $80 이상의 모든 서비스 총액에서 $15 할인을 받으실 수 있습니다. 결제 시 고객 데스크에 이 영수증을 제시해 주세요. 이 특별 혜택은 11월 30일까지 유효합니다. 다른 할인 혜택과 중복 적용할 수 없습니다. 문의 사항이나 자세한 정보는 저희 사무실 전화 555-0198로 연락주시기 바랍니다."
+    ],
+    "passage_audio": "audio/2026-12-27/passage.mp3",
+    "voice": "en-US-AndrewNeural",
+    "questions": [
+      {
+        "id": "2026-12-27_p7_1",
+        "part": "part7",
+        "question": "What is the main purpose of the document?",
+        "options": [
+          "To advertise a sale on new tire products",
+          "To announce extended opening hours for the shop",
+          "To request a change in a service date",
+          "To document a payment for auto services and offer a discount"
+        ],
+        "answer_index": 3,
+        "completed_sentence": "Thank you for choosing Apex Auto Care Center for your car care needs.",
+        "formula": "문서 목적 파악 → 결제 내역과 할인 혜택 내용 확인",
+        "category": "목적·주제",
+        "translation": "이 문서의 주요 목적은 무엇인가?",
+        "explanation": "문서는 정비 서비스 결제 내역을 증빙함과 동시에 다음 방문 시 사용할 수 있는 할인 쿠폰 혜택을 안내하고 있다.",
+        "wrong_tip": "To announce extended opening hours for the shop은 영업시간 정보가 상단에 기재되어 있으나 문서 전체의 작성 목적은 아니다.",
+        "vocab": [
+          {
+            "word": "document",
+            "meaning": "서류, 문서"
+          },
+          {
+            "word": "discount",
+            "meaning": "할인"
+          },
+          {
+            "word": "total",
+            "meaning": "총액"
+          }
+        ],
+        "audio": "audio/2026-12-27/p7_1.mp3",
+        "blank_no": null,
+        "reserve_id": null
+      },
+      {
+        "id": "2026-12-27_p7_2",
+        "part": "part7",
+        "question": "How much did the brake fluid system refill cost?",
+        "options": [
+          "$108.00",
+          "$45.00",
+          "$30.00",
+          "$25.00"
+        ],
+        "answer_index": 2,
+        "completed_sentence": "Brake Fluid System Refill - $30.00",
+        "formula": "세부 정보 찾기 → 특정 항목(Brake Fluid System Refill)의 금액 확인",
+        "category": "세부 정보",
+        "translation": "브레이크 오일 시스템 보충 비용은 얼마인가?",
+        "explanation": "본문의 Services Completed 구역에서 Brake Fluid System Refill 항목의 금액은 $30.00로 명시되어 있다.",
+        "wrong_tip": "$25.00는 타이어 위치 변경(Tire Rotation)의 비용이므로 오답이다.",
+        "vocab": [
+          {
+            "word": "refill",
+            "meaning": "보충, 리필"
+          },
+          {
+            "word": "replacement",
+            "meaning": "교체"
+          },
+          {
+            "word": "amount",
+            "meaning": "금액, 수량"
+          }
+        ],
+        "audio": "audio/2026-12-27/p7_2.mp3",
+        "blank_no": null,
+        "reserve_id": null
+      },
+      {
+        "id": "2026-12-27_p7_3",
+        "part": "part7",
+        "question": "What is stated about the special deal?",
+        "options": [
+          "It requires showing a membership card.",
+          "It applies to service totals under $80.",
+          "It remains active through November 30.",
+          "It can be combined with other discount offers."
+        ],
+        "answer_index": 2,
+        "completed_sentence": "This special deal remains active through November 30.",
+        "formula": "세부 정보 찾기 → 할인 조건 및 유효 기간 문장 확인",
+        "category": "세부 정보",
+        "translation": "특별 혜택에 대해 언급된 사실은 무엇인가?",
+        "explanation": "본문 마지막 문단에서 이 특별 혜택은 11월 30일까지 유지된다고 언급되어 있다.",
+        "wrong_tip": "It applies to service totals under $80는 본문의 $80 초과 조건과 반대되므로 오답이다.",
+        "vocab": [
+          {
+            "word": "active",
+            "meaning": "유효한, 활동적인"
+          },
+          {
+            "word": "combined",
+            "meaning": "결합된"
+          },
+          {
+            "word": "inquiry",
+            "meaning": "문의"
+          }
+        ],
+        "audio": "audio/2026-12-27/p7_3.mp3",
+        "blank_no": null,
+        "reserve_id": null
+      }
+    ],
+    "reserve_id": null
+  },
+  "conversation": [
+    {
+      "id": "2026-12-27_cv_1",
+      "part": "conversation",
+      "question": "Do you know where ------- the extra printer paper?",
+      "options": [
+        "do they keep",
+        "they keep",
+        "they keeping",
+        "keep they"
+      ],
+      "answer_index": 1,
+      "completed_sentence": "Do you know where they keep the extra printer paper?",
+      "formula": "Do you know + Wh- + S + V",
+      "category": "Do you know + Wh- + S + V",
+      "translation": "여분의 프린터 용지를 어디에 두는지 아세요?",
+      "explanation": "Do you know 뒤의 의문사절은 주어 + 동사 순서로 쓴다.",
+      "wrong_tip": "do they keep은 직접 물을 때 쓰는 의문문 어순이라 Do you know 뒤에는 올 수 없다.",
+      "vocab": [
+        {
+          "word": "extra",
+          "meaning": "여분의"
+        },
+        {
+          "word": "cabinet",
+          "meaning": "수납장"
+        }
+      ],
+      "audio": "audio/2026-12-27/cv_1.mp3",
+      "blank_no": null,
+      "reserve_id": "reserve_cv_5",
+      "pattern_id": 5,
+      "theme": "work",
+      "situation_ko": "복사 용지가 떨어져서 동료에게 여분이 있는 곳을 묻는 상황",
+      "sample_reply": "It's in the cabinet next to the copier.",
+      "sample_reply_audio": "audio/2026-12-27/cv_1_reply.mp3"
+    },
+    {
+      "id": "2026-12-27_cv_2",
+      "part": "conversation",
+      "question": "Do you want to ------- a movie after dinner?",
+      "options": [
+        "listen",
+        "read",
+        "watch",
+        "cook"
+      ],
+      "answer_index": 2,
+      "completed_sentence": "Do you want to watch a movie after dinner?",
+      "formula": "Do you want to + R",
+      "category": "Do you want to + R",
+      "translation": "저녁 먹고 영화 볼래요?",
+      "explanation": "영화를 본다는 뜻은 watch a movie로 표현한다.",
+      "wrong_tip": "listen은 소리를 듣는다는 뜻이고 뒤에 to가 필요하다.",
+      "vocab": [
+        {
+          "word": "watch",
+          "meaning": "보다"
+        },
+        {
+          "word": "funny",
+          "meaning": "재미있는"
+        }
+      ],
+      "audio": "audio/2026-12-27/cv_2.mp3",
+      "blank_no": null,
+      "reserve_id": "reserve_cv_6",
+      "pattern_id": 6,
+      "theme": "family",
+      "situation_ko": "저녁을 먹으며 가족에게 영화를 보자고 제안하는 상황",
+      "sample_reply": "Sure. Let's find something funny.",
+      "sample_reply_audio": "audio/2026-12-27/cv_2_reply.mp3"
+    },
+    {
+      "id": "2026-12-27_cv_3",
+      "part": "conversation",
+      "question": "Are you gonna ------- the team lunch tomorrow?",
+      "options": [
+        "join",
+        "joining",
+        "joined",
+        "to join"
+      ],
+      "answer_index": 0,
+      "completed_sentence": "Are you gonna join the team lunch tomorrow?",
+      "formula": "Are you gonna + R",
+      "category": "Are you gonna + R",
+      "translation": "내일 팀 점심에 함께할 거예요?",
+      "explanation": "gonna는 going to의 구어체이고 뒤에는 동사원형이 온다.",
+      "wrong_tip": "gonna에 이미 to가 들어 있으므로 to join을 쓰면 to가 두 번 나온다.",
+      "vocab": [
+        {
+          "word": "join",
+          "meaning": "함께하다"
+        },
+        {
+          "word": "client",
+          "meaning": "고객"
+        }
+      ],
+      "audio": "audio/2026-12-27/cv_3.mp3",
+      "blank_no": null,
+      "reserve_id": "reserve_cv_7",
+      "pattern_id": 7,
+      "theme": "work",
+      "situation_ko": "동료에게 내일 팀 점심에 올 것인지 묻는 상황",
+      "sample_reply": "I'd love to, but I have a client meeting at noon.",
+      "sample_reply_audio": "audio/2026-12-27/cv_3_reply.mp3"
+    },
+    {
+      "id": "2026-12-27_cv_4",
+      "part": "conversation",
+      "question": "Do you want me to ------- the table before dinner?",
+      "options": [
+        "pour",
+        "set",
+        "cook",
+        "fold"
+      ],
+      "answer_index": 1,
+      "completed_sentence": "Do you want me to set the table before dinner?",
+      "formula": "Do you want me to + R",
+      "category": "Do you want me to + R",
+      "translation": "저녁 먹기 전에 내가 상을 차릴까요?",
+      "explanation": "식탁에 그릇과 수저를 놓는다는 뜻은 set the table로 표현한다.",
+      "wrong_tip": "cook은 음식을 요리한다는 뜻이라 the table과 함께 쓸 수 없다.",
+      "vocab": [
+        {
+          "word": "set the table",
+          "meaning": "상을 차리다"
+        },
+        {
+          "word": "almost",
+          "meaning": "거의"
+        }
+      ],
+      "audio": "audio/2026-12-27/cv_4.mp3",
+      "blank_no": null,
+      "reserve_id": "reserve_cv_1",
+      "pattern_id": 1,
+      "theme": "family",
+      "situation_ko": "저녁을 요리하는 배우자에게 그릇과 수저를 대신 놓겠다고 제안하는 상황",
+      "sample_reply": "Yes, please. The food is almost ready.",
+      "sample_reply_audio": "audio/2026-12-27/cv_4_reply.mp3"
+    },
+    {
+      "id": "2026-12-27_cv_5",
+      "part": "conversation",
+      "question": "Are you still ------- on the budget report?",
+      "options": [
+        "work",
+        "worked",
+        "working",
+        "works"
+      ],
+      "answer_index": 2,
+      "completed_sentence": "Are you still working on the budget report?",
+      "formula": "Are you still + V-ing·형용사",
+      "category": "Are you still + V-ing·형용사",
+      "translation": "아직 예산 보고서 작업 중이에요?",
+      "explanation": "Are you still 뒤에 동사의 -ing형이 오면 '아직 ~하는 중이에요?'라는 뜻이 된다.",
+      "wrong_tip": "work는 be동사 are 바로 뒤에 올 수 없는 동사원형이다.",
+      "vocab": [
+        {
+          "word": "budget",
+          "meaning": "예산"
+        },
+        {
+          "word": "almost",
+          "meaning": "거의"
+        }
+      ],
+      "audio": "audio/2026-12-27/cv_5.mp3",
+      "blank_no": null,
+      "reserve_id": "reserve_cv_10",
+      "pattern_id": 10,
+      "theme": "work",
+      "situation_ko": "늦게까지 남아 있는 동료에게 아직 보고서 작업 중인지 묻는 상황",
+      "sample_reply": "Yes, but I'm almost done.",
+      "sample_reply_audio": "audio/2026-12-27/cv_5_reply.mp3"
+    }
+  ]
+}
