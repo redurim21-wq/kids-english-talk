@@ -1,250 +1,269 @@
 {
   "schema_version": 1,
-  "date": "2026-12-27",
-  "day_index": 13,
+  "date": "2026-12-28",
+  "day_index": 14,
   "part5": [
     {
-      "id": "2026-12-27_p5_1",
+      "id": "2026-12-28_p5_1",
       "part": "part5",
-      "question": "------- the legal department grants written approval, no staff members may disclose the sales report.",
-      "options": [
-        "Unless",
-        "Except",
-        "Unlike",
-        "Without"
-      ],
-      "answer_index": 0,
-      "completed_sentence": "Unless the legal department grants written approval, no staff members may disclose the sales report.",
-      "formula": "접속사(Unless) + S + V ~, S + V ~",
-      "category": "전치사/접속사",
-      "translation": "법무팀이 서면 승인을 하지 않는 한, 어떤 직원도 매출 보고서를 공개해서는 안 된다.",
-      "explanation": "빈칸 뒤에 주어(the legal department)와 동사(grants)를 갖춘 완전한 절이 이어지므로 조건의 접속사 Unless가 정답이다.",
-      "wrong_tip": "Without은 전치사이므로 뒤에 주어와 동사를 갖춘 절을 이끌 수 없다.",
-      "vocab": [
-        {
-          "word": "disclose",
-          "meaning": "공개하다, 누설하다"
-        },
-        {
-          "word": "grant",
-          "meaning": "승인하다, 허가하다"
-        }
-      ],
-      "audio": "audio/2026-12-27/p5_1.mp3",
-      "blank_no": null,
-      "reserve_id": null
-    },
-    {
-      "id": "2026-12-27_p5_2",
-      "part": "part5",
-      "question": "The firm hired an architect ------- designed several energy-efficient buildings in modern cities.",
+      "question": "Mr. Miller met with the consultant ------- repaired the broken printer this morning.",
       "options": [
         "who",
+        "whose",
         "whom",
-        "which",
-        "whose"
+        "which"
       ],
       "answer_index": 0,
-      "completed_sentence": "The firm hired an architect who designed several energy-efficient buildings in modern cities.",
-      "formula": "선행사(사람 명사) + 주격 관계대명사(who) + V",
+      "completed_sentence": "Mr. Miller met with the consultant who repaired the broken printer this morning.",
+      "formula": "선행사(사람) + 관계대명사 주격(who) + V",
       "category": "관계사",
-      "translation": "그 회사는 현대 도시들에 여러 에너지 효율적인 건물을 설계한 건축가를 고용했다.",
-      "explanation": "선행사가 사람(an architect)이고 뒤에 주어가 없는 동사(designed)가 이어지므로 주격 관계대명사 who가 와야 한다.",
-      "wrong_tip": "whom은 목적격 관계대명사이므로 바로 뒤에 동사가 이어지는 주격 자리에 쓸 수 없다.",
+      "translation": "밀러 씨는 오늘 아침에 고장 난 프린터를 수리한 컨설턴트를 만났다.",
+      "explanation": "선행사가 사람(the consultant)이고 빈칸 뒤에 주어가 없는 동사(repaired)가 오므로 주격 관계대명사 who가 정답이다.",
+      "wrong_tip": "which는 선행사가 사물일 때 사용하는 관계대명사이므로 사람 선행사 뒤에 올 수 없다.",
       "vocab": [
         {
-          "word": "architect",
-          "meaning": "건축가"
+          "word": "consultant",
+          "meaning": "컨설턴트, 상담가"
         },
         {
-          "word": "energy-efficient",
-          "meaning": "에너지 효율이 높은"
+          "word": "repair",
+          "meaning": "수리하다"
         }
       ],
-      "audio": "audio/2026-12-27/p5_2.mp3",
+      "audio": "audio/2026-12-28/p5_1.mp3",
       "blank_no": null,
       "reserve_id": null
     },
     {
-      "id": "2026-12-27_p5_3",
+      "id": "2026-12-28_p5_2",
       "part": "part5",
-      "question": "Drivers must ------- speed limits in school zones to keep young children safe.",
+      "question": "Bus drivers must ------- their speed when driving through school zones in town.",
       "options": [
-        "obey",
-        "obeys",
-        "obeyed",
-        "obeying"
+        "reduce",
+        "reduced",
+        "reduces",
+        "reducing"
       ],
       "answer_index": 0,
-      "completed_sentence": "Drivers must obey speed limits in school zones to keep young children safe.",
+      "completed_sentence": "Bus drivers must reduce their speed when driving through school zones in town.",
       "formula": "조동사(must) + R",
       "category": "조동사",
-      "translation": "운전자들은 어린아이들을 안전하게 지키기 위해 스쿨존에서 속도 제한을 준수해야 한다.",
-      "explanation": "조동사 must 뒤에는 주어의 인칭이나 수와 상관없이 항상 동사원형이 와야 한다.",
-      "wrong_tip": "obeys는 3인칭 단수 현재형 동사이므로 조동사 바로 뒤에 올 수 없다.",
+      "translation": "버스 운전사들은 시내의 어린이 보호 구역을 운전할 때 속도를 줄여야 한다.",
+      "explanation": "조동사 must 뒤에는 주어의 수나 시제에 상관없이 동사원형이 와야 하므로 reduce가 정답이다.",
+      "wrong_tip": "reduces는 3인칭 단수 현재형 동사이므로 조동사 뒤에 올 수 없다.",
       "vocab": [
         {
-          "word": "obey",
-          "meaning": "준수하다, 따르다"
+          "word": "reduce",
+          "meaning": "줄이다, 감속하다"
         },
         {
-          "word": "limit",
-          "meaning": "제한, 한도"
+          "word": "speed",
+          "meaning": "속도"
         }
       ],
-      "audio": "audio/2026-12-27/p5_3.mp3",
+      "audio": "audio/2026-12-28/p5_2.mp3",
       "blank_no": null,
       "reserve_id": null
     },
     {
-      "id": "2026-12-27_p5_4",
+      "id": "2026-12-28_p5_3",
       "part": "part5",
-      "question": "The company offered a ------- bonus to reward team members for their outstanding performance.",
+      "question": "Chef Ramsey ------- a new seasonal dessert menu for the popular restaurant last week.",
       "options": [
-        "generous",
-        "reluctant",
-        "cautious",
-        "distant"
+        "creating",
+        "creates",
+        "created",
+        "will create"
       ],
-      "answer_index": 0,
-      "completed_sentence": "The company offered a generous bonus to reward team members for their outstanding performance.",
-      "formula": "형용사 + 명사",
-      "category": "어휘",
-      "translation": "그 회사는 팀원들의 뛰어난 성과를 포상하기 위해 후한 보너스를 제공했다.",
-      "explanation": "뛰어난 성과(outstanding performance)에 대해 보상으로 지급하기에 알맞은 형용사는 '후한, 넉넉한'의 뜻을 지닌 generous다.",
-      "wrong_tip": "cautious는 '조심스러운, 신중한'이라는 의미이므로 보너스를 꾸며주기에 문맥상 어색하다.",
+      "answer_index": 2,
+      "completed_sentence": "Chef Ramsey created a new seasonal dessert menu for the popular restaurant last week.",
+      "formula": "과거 부사구(last week) + 과거 시제 V",
+      "category": "시제",
+      "translation": "램지 셰프는 지난주에 그 인기 있는 레스토랑을 위한 새로운 계절 디저트 메뉴를 개발했다.",
+      "explanation": "문장 끝에 과거 시점을 나타내는 부사구 last week가 있으므로 과거시제 동사 created가 정답이다.",
+      "wrong_tip": "will create는 미래 시제이므로 과거 시간 표현인 last week와 함께 쓰일 수 없다.",
       "vocab": [
         {
-          "word": "generous",
-          "meaning": "후한, 아낌없는"
+          "word": "seasonal",
+          "meaning": "계절의, 계절에 따른"
         },
         {
-          "word": "outstanding",
-          "meaning": "뛰어난, 두드러진"
+          "word": "create",
+          "meaning": "개발하다, 만들어내다"
         }
       ],
-      "audio": "audio/2026-12-27/p5_4.mp3",
+      "audio": "audio/2026-12-28/p5_3.mp3",
+      "blank_no": null,
+      "reserve_id": null
+    },
+    {
+      "id": "2026-12-28_p5_4",
+      "part": "part5",
+      "question": "The museum security guards politely asked visitors to keep a ------- environment inside.",
+      "options": [
+        "sharp",
+        "narrow",
+        "heavy",
+        "quiet"
+      ],
+      "answer_index": 3,
+      "completed_sentence": "The museum security guards politely asked visitors to keep a quiet environment inside.",
+      "formula": "명사(environment) 수식 + 형용사",
+      "category": "어휘",
+      "translation": "박물관 보안 요원들은 관람객들에게 내부에서 조용한 환경을 유지해 달라고 정중하게 요청했다.",
+      "explanation": "명사 environment를 수식하는 형용사 자리로, 박물관 내부 분위기상 '조용한' 환경을 뜻하는 quiet가 정답이다.",
+      "wrong_tip": "heavy는 '무거운'이라는 뜻으로 장소의 분위기나 환경을 수식하기에는 문맥상 어색하다.",
+      "vocab": [
+        {
+          "word": "quiet",
+          "meaning": "조용한"
+        },
+        {
+          "word": "environment",
+          "meaning": "환경, 분위기"
+        }
+      ],
+      "audio": "audio/2026-12-28/p5_4.mp3",
       "blank_no": null,
       "reserve_id": null
     }
   ],
   "reading_set": {
-    "part": "part7",
-    "doc_type": "영수증 또는 쿠폰",
-    "topic": "Apex Auto Care Service Receipt",
-    "passage_title": "Apex Auto Care Center - Transaction Summary",
-    "passage_text": "Apex Auto Care Center\n458 Maple Road, Springfield\nOpening Hours: Monday through Saturday, 8:00 AM to 6:00 PM\nDate: October 14\nTime: 02:15 PM\nInvoice No: AC-89402\n\nServices Completed:\nStandard Oil Filter Replacement - $45.00\nBrake Fluid System Refill - $30.00\nFour Wheel Tire Rotation - $25.00\nState Environmental Service Fee - $3.00\nState Sales Tax Amount - $5.00\nTotal Amount Paid: $108.00\nPayment Method: Credit Card\n\nThank you for choosing Apex Auto Care Center for your car care needs. Bring this document upon your return to get $15 off any service total over $80. Show this receipt at the customer desk when paying. This special deal remains active through November 30. It cannot be combined with other discount offers. For inquiries or further details, call our office line at 555-0198.",
+    "part": "part6",
+    "doc_type": "고객 안내 이메일",
+    "topic": "Notice of Museum Membership Tier Updates",
+    "passage_title": "Annual Museum Membership Tier Updates",
+    "passage_text": "Dear Member,\nThank you for supporting the Greenfield Art Center over the past year. We are writing to inform you that our upcoming membership program [[1]] on November 15. The new system will offer enhanced access to special exhibitions and private viewings.\n\nUnder this new system, members can select options that best fit their personal preferences. [[2]] Steps for changing your current plan can be found on our online portal. [[3]] unexpected technical difficulties arise, our support team is ready to help by email.\n\nAll existing accounts will [[4]] shift to the basic tier on November 30. We look forward to offering you wonderful experiences in the coming year.",
     "passage_paragraphs_ko": [
-      "Apex 자동차 정비 센터\n스프링필드 메이플 로드 458\n영업시간: 월요일부터 토요일, 오전 8:00 ~ 오후 6:00\n날짜: 10월 14일\n시간: 오후 02:15\n청구서 번호: AC-89402",
-      "완료된 서비스:\n기본 엔진 오일 필터 교체 - $45.00\n브레이크 오일 시스템 보충 - $30.00\n4바퀴 타이어 위치 변경 - $25.00\n주 환경 서비스 수수료 - $3.00\n주 판매세 금액 - $5.00\n총 결제 금액: $108.00\n결제 방식: 신용카드",
-      "고객님의 자동차 관리 필요를 위해 Apex 자동차 정비 센터를 선택해 주셔서 감사합니다. 다시 방문하실 때 이 문서를 지참하시면 $80 이상의 모든 서비스 총액에서 $15 할인을 받으실 수 있습니다. 결제 시 고객 데스크에 이 영수증을 제시해 주세요. 이 특별 혜택은 11월 30일까지 유효합니다. 다른 할인 혜택과 중복 적용할 수 없습니다. 문의 사항이나 자세한 정보는 저희 사무실 전화 555-0198로 연락주시기 바랍니다."
+      "회원님께, 지난 1년 동안 그린필드 아트 센터를 후원해 주셔서 감사합니다. 저희의 다가오는 회원 프로그램이 11월 15일에 시작됨을 알려드리고자 글을 씁니다. 새로운 시스템은 특별 전시회 및 프라이빗 관람에 대한 강화된 접근성을 제공할 것입니다.",
+      "이 새로운 시스템에 따라 회원님들은 개인의 선호에 가장 잘 맞는 선택지를 선택하실 수 있습니다. 이러한 선택지들은 개인의 취향에 맞춰 더 큰 유연성을 제공합니다. 현재 플랜을 변경하기 위한 단계는 저희 온라인 포털에서 확인하실 수 있습니다. 예상치 못한 기술적 어려움이 발생하는 경우에 대비해, 저희 지원팀이 이메일로 도울 준비가 되어 있습니다.",
+      "모든 기존 계정은 11월 30일에 기본 등급으로 자동으로 전환될 것입니다. 다가오는 해에도 회원님께 멋진 경험을 제공할 수 있기를 기대합니다."
     ],
-    "passage_audio": "audio/2026-12-27/passage.mp3",
-    "voice": "en-US-AndrewNeural",
+    "passage_audio": "audio/2026-12-28/passage.mp3",
+    "voice": "en-CA-LiamNeural",
     "questions": [
       {
-        "id": "2026-12-27_p7_1",
-        "part": "part7",
-        "question": "What is the main purpose of the document?",
+        "id": "2026-12-28_p6_1",
+        "part": "part6",
+        "question": "We are writing to inform you that our upcoming membership program ------- on November 15.",
         "options": [
-          "To advertise a sale on new tire products",
-          "To announce extended opening hours for the shop",
-          "To request a change in a service date",
-          "To document a payment for auto services and offer a discount"
+          "begin",
+          "beginning",
+          "begins",
+          "beginner"
         ],
-        "answer_index": 3,
-        "completed_sentence": "Thank you for choosing Apex Auto Care Center for your car care needs.",
-        "formula": "문서 목적 파악 → 결제 내역과 할인 혜택 내용 확인",
-        "category": "목적·주제",
-        "translation": "이 문서의 주요 목적은 무엇인가?",
-        "explanation": "문서는 정비 서비스 결제 내역을 증빙함과 동시에 다음 방문 시 사용할 수 있는 할인 쿠폰 혜택을 안내하고 있다.",
-        "wrong_tip": "To announce extended opening hours for the shop은 영업시간 정보가 상단에 기재되어 있으나 문서 전체의 작성 목적은 아니다.",
+        "answer_index": 2,
+        "completed_sentence": "We are writing to inform you that our upcoming membership program begins on November 15.",
+        "formula": "주어(단수 명사구) + 단수 동사(begins)",
+        "category": "수일치",
+        "translation": "저희의 다가오는 회원 프로그램이 11월 15일에 시작됨을 알려드리고자 글을 씁니다.",
+        "explanation": "주어 'our upcoming membership program'이 3인칭 단수 명사구이므로 단수 동사 'begins'가 정답이다.",
+        "wrong_tip": "begin은 주어가 복수일 때 사용하는 복수 동사 형태이므로 단수 주어 뒤에 올 수 없다.",
         "vocab": [
           {
-            "word": "document",
-            "meaning": "서류, 문서"
+            "word": "upcoming",
+            "meaning": "다가오는"
           },
           {
-            "word": "discount",
-            "meaning": "할인"
-          },
-          {
-            "word": "total",
-            "meaning": "총액"
+            "word": "inform",
+            "meaning": "알리다"
           }
         ],
-        "audio": "audio/2026-12-27/p7_1.mp3",
-        "blank_no": null,
+        "audio": "audio/2026-12-28/p6_1.mp3",
+        "blank_no": 1,
         "reserve_id": null
       },
       {
-        "id": "2026-12-27_p7_2",
-        "part": "part7",
-        "question": "How much did the brake fluid system refill cost?",
+        "id": "2026-12-28_p6_2",
+        "part": "part6",
+        "question": "-------",
         "options": [
-          "$108.00",
-          "$45.00",
-          "$30.00",
-          "$25.00"
+          "These options offer greater flexibility based on individual interests.",
+          "The gallery will be closed tomorrow for private cleaning.",
+          "All membership fees were collected last week.",
+          "Our online store experienced technical problems yesterday."
         ],
-        "answer_index": 2,
-        "completed_sentence": "Brake Fluid System Refill - $30.00",
-        "formula": "세부 정보 찾기 → 특정 항목(Brake Fluid System Refill)의 금액 확인",
-        "category": "세부 정보",
-        "translation": "브레이크 오일 시스템 보충 비용은 얼마인가?",
-        "explanation": "본문의 Services Completed 구역에서 Brake Fluid System Refill 항목의 금액은 $30.00로 명시되어 있다.",
-        "wrong_tip": "$25.00는 타이어 위치 변경(Tire Rotation)의 비용이므로 오답이다.",
+        "answer_index": 0,
+        "completed_sentence": "These options offer greater flexibility based on individual interests.",
+        "formula": "앞문장의 선택지 언급(options) + 정답 문장의 추가 설명(These options offer...)",
+        "category": "문장 고르기",
+        "translation": "이러한 선택지들은 개인의 취향에 맞춰 더 큰 유연성을 제공합니다.",
+        "explanation": "앞 문장에서 회원들이 개인 선호에 맞춰 선택지를 고를 수 있다고 언급했으므로, 그 선택지들이 유연성을 제공한다는 문장이 자연스럽게 연결된다.",
+        "wrong_tip": "The gallery will be closed tomorrow for private cleaning.은 청소를 위한 휴관 안내로 지문의 회원 등급 변경 안내 흐름과 관계가 없다.",
         "vocab": [
           {
-            "word": "refill",
-            "meaning": "보충, 리필"
+            "word": "flexibility",
+            "meaning": "유연성"
           },
           {
-            "word": "replacement",
-            "meaning": "교체"
-          },
-          {
-            "word": "amount",
-            "meaning": "금액, 수량"
+            "word": "preference",
+            "meaning": "선호"
           }
         ],
-        "audio": "audio/2026-12-27/p7_2.mp3",
-        "blank_no": null,
+        "audio": "audio/2026-12-28/p6_2.mp3",
+        "blank_no": 2,
         "reserve_id": null
       },
       {
-        "id": "2026-12-27_p7_3",
-        "part": "part7",
-        "question": "What is stated about the special deal?",
+        "id": "2026-12-28_p6_3",
+        "part": "part6",
+        "question": "------- unexpected technical difficulties arise, our support team is ready to help by email.",
         "options": [
-          "It requires showing a membership card.",
-          "It applies to service totals under $80.",
-          "It remains active through November 30.",
-          "It can be combined with other discount offers."
+          "In addition to",
+          "In spite of",
+          "In case",
+          "According to"
         ],
         "answer_index": 2,
-        "completed_sentence": "This special deal remains active through November 30.",
-        "formula": "세부 정보 찾기 → 할인 조건 및 유효 기간 문장 확인",
-        "category": "세부 정보",
-        "translation": "특별 혜택에 대해 언급된 사실은 무엇인가?",
-        "explanation": "본문 마지막 문단에서 이 특별 혜택은 11월 30일까지 유지된다고 언급되어 있다.",
-        "wrong_tip": "It applies to service totals under $80는 본문의 $80 초과 조건과 반대되므로 오답이다.",
+        "completed_sentence": "In case unexpected technical difficulties arise, our support team is ready to help by email.",
+        "formula": "접속사구(In case) + 주어(S) + 동사(V)",
+        "category": "전치사/접속사",
+        "translation": "예상치 못한 기술적 어려움이 발생하는 경우에 대비해, 저희 지원팀이 이메일로 도울 준비가 되어 있습니다.",
+        "explanation": "빈칸 뒤에 주어(unexpected technical difficulties)와 동사(arise)를 갖춘 완전한 절이 오므로 접속사구 'In case'(~할 경우에 대비해)가 정답이다.",
+        "wrong_tip": "In spite of는 전치사구로 뒤에 명사나 명사구가 와야 하므로 주어와 동사를 포함한 절 앞에는 들어갈 수 없다.",
         "vocab": [
           {
-            "word": "active",
-            "meaning": "유효한, 활동적인"
+            "word": "arise",
+            "meaning": "발생하다"
           },
           {
-            "word": "combined",
-            "meaning": "결합된"
-          },
-          {
-            "word": "inquiry",
-            "meaning": "문의"
+            "word": "difficulty",
+            "meaning": "어려움"
           }
         ],
-        "audio": "audio/2026-12-27/p7_3.mp3",
-        "blank_no": null,
+        "audio": "audio/2026-12-28/p6_3.mp3",
+        "blank_no": 3,
+        "reserve_id": null
+      },
+      {
+        "id": "2026-12-28_p6_4",
+        "part": "part6",
+        "question": "All existing accounts will ------- shift to the basic tier on November 30.",
+        "options": [
+          "mutually",
+          "heavily",
+          "automatically",
+          "closely"
+        ],
+        "answer_index": 2,
+        "completed_sentence": "All existing accounts will automatically shift to the basic tier on November 30.",
+        "formula": "부사(automatically) + 동사(shift)",
+        "category": "어휘",
+        "translation": "모든 기존 계정은 11월 30일에 기본 등급으로 자동으로 전환될 것입니다.",
+        "explanation": "별도의 선택을 하지 않을 경우 시스템에 의해 계정이 스스로 전환된다는 문맥이므로 '자동으로'라는 뜻의 부사 'automatically'가 가장 적절하다.",
+        "wrong_tip": "heavily는 '몹시, 심하게'라는 뜻으로 계정 등급 전환을 수식하기에 어색하다.",
+        "vocab": [
+          {
+            "word": "existing",
+            "meaning": "기존의"
+          },
+          {
+            "word": "shift",
+            "meaning": "전환되다, 이동하다"
+          }
+        ],
+        "audio": "audio/2026-12-28/p6_4.mp3",
+        "blank_no": 4,
         "reserve_id": null
       }
     ],
@@ -252,184 +271,184 @@
   },
   "conversation": [
     {
-      "id": "2026-12-27_cv_1",
+      "id": "2026-12-28_cv_1",
       "part": "conversation",
-      "question": "------- your son's soccer match this afternoon?",
+      "question": "Do you want to ------- the dishwasher right now?",
       "options": [
-        "Why did",
-        "How was",
-        "Where were",
-        "What did"
-      ],
-      "answer_index": 1,
-      "completed_sentence": "How was your son's soccer match this afternoon?",
-      "formula": "How was + 명사",
-      "category": "How was(were) + 명사",
-      "translation": "오늘 오후 아들 축구 경기는 어땠어요?",
-      "explanation": "과거의 일이나 사건의 소감을 물을 때는 'How was + 단수명사' 구문을 사용한다.",
-      "wrong_tip": "What did 뒤에는 주어와 동사원형이 이어져야 하므로 명사구만 있는 이 문장에는 들어갈 수 없다.",
-      "vocab": [
-        {
-          "word": "soccer",
-          "meaning": "축구"
-        },
-        {
-          "word": "match",
-          "meaning": "경기"
-        }
-      ],
-      "audio": "audio/2026-12-27/cv_1.mp3",
-      "blank_no": null,
-      "reserve_id": null,
-      "pattern_id": 8,
-      "theme": "family",
-      "situation_ko": "퇴근 후 배우자에게 아들의 축구 경기 결과를 물어보는 상황",
-      "sample_reply": "It was great, they won three to two!",
-      "sample_reply_audio": "audio/2026-12-27/cv_1_reply.mp3"
-    },
-    {
-      "id": "2026-12-27_cv_2",
-      "part": "conversation",
-      "question": "Did you ------- your smartphone for the hiking trip today?",
-      "options": [
+        "invite",
         "repair",
-        "borrow",
-        "charge",
-        "sell"
+        "empty",
+        "borrow"
       ],
       "answer_index": 2,
-      "completed_sentence": "Did you charge your smartphone for the hiking trip today?",
-      "formula": "Did you + R",
-      "category": "Did you + R",
-      "translation": "오늘 등산 가기 전에 스마트폰 충전했어?",
-      "explanation": "과거의 특정 행동 여부를 물을 때 'Did you + 동사원형'을 사용하며, 기기를 미리 충전했는지 묻는 알맞은 동사는 charge다.",
-      "wrong_tip": "repair는 '수리하다'라는 뜻이므로 등산 출발 전 스마트폰을 준비했는지 묻는 맥락에 맞지 않다.",
+      "completed_sentence": "Do you want to empty the dishwasher right now?",
+      "formula": "Do you want to + R",
+      "category": "Do you want to + R",
+      "translation": "지금 식기세척기를 비우고 싶나요?",
+      "explanation": "Do you want to 뒤에는 동사원형이 오며, 식기세척기 내부의 그릇을 비우는 상황이므로 'empty'가 가장 알맞다.",
+      "wrong_tip": "invite는 '초대하다'라는 의미이므로 식기세척기를 다루는 맥락에 맞지 않는다.",
       "vocab": [
         {
-          "word": "charge",
-          "meaning": "충전하다"
+          "word": "empty",
+          "meaning": "비우다"
         },
         {
-          "word": "hiking",
-          "meaning": "등산, 하이킹"
+          "word": "dishwasher",
+          "meaning": "식기세척기"
         }
       ],
-      "audio": "audio/2026-12-27/cv_2.mp3",
+      "audio": "audio/2026-12-28/cv_1.mp3",
       "blank_no": null,
       "reserve_id": null,
-      "pattern_id": 9,
-      "theme": "travel",
-      "situation_ko": "등산 출발 직전 동행자에게 스마트폰 충전 여부를 확인하는 상황",
-      "sample_reply": "Yes, I charged it all night.",
-      "sample_reply_audio": "audio/2026-12-27/cv_2_reply.mp3"
-    },
-    {
-      "id": "2026-12-27_cv_3",
-      "part": "conversation",
-      "question": "Do you know where Mr. Henderson ------- his car yesterday?",
-      "options": [
-        "parks",
-        "parked",
-        "parking",
-        "park"
-      ],
-      "answer_index": 1,
-      "completed_sentence": "Do you know where Mr. Henderson parked his car yesterday?",
-      "formula": "Do you know + Wh- + S + V",
-      "category": "Do you know + Wh- + S + V",
-      "translation": "헨더슨 씨가 어제 어디에 주차했는지 아시나요?",
-      "explanation": "Do you know 뒤에 간접의문문(의문사 + 주어 + 동사)이 올 때 과거 시점인 yesterday가 있으므로 과거동사 parked가 들어가야 한다.",
-      "wrong_tip": "parks는 현재시제 동사이므로 과거 시간 표현인 yesterday와 함께 쓰일 수 없다.",
-      "vocab": [
-        {
-          "word": "park",
-          "meaning": "주차하다"
-        },
-        {
-          "word": "location",
-          "meaning": "위치"
-        }
-      ],
-      "audio": "audio/2026-12-27/cv_3.mp3",
-      "blank_no": null,
-      "reserve_id": null,
-      "pattern_id": 5,
-      "theme": "work",
-      "situation_ko": "직장 동료에게 헨더슨 씨의 어제 차 주차 위치를 물어보는 상황",
-      "sample_reply": "I think he left it in the underground garage.",
-      "sample_reply_audio": "audio/2026-12-27/cv_3_reply.mp3"
-    },
-    {
-      "id": "2026-12-27_cv_4",
-      "part": "conversation",
-      "question": "------- you cleaned the whole house without asking for help?",
-      "options": [
-        "Why did",
-        "How come",
-        "What time",
-        "How long"
-      ],
-      "answer_index": 1,
-      "completed_sentence": "How come you cleaned the whole house without asking for help?",
-      "formula": "How come + S + V",
-      "category": "How come + S + V",
-      "translation": "어째서 도움도 청하지 않고 집 전체를 청소했어요?",
-      "explanation": "이유를 물을 때 'How come' 뒤에는 의문문 어순이 아닌 '주어 + 동사'의 평서문 어순이 온다.",
-      "wrong_tip": "Why did 뒤에는 조동사 뒤에 동사원형이 와야 하므로 과거동사인 cleaned와 직접 이어질 수 없다.",
-      "vocab": [
-        {
-          "word": "whole",
-          "meaning": "전체의"
-        },
-        {
-          "word": "without",
-          "meaning": "~없이"
-        }
-      ],
-      "audio": "audio/2026-12-27/cv_4.mp3",
-      "blank_no": null,
-      "reserve_id": null,
-      "pattern_id": 2,
+      "pattern_id": 6,
       "theme": "family",
-      "situation_ko": "혼자 집안일을 모두 끝낸 가족 구성원에게 놀라며 이유를 묻는 상황",
-      "sample_reply": "I just wanted to surprise everyone before dinner.",
-      "sample_reply_audio": "audio/2026-12-27/cv_4_reply.mp3"
+      "situation_ko": "집안일을 나누어 하기 위해 상대방에게 식기세척기 안의 그릇을 치울 것인지 물어보는 상황",
+      "sample_reply": "Sure, I can do that right away.",
+      "sample_reply_audio": "audio/2026-12-28/cv_1_reply.mp3"
     },
     {
-      "id": "2026-12-27_cv_5",
+      "id": "2026-12-28_cv_2",
       "part": "conversation",
-      "question": "Are you gonna ------- the new software update on the server?",
+      "question": "Are you gonna ------- your baggage at the hotel?",
       "options": [
-        "borrow",
-        "replace",
-        "cancel",
-        "install"
+        "drop",
+        "dropping",
+        "dropped",
+        "drops"
       ],
-      "answer_index": 3,
-      "completed_sentence": "Are you gonna install the new software update on the server?",
+      "answer_index": 0,
+      "completed_sentence": "Are you gonna drop your baggage at the hotel?",
       "formula": "Are you gonna + R",
       "category": "Are you gonna + R",
-      "translation": "서버에 새 소프트웨어 업데이트를 설치할 건가요?",
-      "explanation": "'Are you gonna + 동사원형'은 미래의 계획을 묻는 구체적 구어로, gonna는 going to의 구어체다. 소프트웨어를 서버에 설치한다는 의미로 install이 가장 어울린다.",
-      "wrong_tip": "borrow는 '빌리다'라는 뜻이므로 서버에 소프트웨어를 적용하는 상황에 적절하지 않다.",
+      "translation": "호텔에 짐을 먼저 맡길 건가요?",
+      "explanation": "Are you gonna(going to) 조동사 표현 뒤에는 동사원형이 와야 하므로 'drop'이 정답이다.",
+      "wrong_tip": "dropping은 gonna 뒤에 오는 동사원형 자리에 쓰일 수 없는 현재분사 형태다.",
       "vocab": [
         {
-          "word": "install",
-          "meaning": "설치하다"
+          "word": "baggage",
+          "meaning": "수하물, 짐"
         },
         {
-          "word": "server",
-          "meaning": "서버"
+          "word": "drop",
+          "meaning": "맡기다, 내려놓다"
         }
       ],
-      "audio": "audio/2026-12-27/cv_5.mp3",
+      "audio": "audio/2026-12-28/cv_2.mp3",
       "blank_no": null,
       "reserve_id": null,
       "pattern_id": 7,
+      "theme": "travel",
+      "situation_ko": "관광하기 전에 호텔에 짐을 먼저 둘 것인지 여행 동행자에게 확인하는 상황",
+      "sample_reply": "Yes, I will leave it there first.",
+      "sample_reply_audio": "audio/2026-12-28/cv_2_reply.mp3"
+    },
+    {
+      "id": "2026-12-28_cv_3",
+      "part": "conversation",
+      "question": "------- the workshop on team communication yesterday?",
+      "options": [
+        "When was",
+        "How was",
+        "Why were",
+        "What did"
+      ],
+      "answer_index": 1,
+      "completed_sentence": "How was the workshop on team communication yesterday?",
+      "formula": "How was + 단수명사",
+      "category": "How was(were) + 명사",
+      "translation": "어제 있었던 팀 소통 워크숍은 어땠나요?",
+      "explanation": "과거 단수 명사(the workshop)의 내용이나 소감을 물을 때는 'How was' 구문이 올바르다.",
+      "wrong_tip": "What did 뒤에는 주어와 동사원형이 이어져야 하므로 명사구만 연결된 문장 구조와 맞지 않는다.",
+      "vocab": [
+        {
+          "word": "workshop",
+          "meaning": "워크숍, 연수"
+        },
+        {
+          "word": "communication",
+          "meaning": "소통, 대화"
+        }
+      ],
+      "audio": "audio/2026-12-28/cv_3.mp3",
+      "blank_no": null,
+      "reserve_id": null,
+      "pattern_id": 8,
       "theme": "work",
-      "situation_ko": "IT 부서 동료에게 오늘 서버에 새 프로그램을 설치할 예정인지 확인하는 상황",
-      "sample_reply": "Yes, I am planning to do that after working hours.",
-      "sample_reply_audio": "audio/2026-12-27/cv_5_reply.mp3"
+      "situation_ko": "어제 진행된 직무 워크숍이 어땠는지 동료에게 소감을 물어보는 상황",
+      "sample_reply": "It was really helpful and practical.",
+      "sample_reply_audio": "audio/2026-12-28/cv_3_reply.mp3"
+    },
+    {
+      "id": "2026-12-28_cv_4",
+      "part": "conversation",
+      "question": "Are you still ------- the baby stroller in the garage?",
+      "options": [
+        "keeping",
+        "watching",
+        "cooking",
+        "buying"
+      ],
+      "answer_index": 0,
+      "completed_sentence": "Are you still keeping the baby stroller in the garage?",
+      "formula": "Are you still + V-ing",
+      "category": "Are you still + V-ing·형용사",
+      "translation": "아직도 차고에 아기 유모차를 보관하고 있나요?",
+      "explanation": "Are you still 뒤에 진행형 어휘가 오며, 물건을 보관해 두는 상황이므로 'keeping'이 알맞다.",
+      "wrong_tip": "cooking은 '요리하다'라는 뜻이므로 유모차라는 대상과 결합하기 어색하다.",
+      "vocab": [
+        {
+          "word": "stroller",
+          "meaning": "유모차"
+        },
+        {
+          "word": "garage",
+          "meaning": "차고, 창고"
+        }
+      ],
+      "audio": "audio/2026-12-28/cv_4.mp3",
+      "blank_no": null,
+      "reserve_id": null,
+      "pattern_id": 10,
+      "theme": "family",
+      "situation_ko": "창고에 아직 유모차를 보관하고 있는지 가족에게 확인하는 상황",
+      "sample_reply": "Yes, we haven't given it away yet.",
+      "sample_reply_audio": "audio/2026-12-28/cv_4_reply.mp3"
+    },
+    {
+      "id": "2026-12-28_cv_5",
+      "part": "conversation",
+      "question": "How long does it take to ------- the peak of the mountain?",
+      "options": [
+        "reaching",
+        "reach",
+        "reached",
+        "reaches"
+      ],
+      "answer_index": 1,
+      "completed_sentence": "How long does it take to reach the peak of the mountain?",
+      "formula": "How long does it take to + R",
+      "category": "How long does it take to + R",
+      "translation": "산 정상에 도달하는 데 시간이 얼마나 걸리나요?",
+      "explanation": "How long does it take to 구문 뒤에는 to부정사를 이루는 동사원형 'reach'가 와야 한다.",
+      "wrong_tip": "reaching은 to부정사 자리에 동사원형 대신 들어갈 수 없는 동명사 형태다.",
+      "vocab": [
+        {
+          "word": "reach",
+          "meaning": "도달하다, 이르다"
+        },
+        {
+          "word": "peak",
+          "meaning": "정상, 봉우리"
+        }
+      ],
+      "audio": "audio/2026-12-28/cv_5.mp3",
+      "blank_no": null,
+      "reserve_id": null,
+      "pattern_id": 11,
+      "theme": "travel",
+      "situation_ko": "등산 여행 중에 산 정상까지 올라가는 소요 시간을 가이드에게 물어보는 상황",
+      "sample_reply": "It usually takes about two hours on foot.",
+      "sample_reply_audio": "audio/2026-12-28/cv_5_reply.mp3"
     }
   ]
 }
