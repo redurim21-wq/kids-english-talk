@@ -1,0 +1,423 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-31",
+  "day_index": 17,
+  "part5": [
+    {
+      "id": "2026-12-31_p5_1",
+      "part": "part5",
+      "question": "Every financial report from the branch offices ------- reviewed by the head auditor each month.",
+      "options": [
+        "were",
+        "are",
+        "is",
+        "be"
+      ],
+      "answer_index": 2,
+      "completed_sentence": "Every financial report from the branch offices is reviewed by the head auditor each month.",
+      "formula": "단수 주어(Every + 단수명사) + 단수 동사(is)",
+      "category": "수일치",
+      "translation": "지사에서 들어오는 모든 재무 보고서는 매달 수석 감사관에 의해 검토됩니다.",
+      "explanation": "주어 Every financial report가 단수이므로 전치사구의 복수명사 offices와 상관없이 단수 동사 is가 올바른 정답이다.",
+      "wrong_tip": "are는 빈칸 바로 앞의 복수 명사 offices에 인접하여 오답으로 선택하기 쉬우나 실제 주어는 단수이므로 틀리다.",
+      "vocab": [
+        {
+          "word": "financial",
+          "meaning": "재무의, 금융의"
+        },
+        {
+          "word": "auditor",
+          "meaning": "감사관"
+        }
+      ],
+      "audio": "audio/2026-12-31/p5_1.mp3",
+      "blank_no": null,
+      "reserve_id": null
+    },
+    {
+      "id": "2026-12-31_p5_2",
+      "part": "part5",
+      "question": "The delivery of fresh produce was delayed ------- severe weather conditions along the highway.",
+      "options": [
+        "even though",
+        "due to",
+        "in order to",
+        "so that"
+      ],
+      "answer_index": 1,
+      "completed_sentence": "The delivery of fresh produce was delayed due to severe weather conditions along the highway.",
+      "formula": "전치사구(due to) + 명사구",
+      "category": "전치사/접속사",
+      "translation": "신선한 농산물의 배송이 고속도로를 따른 악천후 때문에 지연되었습니다.",
+      "explanation": "빈칸 뒤에 명사구 severe weather conditions가 오므로 이유를 나타내는 전치사 due to가 들어가야 한다.",
+      "wrong_tip": "even though는 양보의 접속사이므로 뒤에 명사구가 아닌 주어와 동사를 포함한 절이 와야 해서 오답이다.",
+      "vocab": [
+        {
+          "word": "produce",
+          "meaning": "농산물"
+        },
+        {
+          "word": "severe",
+          "meaning": "심각한, 가혹한"
+        }
+      ],
+      "audio": "audio/2026-12-31/p5_2.mp3",
+      "blank_no": null,
+      "reserve_id": null
+    },
+    {
+      "id": "2026-12-31_p5_3",
+      "part": "part5",
+      "question": "Mr. Miller hired an assistant ------- expertise in international trade proved valuable to the firm.",
+      "options": [
+        "whoever",
+        "whose",
+        "which",
+        "whom"
+      ],
+      "answer_index": 1,
+      "completed_sentence": "Mr. Miller hired an assistant whose expertise in international trade proved valuable to the firm.",
+      "formula": "선행사(사람) + 소유격 관계대명사(whose) + 명사",
+      "category": "관계사",
+      "translation": "밀러 씨는 국제 무역 분야의 전문 지식이 회사에 유용한 것으로 밝혀진 보조원을 고용했습니다.",
+      "explanation": "선행사 an assistant의 소유격 역할을 하면서 명사 expertise를 수식하는 소유격 관계대명사 whose가 정답이다.",
+      "wrong_tip": "whom은 목적격 관계대명사로 뒤에 명사가 바로 연결되는 소유 구조를 형성하지 못한다.",
+      "vocab": [
+        {
+          "word": "expertise",
+          "meaning": "전문 지식"
+        },
+        {
+          "word": "valuable",
+          "meaning": "가치 있는, 유용한"
+        }
+      ],
+      "audio": "audio/2026-12-31/p5_3.mp3",
+      "blank_no": null,
+      "reserve_id": null
+    },
+    {
+      "id": "2026-12-31_p5_4",
+      "part": "part5",
+      "question": "The company decided to ------- the new safety regulations to protect factory operators from accidents.",
+      "options": [
+        "ignore",
+        "enforce",
+        "reject",
+        "postpone"
+      ],
+      "answer_index": 1,
+      "completed_sentence": "The company decided to enforce the new safety regulations to protect factory operators from accidents.",
+      "formula": "타동사(enforce) + 목적어(regulations)",
+      "category": "어휘",
+      "translation": "그 회사는 공장 작업자들을 사고로부터 보호하기 위해 새로운 안전 규정을 시행하기로 결정했습니다.",
+      "explanation": "작업자를 사고로부터 보호하기 위해 안전 규정을 '시행하다'라는 의미의 동사 enforce가 문맥상 가장 적절하다.",
+      "wrong_tip": "postpone은 '연기하다'라는 뜻으로 안전 규정을 통해 작업자를 보호한다는 목적과 어울리지 않는다.",
+      "vocab": [
+        {
+          "word": "enforce",
+          "meaning": "시행하다, 집행하다"
+        },
+        {
+          "word": "regulation",
+          "meaning": "규정, 단속"
+        }
+      ],
+      "audio": "audio/2026-12-31/p5_4.mp3",
+      "blank_no": null,
+      "reserve_id": null
+    }
+  ],
+  "reading_set": {
+    "part": "part7",
+    "doc_type": "예약 확인서",
+    "topic": "hotel reservation confirmation",
+    "passage_title": "Harbor View Hotel: Reservation Confirmation",
+    "passage_text": "Dear Ms. Allen,\nThank you for choosing the Harbor View Hotel. We are writing to confirm your reservation for two nights, from Friday, May 8, to Sunday, May 10. You have booked one double room with an ocean view, and the total cost is $320, including tax.\n\nCheck-in begins at 3 P.M., and check-out is at 11 A.M. If you plan to arrive after 9 P.M., please call the front desk so that we can hold your room. Breakfast is served every morning from 7 A.M. to 10 A.M. in the first-floor restaurant and is free for all hotel guests.\n\nParking is available behind the building for $15 per day. You may cancel your reservation without a fee until May 5. After that date, you will be charged for one night. We look forward to welcoming you.",
+    "passage_paragraphs_ko": [
+      "앨런 님께. 하버 뷰 호텔을 선택해 주셔서 감사합니다. 5월 8일 금요일부터 5월 10일 일요일까지 2박 예약을 확인해 드리고자 글을 드립니다. 바다 전망 더블룸 1개를 예약하셨으며, 총요금은 세금을 포함해 320달러입니다.",
+      "체크인은 오후 3시부터이고 체크아웃은 오전 11시입니다. 오후 9시 이후에 도착할 예정이라면 객실을 잡아 둘 수 있도록 프런트에 전화해 주세요. 아침 식사는 매일 오전 7시부터 10시까지 1층 식당에서 제공되며 모든 투숙객에게 무료입니다.",
+      "주차는 건물 뒤편에서 하루 15달러에 이용할 수 있습니다. 5월 5일까지는 수수료 없이 예약을 취소할 수 있습니다. 그 이후에는 1박 요금이 청구됩니다. 뵙기를 기대합니다."
+    ],
+    "passage_audio": "audio/2026-12-31/passage.mp3",
+    "voice": "en-AU-NatashaNeural",
+    "questions": [
+      {
+        "id": "2026-12-31_p7_1",
+        "part": "part7",
+        "question": "What is the purpose of the message?",
+        "options": [
+          "To advertise a new restaurant",
+          "To request a late payment",
+          "To confirm a hotel booking",
+          "To announce a price increase"
+        ],
+        "answer_index": 2,
+        "completed_sentence": "We are writing to confirm your reservation for two nights, from Friday, May 8, to Sunday, May 10.",
+        "formula": "목적 문제 → We are writing to + R 문장 찾기",
+        "category": "목적·주제",
+        "translation": "이 메시지의 목적은 무엇입니까?",
+        "explanation": "We are writing to confirm your reservation이라는 문장에 목적이 바로 나온다.",
+        "wrong_tip": "To request a late payment는 요금이 언급되지만 밀린 돈을 내라는 내용은 없으므로 틀리다.",
+        "vocab": [
+          {
+            "word": "confirm",
+            "meaning": "확인하다"
+          },
+          {
+            "word": "reservation",
+            "meaning": "예약"
+          }
+        ],
+        "audio": "audio/2026-12-31/p7_1.mp3",
+        "blank_no": null,
+        "reserve_id": null
+      },
+      {
+        "id": "2026-12-31_p7_2",
+        "part": "part7",
+        "question": "What should Ms. Allen do if she will arrive after 9 P.M.?",
+        "options": [
+          "Contact the front desk",
+          "Pay an extra $15",
+          "Cancel her reservation",
+          "Use the restaurant entrance"
+        ],
+        "answer_index": 0,
+        "completed_sentence": "If you plan to arrive after 9 P.M., please call the front desk so that we can hold your room.",
+        "formula": "조건 문제 → If you plan to + R 문장 찾기",
+        "category": "세부 정보",
+        "translation": "앨런 씨가 오후 9시 이후에 도착한다면 무엇을 해야 합니까?",
+        "explanation": "9시 이후에 도착하면 프런트에 전화하라고 했고, call을 contact로 바꿔 썼다.",
+        "wrong_tip": "Pay an extra $15의 15달러는 늦은 도착이 아니라 하루 주차 요금이다.",
+        "vocab": [
+          {
+            "word": "arrive",
+            "meaning": "도착하다"
+          },
+          {
+            "word": "front desk",
+            "meaning": "프런트, 안내 데스크"
+          }
+        ],
+        "audio": "audio/2026-12-31/p7_2.mp3",
+        "blank_no": null,
+        "reserve_id": null
+      },
+      {
+        "id": "2026-12-31_p7_3",
+        "part": "part7",
+        "question": "What is provided at no additional cost?",
+        "options": [
+          "Parking",
+          "Late check-out",
+          "Airport transportation",
+          "Breakfast"
+        ],
+        "answer_index": 3,
+        "completed_sentence": "Breakfast is served every morning from 7 A.M. to 10 A.M. in the first-floor restaurant and is free for all hotel guests.",
+        "formula": "no additional cost = free",
+        "category": "세부 정보",
+        "translation": "추가 비용 없이 제공되는 것은 무엇입니까?",
+        "explanation": "아침 식사가 모든 투숙객에게 free라고 했으므로 추가 비용이 없다.",
+        "wrong_tip": "Parking은 이용할 수 있지만 하루 15달러를 내야 한다.",
+        "vocab": [
+          {
+            "word": "provide",
+            "meaning": "제공하다"
+          },
+          {
+            "word": "additional",
+            "meaning": "추가의"
+          }
+        ],
+        "audio": "audio/2026-12-31/p7_3.mp3",
+        "blank_no": null,
+        "reserve_id": null
+      }
+    ],
+    "reserve_id": "reserve_p7_1"
+  },
+  "conversation": [
+    {
+      "id": "2026-12-31_cv_1",
+      "part": "conversation",
+      "question": "When did you ------- the hotel room?",
+      "options": [
+        "catch",
+        "borrow",
+        "pack",
+        "book"
+      ],
+      "answer_index": 3,
+      "completed_sentence": "When did you book the hotel room?",
+      "formula": "When did you + R",
+      "category": "When did you + R",
+      "translation": "호텔 방은 언제 예약했어요?",
+      "explanation": "호텔 방을 예약한다는 뜻의 동사는 book이다.",
+      "wrong_tip": "borrow는 물건을 빌렸다가 돌려준다는 뜻이라 호텔 방에는 쓰지 않는다.",
+      "vocab": [
+        {
+          "word": "book",
+          "meaning": "예약하다"
+        },
+        {
+          "word": "ago",
+          "meaning": "~ 전에"
+        }
+      ],
+      "audio": "audio/2026-12-31/cv_1.mp3",
+      "blank_no": null,
+      "reserve_id": "reserve_cv_3",
+      "pattern_id": 3,
+      "theme": "travel",
+      "situation_ko": "함께 여행 가는 친구에게 호텔을 언제 예약했는지 묻는 상황",
+      "sample_reply": "I booked it about two weeks ago.",
+      "sample_reply_audio": "audio/2026-12-31/cv_1_reply.mp3"
+    },
+    {
+      "id": "2026-12-31_cv_2",
+      "part": "conversation",
+      "question": "Do you know where ------- the extra printer paper?",
+      "options": [
+        "do they keep",
+        "they keep",
+        "they keeping",
+        "keep they"
+      ],
+      "answer_index": 1,
+      "completed_sentence": "Do you know where they keep the extra printer paper?",
+      "formula": "Do you know + Wh- + S + V",
+      "category": "Do you know + Wh- + S + V",
+      "translation": "여분의 프린터 용지를 어디에 두는지 아세요?",
+      "explanation": "Do you know 뒤의 의문사절은 주어 + 동사 순서로 쓴다.",
+      "wrong_tip": "do they keep은 직접 물을 때 쓰는 의문문 어순이라 Do you know 뒤에는 올 수 없다.",
+      "vocab": [
+        {
+          "word": "extra",
+          "meaning": "여분의"
+        },
+        {
+          "word": "cabinet",
+          "meaning": "수납장"
+        }
+      ],
+      "audio": "audio/2026-12-31/cv_2.mp3",
+      "blank_no": null,
+      "reserve_id": "reserve_cv_5",
+      "pattern_id": 5,
+      "theme": "work",
+      "situation_ko": "복사 용지가 떨어져서 동료에게 여분이 있는 곳을 묻는 상황",
+      "sample_reply": "It's in the cabinet next to the copier.",
+      "sample_reply_audio": "audio/2026-12-31/cv_2_reply.mp3"
+    },
+    {
+      "id": "2026-12-31_cv_3",
+      "part": "conversation",
+      "question": "Do you want me to ------- the table before dinner?",
+      "options": [
+        "pour",
+        "set",
+        "cook",
+        "fold"
+      ],
+      "answer_index": 1,
+      "completed_sentence": "Do you want me to set the table before dinner?",
+      "formula": "Do you want me to + R",
+      "category": "Do you want me to + R",
+      "translation": "저녁 먹기 전에 내가 상을 차릴까요?",
+      "explanation": "식탁에 그릇과 수저를 놓는다는 뜻은 set the table로 표현한다.",
+      "wrong_tip": "cook은 음식을 요리한다는 뜻이라 the table과 함께 쓸 수 없다.",
+      "vocab": [
+        {
+          "word": "set the table",
+          "meaning": "상을 차리다"
+        },
+        {
+          "word": "almost",
+          "meaning": "거의"
+        }
+      ],
+      "audio": "audio/2026-12-31/cv_3.mp3",
+      "blank_no": null,
+      "reserve_id": "reserve_cv_1",
+      "pattern_id": 1,
+      "theme": "family",
+      "situation_ko": "저녁을 요리하는 배우자에게 그릇과 수저를 대신 놓겠다고 제안하는 상황",
+      "sample_reply": "Yes, please. The food is almost ready.",
+      "sample_reply_audio": "audio/2026-12-31/cv_3_reply.mp3"
+    },
+    {
+      "id": "2026-12-31_cv_4",
+      "part": "conversation",
+      "question": "Do you want to ------- a movie after dinner?",
+      "options": [
+        "listen",
+        "read",
+        "watch",
+        "cook"
+      ],
+      "answer_index": 2,
+      "completed_sentence": "Do you want to watch a movie after dinner?",
+      "formula": "Do you want to + R",
+      "category": "Do you want to + R",
+      "translation": "저녁 먹고 영화 볼래요?",
+      "explanation": "영화를 본다는 뜻은 watch a movie로 표현한다.",
+      "wrong_tip": "listen은 소리를 듣는다는 뜻이고 뒤에 to가 필요하다.",
+      "vocab": [
+        {
+          "word": "watch",
+          "meaning": "보다"
+        },
+        {
+          "word": "funny",
+          "meaning": "재미있는"
+        }
+      ],
+      "audio": "audio/2026-12-31/cv_4.mp3",
+      "blank_no": null,
+      "reserve_id": "reserve_cv_6",
+      "pattern_id": 6,
+      "theme": "family",
+      "situation_ko": "저녁을 먹으며 가족에게 영화를 보자고 제안하는 상황",
+      "sample_reply": "Sure. Let's find something funny.",
+      "sample_reply_audio": "audio/2026-12-31/cv_4_reply.mp3"
+    },
+    {
+      "id": "2026-12-31_cv_5",
+      "part": "conversation",
+      "question": "Are you still ------- on the budget report?",
+      "options": [
+        "work",
+        "worked",
+        "working",
+        "works"
+      ],
+      "answer_index": 2,
+      "completed_sentence": "Are you still working on the budget report?",
+      "formula": "Are you still + V-ing·형용사",
+      "category": "Are you still + V-ing·형용사",
+      "translation": "아직 예산 보고서 작업 중이에요?",
+      "explanation": "Are you still 뒤에 동사의 -ing형이 오면 '아직 ~하는 중이에요?'라는 뜻이 된다.",
+      "wrong_tip": "work는 be동사 are 바로 뒤에 올 수 없는 동사원형이다.",
+      "vocab": [
+        {
+          "word": "budget",
+          "meaning": "예산"
+        },
+        {
+          "word": "almost",
+          "meaning": "거의"
+        }
+      ],
+      "audio": "audio/2026-12-31/cv_5.mp3",
+      "blank_no": null,
+      "reserve_id": "reserve_cv_10",
+      "pattern_id": 10,
+      "theme": "work",
+      "situation_ko": "늦게까지 남아 있는 동료에게 아직 보고서 작업 중인지 묻는 상황",
+      "sample_reply": "Yes, but I'm almost done.",
+      "sample_reply_audio": "audio/2026-12-31/cv_5_reply.mp3"
+    }
+  ]
+}
