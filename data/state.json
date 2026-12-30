@@ -5,13 +5,13 @@
     "2": 8,
     "3": 8,
     "4": 8,
-    "5": 8,
-    "6": 8,
-    "7": 9,
+    "5": 7,
+    "6": 7,
+    "7": 10,
     "8": 8,
-    "9": 7,
-    "10": 9,
-    "11": 9
+    "9": 8,
+    "10": 8,
+    "11": 10
   },
   "pattern_last_used": {
     "1": "2026-12-31",
@@ -21,10 +21,10 @@
     "4": "2026-12-30",
     "5": "2026-12-31",
     "6": "2026-12-31",
-    "7": "2026-12-30",
+    "7": "2026-12-31",
     "8": "2026-12-30",
-    "9": "2026-12-30",
-    "11": "2026-12-28"
+    "9": "2026-12-31",
+    "11": "2026-12-31"
   },
   "recent_words": {
     "2026-12-17": [
@@ -424,30 +424,31 @@
       "wake up"
     ],
     "2026-12-31": [
-      "additional",
-      "ago",
-      "almost",
-      "arrive",
+      "assistant",
       "auditor",
-      "book",
-      "budget",
-      "cabinet",
-      "confirm",
+      "banquet",
+      "call",
+      "corporate",
       "due to",
       "enforce",
       "expertise",
-      "extra",
       "financial",
-      "front desk",
-      "funny",
+      "fold",
+      "hire",
+      "laundry",
+      "lawn",
+      "modify",
+      "mow",
+      "paperwork",
       "produce",
-      "provide",
+      "prohibited",
       "regulation",
-      "reservation",
-      "set the table",
+      "request",
       "severe",
+      "sign",
+      "taxi",
       "valuable",
-      "watch"
+      "verification"
     ]
   },
   "recent_topics": {
@@ -465,7 +466,7 @@
     "2026-12-28": "Notice of Museum Membership Tier Updates",
     "2026-12-29": "Implementation of library self-checkout kiosks",
     "2026-12-30": "Timetable Change for Financial Audit",
-    "2026-12-31": "hotel reservation confirmation"
+    "2026-12-31": "Grand Hall Space Order Details"
   },
   "reserve_used": {
     "reserve_cv_1": "2026-12-31",
