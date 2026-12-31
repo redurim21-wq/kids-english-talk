@@ -6,150 +6,138 @@
     {
       "id": "2027-01-01_p5_1",
       "part": "part5",
-      "question": "The outdoor concert was canceled ------- heavy rain was expected throughout the entire weekend.",
+      "question": "The factory increased production output ------- customer demand for electric bicycles rose sharply this month.",
       "options": [
+        "besides",
         "because",
-        "because of",
-        "despite",
-        "during"
+        "instead of",
+        "because of"
       ],
-      "answer_index": 0,
-      "completed_sentence": "The outdoor concert was canceled because heavy rain was expected throughout the entire weekend.",
-      "formula": "because + S + V",
+      "answer_index": 1,
+      "completed_sentence": "The factory increased production output because customer demand for electric bicycles rose sharply this month.",
+      "formula": "접속사(because) + S + V",
       "category": "전치사/접속사",
-      "translation": "주말 내내 폭우가 예상되어 야외 콘서트가 취소되었습니다.",
-      "explanation": "뒤에 주어(heavy rain)와 동사(was)가 있는 절이 오므로 접속사가 필요하다.",
-      "wrong_tip": "because of는 뜻은 같지만 전치사라서 뒤에 절이 아니라 명사만 올 수 있다.",
+      "translation": "이번 달 전기 자전거에 대한 고객 수요가 급증했기 때문에 공장은 생산량을 늘렸다.",
+      "explanation": "빈칸 뒤에 주어와 동사를 갖춘 완전한 절이 나오므로 접속사인 because가 정답이다.",
+      "wrong_tip": "because of는 전치사이므로 뒤에 절이 아닌 명사구만 올 수 있다.",
       "vocab": [
         {
-          "word": "cancel",
-          "meaning": "취소하다"
+          "word": "increase",
+          "meaning": "늘리다, 증가시키다"
         },
         {
-          "word": "expect",
-          "meaning": "예상하다"
-        },
-        {
-          "word": "entire",
-          "meaning": "전체의"
+          "word": "demand",
+          "meaning": "수요"
         }
       ],
       "audio": "audio/2027-01-01/p5_1.mp3",
       "blank_no": null,
-      "reserve_id": "reserve_p5_4"
+      "reserve_id": null
     },
     {
       "id": "2027-01-01_p5_2",
       "part": "part5",
-      "question": "The technician ------- repaired our copy machine will return next Monday for another inspection.",
+      "question": "Mr. Miller inspected the research center ------- newly developed solar panels are currently being tested.",
       "options": [
+        "where",
         "which",
-        "whose",
-        "who",
-        "whom"
+        "whom",
+        "whose"
       ],
-      "answer_index": 2,
-      "completed_sentence": "The technician who repaired our copy machine will return next Monday for another inspection.",
-      "formula": "사람 명사 + who + V",
+      "answer_index": 0,
+      "completed_sentence": "Mr. Miller inspected the research center where newly developed solar panels are currently being tested.",
+      "formula": "장소 선행사 + 관계부사(where) + 완전한 절",
       "category": "관계사",
-      "translation": "우리 복사기를 수리한 기술자가 다음 주 월요일에 추가 점검을 위해 다시 올 예정입니다.",
-      "explanation": "선행사 The technician이 사람이고 뒤에 동사가 바로 오므로 주격 관계대명사 who를 쓴다.",
-      "wrong_tip": "which는 사물을 가리키는 관계대명사라서 사람인 technician을 받을 수 없다.",
+      "translation": "밀러 씨는 새롭게 개발된 태양광 패널이 현재 테스트되고 있는 연구 센터를 점검했다.",
+      "explanation": "장소를 뜻하는 선행사 뒤에 필수 성분을 모두 갖춘 완전한 절이 이어지므로 관계부사 where가 정답이다.",
+      "wrong_tip": "which는 관계대명사이므로 뒤에 주어나 목적어가 빠진 불완전한 절이 와야 한다.",
       "vocab": [
         {
-          "word": "technician",
-          "meaning": "기술자"
+          "word": "inspect",
+          "meaning": "점검하다, 조사하다"
         },
         {
-          "word": "repair",
-          "meaning": "수리하다"
-        },
-        {
-          "word": "inspection",
-          "meaning": "점검"
+          "word": "currently",
+          "meaning": "현재"
         }
       ],
       "audio": "audio/2027-01-01/p5_2.mp3",
       "blank_no": null,
-      "reserve_id": "reserve_p5_5"
+      "reserve_id": null
     },
     {
       "id": "2027-01-01_p5_3",
       "part": "part5",
-      "question": "The new software can ------- large files without slowing down other office computers.",
+      "question": "Passengers ------- keep their seat belts fastened throughout the entire bus journey.",
       "options": [
-        "processing",
-        "process",
-        "processed",
-        "processes"
+        "capable",
+        "ought",
+        "must",
+        "able"
       ],
-      "answer_index": 1,
-      "completed_sentence": "The new software can process large files without slowing down other office computers.",
-      "formula": "조동사(can) + R",
+      "answer_index": 2,
+      "completed_sentence": "Passengers must keep their seat belts fastened throughout the entire bus journey.",
+      "formula": "조동사(must) + R",
       "category": "조동사",
-      "translation": "새 소프트웨어는 사무실의 다른 컴퓨터를 느리게 하지 않고 큰 파일을 처리할 수 있습니다.",
-      "explanation": "조동사 can 뒤에는 동사원형이 온다.",
-      "wrong_tip": "processes는 3인칭 단수 현재형이라 조동사 뒤에 올 수 없다.",
+      "translation": "승객들은 버스 여정 내내 안전벨트를 매고 있어야 한다.",
+      "explanation": "빈칸 뒤에 동사원형 keep이 오며, 의무를 나타내는 조동사 must가 올바른 답이다.",
+      "wrong_tip": "ought는 뒤에 to부정사가 이어져야 하므로 동사원형 바로 앞에 쓸 수 없다.",
       "vocab": [
         {
-          "word": "process",
-          "meaning": "처리하다"
+          "word": "passenger",
+          "meaning": "승객"
         },
         {
-          "word": "slow down",
-          "meaning": "느리게 하다"
+          "word": "fasten",
+          "meaning": "매다, 채우다"
         }
       ],
       "audio": "audio/2027-01-01/p5_3.mp3",
       "blank_no": null,
-      "reserve_id": "reserve_p5_1"
+      "reserve_id": null
     },
     {
       "id": "2027-01-01_p5_4",
       "part": "part5",
-      "question": "Please ------- your seat online at least two days before the training session begins.",
+      "question": "The bakery plans to ------- its business by opening three new branches next year.",
       "options": [
-        "arrive",
-        "reserve",
-        "expire",
-        "inform"
+        "decline",
+        "hesitate",
+        "expand",
+        "prolong"
       ],
-      "answer_index": 1,
-      "completed_sentence": "Please reserve your seat online at least two days before the training session begins.",
-      "formula": "reserve + 명사(~을 예약하다)",
+      "answer_index": 2,
+      "completed_sentence": "The bakery plans to expand its business by opening three new branches next year.",
+      "formula": "to + 동사원형(어휘)",
       "category": "어휘",
-      "translation": "교육이 시작되기 최소 이틀 전에 온라인으로 좌석을 예약해 주세요.",
-      "explanation": "seat을 목적어로 받아 '좌석을 예약하다'라는 뜻이 되는 것은 reserve다.",
-      "wrong_tip": "inform은 '~에게 알리다'라는 뜻이라 사람이 목적어로 와야 한다.",
+      "translation": "그 빵집은 내년에 3개의 새 지점을 열어 사업을 확장할 계획이다.",
+      "explanation": "새로운 지점을 연다는 문맥에 맞추어 '사업을 확장하다'라는 의미를 완성하는 동사 expand가 정답이다.",
+      "wrong_tip": "prolong은 '시간이나 기간을 연장하다'라는 뜻이므로 사업 규모를 늘린다는 문맥에 어울리지 않는다.",
       "vocab": [
         {
-          "word": "reserve",
-          "meaning": "예약하다"
+          "word": "expand",
+          "meaning": "확장하다"
         },
         {
-          "word": "at least",
-          "meaning": "최소한"
-        },
-        {
-          "word": "training session",
-          "meaning": "교육"
+          "word": "branch",
+          "meaning": "지점, 분점"
         }
       ],
       "audio": "audio/2027-01-01/p5_4.mp3",
       "blank_no": null,
-      "reserve_id": "reserve_p5_6"
+      "reserve_id": null
     }
   ],
   "reading_set": {
     "part": "part6",
     "doc_type": "사내 공지",
-    "topic": "weekend elevator maintenance",
-    "passage_title": "Notice: Elevator Maintenance",
-    "passage_text": "The main elevators in our building will be closed for maintenance on Saturday, March 14. The work [[1]] at 8 A.M. and finish by 4 P.M.\n\n[[2]] the elevators are out of service, please use the stairs near the east entrance. If you need to move heavy items, the freight elevator behind the loading dock will be available. [[3]] Requests should be sent by Thursday afternoon so that the staff can prepare a schedule.\n\nThe maintenance team will also test the emergency alarms around noon. The noise may be loud, but there is no need to leave the building. We [[4]] for any inconvenience and thank you for your patience. If you have any questions, please call extension 204.",
+    "topic": "New Cafeteria Card System Launch",
+    "passage_title": "New Digital Meal Card System",
+    "passage_text": "Starting next Monday, November 10, the company cafeteria [[1]] a new digital meal card system. This modern system aims to simplify lunchtime routines for everyone in our office. All regular full-time team members [[2]] entitled to pick up their cards from the main office today.\n\n[[3]] Cards must be swiped at the door scanner upon entering the dining area. Furthermore, a small fee is required for lost cards.\n\nShould you experience any issues with card activation, please contact the IT help team right away. Their representatives are prepared to help you so that the changeover is [[4]].",
     "passage_paragraphs_ko": [
-      "우리 건물의 주 엘리베이터는 3월 14일 토요일에 정비를 위해 운행을 중단합니다. 작업은 오전 8시에 시작해 오후 4시까지 끝날 예정입니다.",
-      "엘리베이터가 운행하지 않는 동안에는 동쪽 출입구 근처의 계단을 이용해 주세요. 무거운 물건을 옮겨야 한다면 하역장 뒤의 화물용 엘리베이터를 쓸 수 있습니다. 시설 관리실을 통해 미리 예약해야 합니다. 직원이 일정을 준비할 수 있도록 목요일 오후까지 신청해 주세요.",
-      "정비팀은 정오쯤 비상 경보도 시험할 예정입니다. 소리가 클 수 있지만 건물 밖으로 나갈 필요는 없습니다. 불편을 드려 죄송하며 양해해 주셔서 감사합니다. 궁금한 점이 있으면 내선 204번으로 전화해 주세요."
+      "다음 주 월요일인 11월 10일부터, 회사 식당은 새로운 디지털 식사 카드 시스템을 도입할 예정입니다. 이 현대적인 시스템은 우리 사무실의 모든 사람을 위해 점심시간 일과를 간소화하는 것을 목표로 합니다. 모든 정규직 팀원들은 오늘부터 본관 사무실에서 카드를 수령할 자격이 있습니다.",
+      "이 배부 일과는 일주일 내내 계속될 것입니다. 카드는 식사 구역에 들어갈 때 문 스캐너에 태그해야 합니다. 또한, 분실된 카드에는 소정의 수수료가 부과됩니다.",
+      "카드 활성화에 문제가 발생하면 즉시 IT 지원 팀에 문의하시기 바랍니다. 그들의 담당자들은 전환 과정이 수월하도록 여러분을 도울 준비가 되어 있습니다."
     ],
     "passage_audio": "audio/2027-01-01/passage.mp3",
     "voice": "en-GB-SoniaNeural",
@@ -157,28 +145,28 @@
       {
         "id": "2027-01-01_p6_1",
         "part": "part6",
-        "question": "The work ------- at 8 A.M. and finish by 4 P.M.",
+        "question": "Starting next Monday, November 10, the company cafeteria ------- a new digital meal card system.",
         "options": [
-          "began",
-          "will begin",
-          "has begun",
-          "beginning"
+          "introduced",
+          "will introduce",
+          "introducing",
+          "introduces"
         ],
         "answer_index": 1,
-        "completed_sentence": "The work will begin at 8 A.M. and finish by 4 P.M.",
-        "formula": "미래 계획 → will + R",
+        "completed_sentence": "Starting next Monday, November 10, the company cafeteria will introduce a new digital meal card system.",
+        "formula": "시간 표현(next Monday) + 미래시제 동사(will R)",
         "category": "시제",
-        "translation": "작업은 오전 8시에 시작해 오후 4시까지 끝날 예정입니다.",
-        "explanation": "앞 문장의 will be closed로 보아 아직 시작하지 않은 작업이고, will이 뒤의 finish에도 함께 걸린다.",
-        "wrong_tip": "began은 이미 끝난 과거의 일을 나타내며 뒤의 동사원형 finish와도 이어지지 않는다.",
+        "translation": "다음 주 월요일인 11월 10일부터, 회사 식당은 새로운 디지털 식사 카드 시스템을 도입할 예정입니다.",
+        "explanation": "문두의 시간 표현 Starting next Monday, November 10에서 미래 시점이 제시되었으므로 미래시제 동사인 will introduce가 정답이다.",
+        "wrong_tip": "introduced는 과거시제 동사이므로 미래 시점 단서와 어울리지 않는다.",
         "vocab": [
           {
-            "word": "maintenance",
-            "meaning": "정비, 유지 보수"
+            "word": "cafeteria",
+            "meaning": "구내식당"
           },
           {
-            "word": "finish",
-            "meaning": "끝나다"
+            "word": "introduce",
+            "meaning": "도입하다, 소개하다"
           }
         ],
         "audio": "audio/2027-01-01/p6_1.mp3",
@@ -188,28 +176,28 @@
       {
         "id": "2027-01-01_p6_2",
         "part": "part6",
-        "question": "------- the elevators are out of service, please use the stairs near the east entrance.",
+        "question": "All regular full-time team members ------- entitled to pick up their cards from the main office today.",
         "options": [
-          "During",
-          "Despite",
-          "Without",
-          "While"
+          "is",
+          "be",
+          "are",
+          "was"
         ],
-        "answer_index": 3,
-        "completed_sentence": "While the elevators are out of service, please use the stairs near the east entrance.",
-        "formula": "While + S + V(~하는 동안)",
-        "category": "전치사/접속사",
-        "translation": "엘리베이터가 운행하지 않는 동안에는 동쪽 출입구 근처의 계단을 이용해 주세요.",
-        "explanation": "뒤에 주어와 동사가 있는 절이 오므로 접속사 While을 쓴다.",
-        "wrong_tip": "During도 '~ 동안'이라는 뜻이지만 전치사라서 뒤에 명사만 올 수 있다.",
+        "answer_index": 2,
+        "completed_sentence": "All regular full-time team members are entitled to pick up their cards from the main office today.",
+        "formula": "복수 주어(members) + 복수 동사(are)",
+        "category": "수일치",
+        "translation": "모든 정규직 팀원들은 오늘부터 본관 사무실에서 카드를 수령할 자격이 있습니다.",
+        "explanation": "주어 All regular full-time team members가 복수 명사이므로 복수 동사 are가 정답이다.",
+        "wrong_tip": "is는 단수 주어와 함께 사용하는 동사이므로 복수 주어 뒤에 쓸 수 없다.",
         "vocab": [
           {
-            "word": "out of service",
-            "meaning": "운행하지 않는"
+            "word": "entitled",
+            "meaning": "자격이 있는"
           },
           {
-            "word": "entrance",
-            "meaning": "출입구"
+            "word": "regular",
+            "meaning": "정규의, 정식의"
           }
         ],
         "audio": "audio/2027-01-01/p6_2.mp3",
@@ -221,26 +209,26 @@
         "part": "part6",
         "question": "-------",
         "options": [
-          "You must reserve it in advance through the facilities office.",
-          "The stairs were repainted last year.",
-          "Lunch will be served in the cafeteria.",
-          "All of the elevators are now working normally."
+          "Morning coffee options are expanding next term.",
+          "This distribution routine will continue throughout the week.",
+          "The dining hall will close permanently next month.",
+          "Paper coupons will still be accepted next year."
         ],
-        "answer_index": 0,
-        "completed_sentence": "You must reserve it in advance through the facilities office.",
-        "formula": "앞의 freight elevator = it, 뒤의 Requests와 연결",
+        "answer_index": 1,
+        "completed_sentence": "This distribution routine will continue throughout the week.",
+        "formula": "문맥에 맞는 문장 연결(카드 배부 일정이 계속됨)",
         "category": "문장 고르기",
-        "translation": "시설 관리실을 통해 미리 예약해야 합니다.",
-        "explanation": "it은 앞 문장의 화물용 엘리베이터를 가리키고, 예약해야 한다는 말이 뒤 문장의 Requests(신청)로 이어진다.",
-        "wrong_tip": "All of the elevators are now working normally.는 운행을 중단한다는 공지 내용과 어긋난다.",
+        "translation": "이 배부 일과는 일주일 내내 계속될 것입니다.",
+        "explanation": "앞 문장의 카드 수령 안내에 이어, 배부 일정이 일주일 동안 지속된다는 문장이 이어지는 것이 자연스럽다.",
+        "wrong_tip": "Paper coupons will still be accepted next year.는 디지털 시스템으로의 교체 방침과 내용상 어긋난다.",
         "vocab": [
           {
-            "word": "in advance",
-            "meaning": "미리"
+            "word": "distribution",
+            "meaning": "배부, 분배"
           },
           {
-            "word": "facility",
-            "meaning": "시설"
+            "word": "throughout",
+            "meaning": "~ 내내, 동안"
           }
         ],
         "audio": "audio/2027-01-01/p6_3.mp3",
@@ -250,32 +238,28 @@
       {
         "id": "2027-01-01_p6_4",
         "part": "part6",
-        "question": "We ------- for any inconvenience and thank you for your patience.",
+        "question": "Their representatives are prepared to help you so that the changeover is -------.",
         "options": [
-          "compete",
-          "search",
-          "apologize",
-          "vote"
+          "effortless",
+          "repetitive",
+          "complicated",
+          "distant"
         ],
-        "answer_index": 2,
-        "completed_sentence": "We apologize for any inconvenience and thank you for your patience.",
-        "formula": "apologize for + 명사(~에 대해 사과하다)",
+        "answer_index": 0,
+        "completed_sentence": "Their representatives are prepared to help you so that the changeover is effortless.",
+        "formula": "형용사 어휘(의미에 맞는 형용사 선택)",
         "category": "어휘",
-        "translation": "불편을 드려 죄송하며 양해해 주셔서 감사합니다.",
-        "explanation": "뒤의 inconvenience(불편)와 어울려 '불편에 대해 사과하다'라는 뜻이 되는 것은 apologize다.",
-        "wrong_tip": "search for는 '~을 찾다'라는 뜻이라 불편을 찾는다는 어색한 말이 된다.",
+        "translation": "그들의 담당자들은 전환 과정이 수월하도록 여러분을 도울 준비가 되어 있습니다.",
+        "explanation": "지원팀 담당자들이 도와주어 시스템 전환 과정이 '수월한(effortless)' 상태가 되도록 만든다는 문맥이 적절하다.",
+        "wrong_tip": "complicated는 '복잡한'이라는 뜻으로 지원팀의 도움 목적과 상충한다.",
         "vocab": [
           {
-            "word": "apologize",
-            "meaning": "사과하다"
+            "word": "representative",
+            "meaning": "담당자, 대표자"
           },
           {
-            "word": "inconvenience",
-            "meaning": "불편"
-          },
-          {
-            "word": "patience",
-            "meaning": "인내, 양해"
+            "word": "effortless",
+            "meaning": "수월한, 힘들이지 않는"
           }
         ],
         "audio": "audio/2027-01-01/p6_4.mp3",
@@ -283,187 +267,187 @@
         "reserve_id": null
       }
     ],
-    "reserve_id": "reserve_p6_1"
+    "reserve_id": null
   },
   "conversation": [
     {
       "id": "2027-01-01_cv_1",
       "part": "conversation",
-      "question": "Do you know where ------- the extra printer paper?",
+      "question": "Do you know how Cousin Chloe ------- her delicious cinnamon rolls?",
       "options": [
-        "do they keep",
-        "they keep",
-        "they keeping",
-        "keep they"
+        "baking",
+        "baked",
+        "bakes",
+        "to bake"
       ],
-      "answer_index": 1,
-      "completed_sentence": "Do you know where they keep the extra printer paper?",
+      "answer_index": 2,
+      "completed_sentence": "Do you know how Cousin Chloe bakes her delicious cinnamon rolls?",
       "formula": "Do you know + Wh- + S + V",
       "category": "Do you know + Wh- + S + V",
-      "translation": "여분의 프린터 용지를 어디에 두는지 아세요?",
-      "explanation": "Do you know 뒤의 의문사절은 주어 + 동사 순서로 쓴다.",
-      "wrong_tip": "do they keep은 직접 물을 때 쓰는 의문문 어순이라 Do you know 뒤에는 올 수 없다.",
+      "translation": "사촌 클로이가 어떻게 맛있는 시나몬 롤을 구워내는지 알고 있나요?",
+      "explanation": "Do you know 뒤에 의문사절(Wh- + S + V)이 오는 구조로, 3인칭 단수 주어 Cousin Chloe 뒤에는 현재 시제 동사 bakes가 들어가야 한다.",
+      "wrong_tip": "baking은 현재분사이므로 단독으로 주어 뒤의 본동사 자리에 올 수 없다.",
       "vocab": [
         {
-          "word": "extra",
-          "meaning": "여분의"
+          "word": "cinnamon",
+          "meaning": "계피, 시나몬"
         },
         {
-          "word": "cabinet",
-          "meaning": "수납장"
+          "word": "dough",
+          "meaning": "반죽"
         }
       ],
       "audio": "audio/2027-01-01/cv_1.mp3",
       "blank_no": null,
-      "reserve_id": "reserve_cv_5",
+      "reserve_id": null,
       "pattern_id": 5,
-      "theme": "work",
-      "situation_ko": "복사 용지가 떨어져서 동료에게 여분이 있는 곳을 묻는 상황",
-      "sample_reply": "It's in the cabinet next to the copier.",
+      "theme": "family",
+      "situation_ko": "가족 모임에서 사촌의 요리 비법이 궁금해 친척에게 물어보는 상황",
+      "sample_reply": "She adds a bit of nutmeg to the dough before baking.",
       "sample_reply_audio": "audio/2027-01-01/cv_1_reply.mp3"
     },
     {
       "id": "2027-01-01_cv_2",
       "part": "conversation",
-      "question": "Do you want to ------- a movie after dinner?",
+      "question": "------- grab a quick bite at the train station?",
       "options": [
-        "listen",
-        "read",
-        "watch",
-        "cook"
+        "Do you want to",
+        "Have you want to",
+        "Do you wanting to",
+        "Are you want to"
       ],
-      "answer_index": 2,
-      "completed_sentence": "Do you want to watch a movie after dinner?",
+      "answer_index": 0,
+      "completed_sentence": "Do you want to grab a quick bite at the train station?",
       "formula": "Do you want to + R",
       "category": "Do you want to + R",
-      "translation": "저녁 먹고 영화 볼래요?",
-      "explanation": "영화를 본다는 뜻은 watch a movie로 표현한다.",
-      "wrong_tip": "listen은 소리를 듣는다는 뜻이고 뒤에 to가 필요하다.",
+      "translation": "기차역에서 간단하게 뭐 좀 먹을래요?",
+      "explanation": "상대방의 의향을 물으며 가볍게 제안할 때는 'Do you want to + 동사원형' 패턴을 사용한다.",
+      "wrong_tip": "Are you want to는 be동사와 일반동사 원형이 나란히 쓰여 문법적으로 어색하다.",
       "vocab": [
         {
-          "word": "watch",
-          "meaning": "보다"
+          "word": "grab a bite",
+          "meaning": "간단히 먹다"
         },
         {
-          "word": "funny",
-          "meaning": "재미있는"
+          "word": "station",
+          "meaning": "역, 정거장"
         }
       ],
       "audio": "audio/2027-01-01/cv_2.mp3",
       "blank_no": null,
-      "reserve_id": "reserve_cv_6",
+      "reserve_id": null,
       "pattern_id": 6,
-      "theme": "family",
-      "situation_ko": "저녁을 먹으며 가족에게 영화를 보자고 제안하는 상황",
-      "sample_reply": "Sure. Let's find something funny.",
+      "theme": "travel",
+      "situation_ko": "기차 출발 전 동행에게 가벼운 식사를 제안하는 상황",
+      "sample_reply": "Sure, let's get a sandwich before our train comes.",
       "sample_reply_audio": "audio/2027-01-01/cv_2_reply.mp3"
     },
     {
       "id": "2027-01-01_cv_3",
       "part": "conversation",
-      "question": "How come ------- so early yesterday?",
+      "question": "Have you ever ------- a panel discussion at a company seminar?",
       "options": [
-        "did you leave",
-        "you leaving",
-        "you left",
-        "were you leave"
+        "canceled",
+        "borrowed",
+        "postponed",
+        "moderated"
       ],
-      "answer_index": 2,
-      "completed_sentence": "How come you left so early yesterday?",
-      "formula": "How come + S + V",
-      "category": "How come + S + V",
-      "translation": "어제 왜 그렇게 일찍 갔어요?",
-      "explanation": "How come 뒤에는 의문문 어순이 아니라 주어 + 동사 순서가 온다.",
-      "wrong_tip": "did you leave는 Why 뒤에 쓰는 의문문 어순이라 How come 뒤에는 올 수 없다.",
+      "answer_index": 3,
+      "completed_sentence": "Have you ever moderated a panel discussion at a company seminar?",
+      "formula": "Have you ever + p.p.",
+      "category": "Have you ever + p.p.",
+      "translation": "회사 세미나에서 패널 토론 사회를 진행해 본 적이 있나요?",
+      "explanation": "토론이나 회의의 사회를 맡다라는 의미를 가진 과거분사 moderated가 문맥에 가장 자연스럽다.",
+      "wrong_tip": "postponed는 '연기했다'라는 뜻이므로 토론을 진행해 본 경험을 묻는 정황에 맞지 않는다.",
       "vocab": [
         {
-          "word": "leave",
-          "meaning": "떠나다, 퇴근하다"
+          "word": "moderate",
+          "meaning": "(토론 등의) 사회를 보다"
         },
         {
-          "word": "appointment",
-          "meaning": "예약, 약속"
+          "word": "panel discussion",
+          "meaning": "패널 토론"
         }
       ],
       "audio": "audio/2027-01-01/cv_3.mp3",
       "blank_no": null,
-      "reserve_id": "reserve_cv_2",
-      "pattern_id": 2,
+      "reserve_id": null,
+      "pattern_id": 4,
       "theme": "work",
-      "situation_ko": "어제 일찍 퇴근한 동료에게 이유를 묻는 상황",
-      "sample_reply": "I had a dentist appointment at four.",
+      "situation_ko": "직장 동료에게 세미나 진행 경험이 있는지 물어보는 상황",
+      "sample_reply": "Yes, I chaired one last year and it went quite well.",
       "sample_reply_audio": "audio/2027-01-01/cv_3_reply.mp3"
     },
     {
       "id": "2027-01-01_cv_4",
       "part": "conversation",
-      "question": "Did you ------- the front door this morning?",
+      "question": "Are you still ------- your father's old wooden clock?",
       "options": [
-        "locked",
-        "lock",
-        "locking",
-        "locks"
+        "fix",
+        "fixed",
+        "fixing",
+        "fixes"
       ],
-      "answer_index": 1,
-      "completed_sentence": "Did you lock the front door this morning?",
-      "formula": "Did you + R",
-      "category": "Did you + R",
-      "translation": "오늘 아침에 현관문 잠갔어요?",
-      "explanation": "Did you 뒤에는 동사원형이 온다.",
-      "wrong_tip": "locked를 쓰면 Did와 함께 과거를 두 번 표시하게 되어 틀리다.",
+      "answer_index": 2,
+      "completed_sentence": "Are you still fixing your father's old wooden clock?",
+      "formula": "Are you still + V-ing/형용사",
+      "category": "Are you still + V-ing·형용사",
+      "translation": "아직도 아버지의 오래된 목재 시계를 수리하는 중인가요?",
+      "explanation": "현재 진행 중인 동작을 묻는 'Are you still + V-ing' 구문이므로 동사원형 fix 뒤에 -ing가 붙은 fixing이 정답이다.",
+      "wrong_tip": "fixed는 과거분사로 be동사와 결합해 수동태가 되므로 목적어(your father's old wooden clock)를 취할 수 없다.",
       "vocab": [
         {
-          "word": "lock",
-          "meaning": "잠그다"
+          "word": "wooden",
+          "meaning": "목재의, 나무로 된"
         },
         {
-          "word": "front door",
-          "meaning": "현관문"
+          "word": "gear",
+          "meaning": "톱니바퀴, 장치"
         }
       ],
       "audio": "audio/2027-01-01/cv_4.mp3",
       "blank_no": null,
-      "reserve_id": "reserve_cv_9",
-      "pattern_id": 9,
+      "reserve_id": null,
+      "pattern_id": 10,
       "theme": "family",
-      "situation_ko": "외출 중에 배우자에게 현관문을 잠갔는지 확인하는 상황",
-      "sample_reply": "Yes, I checked it twice before we left.",
+      "situation_ko": "가족이 예전부터 고치고 있던 시계 작업을 여전히 하고 있는지 확인하는 상황",
+      "sample_reply": "Yes, I just need to replace one small gear.",
       "sample_reply_audio": "audio/2027-01-01/cv_4_reply.mp3"
     },
     {
       "id": "2027-01-01_cv_5",
       "part": "conversation",
-      "question": "How ------- your flight to Singapore last night?",
+      "question": "------- you brought two heavy winter coats for a summer trip?",
       "options": [
-        "did",
-        "were",
-        "is",
-        "was"
+        "How long",
+        "What about",
+        "Why did",
+        "How come"
       ],
       "answer_index": 3,
-      "completed_sentence": "How was your flight to Singapore last night?",
-      "formula": "How was(were) + 명사",
-      "category": "How was(were) + 명사",
-      "translation": "어젯밤 싱가포르행 비행은 어땠어요?",
-      "explanation": "flight는 단수이고 last night는 과거이므로 was를 쓴다.",
-      "wrong_tip": "were는 복수 주어와 쓰는 동사라 단수인 your flight와 맞지 않는다.",
+      "completed_sentence": "How come you brought two heavy winter coats for a summer trip?",
+      "formula": "How come + S + V",
+      "category": "How come + S + V",
+      "translation": "여름 여행에 왜 두꺼운 겨울 코트를 두 벌이나 챙겨왔나요?",
+      "explanation": "뒤에 평서문 어순인 '주어(you) + 과거동사(brought)'가 이어지므로 이유를 묻는 'How come'이 정답이다.",
+      "wrong_tip": "Why did 뒤에는 주어 다음 동사원형이 와야 하므로 과거동사 brought와 함께 쓰일 수 없다.",
       "vocab": [
         {
-          "word": "flight",
-          "meaning": "비행, 항공편"
+          "word": "heavy coat",
+          "meaning": "두꺼운 코트"
         },
         {
-          "word": "smooth",
-          "meaning": "순조로운"
+          "word": "mountain",
+          "meaning": "산"
         }
       ],
       "audio": "audio/2027-01-01/cv_5.mp3",
       "blank_no": null,
-      "reserve_id": "reserve_cv_8",
-      "pattern_id": 8,
+      "reserve_id": null,
+      "pattern_id": 2,
       "theme": "travel",
-      "situation_ko": "어젯밤 싱가포르에 도착한 친구에게 비행이 어땠는지 묻는 상황",
-      "sample_reply": "It was smooth, and I slept most of the way.",
+      "situation_ko": "여름 여행 짐을 싸온 동행의 가방에 겨울 옷이 있는 것을 보고 이유를 묻는 상황",
+      "sample_reply": "I heard the mountains can get really cold at night.",
       "sample_reply_audio": "audio/2027-01-01/cv_5_reply.mp3"
     }
   ]
